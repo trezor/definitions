@@ -212,6 +212,37 @@ def apply_address_name_params(
         out["lookup_address"] = True
 
 
+def apply_token_ticker_params(
+    out: ERC7730Field,
+    params: dict[str, Any],
+    path_str: str,
+    label: str,
+    ctx: _FormatContext,
+) -> None:
+    """Render a `tokenTicker` field as addressName with a name lookup.
+
+    The spec's only params, `chainId` (a constant) and `chainIdPath` (read
+    from calldata, e.g. Across `#.destinationChainId`), name the chain the
+    token lives on (cross-chain swaps/bridges). The device resolves names on
+    the transaction's chain, so it could show the wrong token — DROP rather
+    than mislabel.
+    TODO: when the device supports cross-chain token lookups, remove this
+    check and emit the chain id (or its path) in the proto.
+    """
+    for key in ("chainId", "chainIdPath"):
+        if params.get(key) is not None:
+            raise UnsupportedFeature(
+                "cross-chain-token",
+                f"tokenTicker {key}={params[key]!r} (field {label!r})",
+            )
+    out["lookup_address"] = True
+    ctx.adjust(
+        "token-ticker-as-address-name",
+        f"{path_str}: tokenTicker rendered as addressName with name lookup "
+        f"(field {label!r})",
+    )
+
+
 def apply_unit_params(
     out: ERC7730Field, params: dict[str, Any], label: str, ctx: _FormatContext
 ) -> None:
