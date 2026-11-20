@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from typing import Any, cast
 from urllib.parse import parse_qs, urlparse
@@ -32,13 +33,20 @@ class _FakeSession:
     def __init__(self, pages: dict[str, list[Any]]) -> None:
         self.pages = pages  # {endpoint: [page, page, ...]}
         self.requests: list[str] = []
+        self.headers: dict[str, dict[str, str] | None] = {}  # {url: headers}
 
     def get(
-        self, url: str, params: str | None = None, timeout: float | None = None
+        self,
+        url: str,
+        *,
+        params: str | None = None,
+        headers: dict[str, str] | None = None,
+        timeout: float | None = None,
     ) -> _FakeResponse:
         if params:  # `requests` appends them to the URL
             url = f"{url}?{params}"
         self.requests.append(url)
+        self.headers[url] = headers
         parsed = urlparse(url)
         endpoint = parsed.path.rsplit("/", 1)[-1]
         query = parse_qs(parsed.query)
@@ -54,9 +62,13 @@ def _serve(downloader: dl.Downloader, pages: dict[str, list[Any]]) -> _FakeSessi
     return session
 
 
-@pytest.fixture
-def downloader(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> dl.Downloader:
+@pytest.fixture(autouse=True)
+def _isolated(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr(dl, "CACHE_PATH", tmp_path / "cache.json")
+
+
+@pytest.fixture
+def downloader() -> dl.Downloader:
     return dl.Downloader(refresh=True)
 
 
@@ -136,3 +148,67 @@ def test_morpho_token_is_looked_up_by_chain_and_address(
 
     assert downloader.get_morpho_token(1, "0xAbC") == token
     assert session.requests == ["https://api.morpho.org/v0/tokens/1:0xAbC"]
+
+
+def _serve_morpho(downloader: dl.Downloader) -> _FakeSession:
+    return _serve(
+        downloader,
+        {
+            "vaults-v1": [{"data": []}],
+            "vaults-v2": [{"data": []}],
+            "1:0xAbC": [{"data": {}}],
+        },
+    )
+
+
+def _morpho_headers_sent(downloader: dl.Downloader) -> list[Any]:
+    session = _serve_morpho(downloader)
+    downloader.get_morpho_vaults()
+    downloader.get_morpho_token(1, "0xAbC")
+    assert len(session.headers) == 3
+    return list(session.headers.values())
+
+
+def test_morpho_api_key_is_sent_to_morpho_only() -> None:
+    secret = "s3cret-morpho-key"
+    downloader = dl.Downloader(refresh=True, secrets={dl.MORPHO_API_KEY_VAR: secret})
+
+    assert _morpho_headers_sent(downloader) == [{"x-api-key": secret}] * 3
+    # the key must not end up in the (committed) cache file
+    assert secret not in json.dumps(downloader.cache)
+
+    session = _serve(downloader, {"list": [[]]})
+    downloader.get_coingecko_coins_list()
+    assert list(session.headers.values()) == [None]
+
+
+def test_no_morpho_api_key_means_no_header(downloader: dl.Downloader) -> None:
+    assert _morpho_headers_sent(downloader) == [None] * 3
+
+
+# ====== secrets loading ======
+
+
+@pytest.mark.parametrize(
+    ("dotenv", "environ", "expected"),
+    [
+        # `.env` comments, blank lines, quotes and unrelated keys are handled
+        ("# comment\n\nMORPHO_API_KEY='dotenv'\nOTHER=x\n", {}, "dotenv"),
+        # the environment wins over `.env`, unless it is empty
+        ("MORPHO_API_KEY=dotenv\n", {"MORPHO_API_KEY": "env"}, "env"),
+        ('MORPHO_API_KEY="dotenv"\n', {"MORPHO_API_KEY": ""}, "dotenv"),
+        # unset (no `.env` at all) and empty secrets are left out
+        (None, {}, None),
+        ("MORPHO_API_KEY=\n", {}, None),
+    ],
+)
+def test_load_secrets(
+    tmp_path: Path, dotenv: str | None, environ: dict[str, str], expected: str | None
+) -> None:
+    env = tmp_path / ".env"
+    if dotenv is not None:
+        env.write_text(dotenv)
+
+    secrets = dl.load_secrets(env, environ)
+
+    assert secrets == ({} if expected is None else {dl.MORPHO_API_KEY_VAR: expected})

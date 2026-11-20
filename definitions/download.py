@@ -25,7 +25,7 @@ from .common import (
     store_definitions_data,
     store_metadata,
 )
-from .downloader import Downloader
+from .downloader import Downloader, load_secrets
 from .ethereum.builtin_defs import check_builtin_defs
 from .ethereum.load import (
     ADDITIONAL_TOKENS,
@@ -136,7 +136,7 @@ def download(
         return
 
     # init definitions downloader
-    downloader = Downloader(refresh, sleep_duration)
+    downloader = Downloader(refresh, sleep_duration, secrets=load_secrets())
 
     # coingecko API
     cg_platforms_json = downloader.get_coingecko_asset_platforms()

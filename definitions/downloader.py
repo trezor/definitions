@@ -2,9 +2,13 @@
 
 from __future__ import annotations
 
+import configparser
 import json
 import logging
+import os
 import time
+from collections import ChainMap
+from collections.abc import Mapping
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlencode
@@ -16,11 +20,49 @@ from urllib3.util.retry import Retry
 HERE = Path(__file__).parent
 
 CACHE_PATH = HERE / "definitions-cache.json"
+ENV_PATH = HERE.parent / ".env"
 
 # https://docs.morpho.org/api/vaults-v1/list-v1-vaults
 # https://docs.morpho.org/api/vaults-v2/list-v2-vaults
 MORPHO_API_URL = "https://api.morpho.org/v0"
 MORPHO_PAGE_SIZE = 1000  # the largest `limit` the Morpho API accepts
+# Vendor-issued key for Trezor: higher rate limits, and lets Morpho trace our
+# traffic. It is a shared secret, so it is read from the environment / `.env`.
+MORPHO_API_KEY_VAR = "MORPHO_API_KEY"
+
+# every secret `load_secrets` looks up
+SECRET_NAMES = (MORPHO_API_KEY_VAR,)
+
+
+def _read_dotenv(path: Path) -> dict[str, str]:
+    """Minimal `.env` reader: `KEY=VALUE` lines, `#` comments, optional quotes."""
+    parser = configparser.ConfigParser(
+        delimiters=("=",), interpolation=None, strict=False, allow_no_value=True
+    )
+    parser.optionxform = str  # keep the keys' case
+    # `.env` files have no section header, which configparser requires.
+    # TODO: use `allow_unnamed_section=True` once we can require Python 3.13
+    # (blocked by erc7730, see `requires-python` in pyproject.toml).
+    text = path.read_text() if path.exists() else ""
+    parser.read_string("[env]\n" + text)
+    return {
+        name: value.strip("'\"")
+        for name, value in parser.items("env")
+        if value is not None
+    }
+
+
+def load_secrets(
+    env_path: Path = ENV_PATH, environ: Mapping[str, str] = os.environ
+) -> dict[str, str]:
+    """The `SECRET_NAMES` that are set: from `environ`, else from the `.env` file.
+
+    Unset and empty secrets are left out.
+    """
+    # empty environment values do not mask the `.env` file
+    environ = {name: value for name, value in environ.items() if value}
+    lookup = ChainMap(environ, _read_dotenv(env_path))
+    return {name: lookup[name] for name in SECRET_NAMES if lookup.get(name)}
 
 
 class CacheableError(Exception):
@@ -69,25 +111,38 @@ class Downloader:
     """Class that handles all the downloading and caching of definitions data."""
 
     def __init__(
-        self, refresh: bool | None = None, sleep_duration: float = 0.0
+        self,
+        refresh: bool | None = None,
+        sleep_duration: float = 0.0,
+        *,
+        secrets: Mapping[str, str] | None = None,
     ) -> None:
         """
         Args:
             refresh: If True, force refresh of data. If False, use cached data. If None,
             use cached data if available, otherwise force refresh.
+            secrets: API keys etc., keyed by `SECRET_NAMES` (see `load_secrets`).
+            A missing one means the request goes out without it.
         """
+        secrets = secrets or {}
         self.cache = CachedDict(CACHE_PATH)
         self.sleep_duration = sleep_duration
         self.refresh = refresh
         if refresh is None and not self.cache.is_valid():
             self.refresh = True
+        morpho_api_key = secrets.get(MORPHO_API_KEY_VAR)
+        self.morpho_headers = {"x-api-key": morpho_api_key} if morpho_api_key else None
         self._init_requests_session()
 
     def save_cache(self):
         self.cache.save()
 
-    def _download_json(self, url: str, **url_params: str) -> Any:
+    def _download_json(
+        self, url: str, headers: dict[str, str] | None = None, **url_params: str
+    ) -> Any:
         encoded_params = None
+        # headers (e.g. API keys) never go into the cache key: they don't change
+        # the response, and the cache file must not leak them
         key = url
 
         # Param values are sent exactly as given, so callers must stringify them:
@@ -111,7 +166,7 @@ class Downloader:
 
         logging.info(f"Fetching data from {url}")
 
-        r = self.session.get(url, params=encoded_params, timeout=60)
+        r = self.session.get(url, params=encoded_params, headers=headers, timeout=60)
         if r.status_code == requests.codes.forbidden:
             self.cache[key] = {"error": r.status_code}
             raise CacheableError(r.status_code)
@@ -172,7 +227,9 @@ class Downloader:
             params = {"limit": str(MORPHO_PAGE_SIZE)}
             if cursor is not None:
                 params["cursor"] = cursor
-            page = self._download_json(f"{MORPHO_API_URL}/{endpoint}", **params)
+            page = self._download_json(
+                f"{MORPHO_API_URL}/{endpoint}", headers=self.morpho_headers, **params
+            )
             vaults.extend(page["data"])
             cursor = page.get("cursor")
             if not cursor or not page["data"]:
@@ -187,5 +244,8 @@ class Downloader:
 
     def get_morpho_token(self, chain_id: int, address: str) -> dict[str, Any]:
         """Token metadata (name, symbol, decimals, ...) known to the Morpho API."""
-        response = self._download_json(f"{MORPHO_API_URL}/tokens/{chain_id}:{address}")
+        response = self._download_json(
+            f"{MORPHO_API_URL}/tokens/{chain_id}:{address}",
+            headers=self.morpho_headers,
+        )
         return response["data"]
