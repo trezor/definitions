@@ -155,13 +155,36 @@ NETWORK_OVERRIDES: dict[int, NetworkOverride] = {
 
 ADDITIONAL_TOKENS: list[ERC20Token] = [
     {
-        "address": "0x3600000000000000000000000000000000000000",
-        "chain": "arc-testnet",
-        "chain_id": 5042002,
-        "coingecko_id": "usd-coin",
+        "address": "0xa511d618cd0f9d7cad791009d7c5e3b19c9568da",
+        "chain": "eth",
+        "chain_id": 1,
         "decimals": 18,
-        "name": "USDC",
-        "shortcut": "USDC",
+        "name": "Test Steakhouse USDC Prime Vault",
+        "shortcut": "tstSHUSDCp",
+    },
+    {
+        "address": "0xde6c23e561f3e55846207ec45a91b777e0f7c889",
+        "chain": "eth",
+        "chain_id": 1,
+        "decimals": 18,
+        "name": "Trezor Steakhouse USDC Prime Vault",
+        "shortcut": "trSHUSDCp",
+    },
+    {
+        "address": "0xe4db1c5a1b709ce4d2ada6985d9d506e58f73829",
+        "chain": "eth",
+        "chain_id": 1,
+        "decimals": 18,
+        "name": "Trezor Steakhouse USDT Prime Vault",
+        "shortcut": "trSHUSDTp",
+    },
+    {
+        "address": "0x704cfb08969048a8dff298b214f959791d8da509",
+        "chain": "eth",
+        "chain_id": 1,
+        "decimals": 18,
+        "name": "Trezor Steakhouse ETH Prime Vault",
+        "shortcut": "trSHETHp",
     },
 ]
 
