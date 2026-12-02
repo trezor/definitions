@@ -54,7 +54,7 @@ exclude-newer-package = { urllib3 = "2026-05-08" }
 # needed for the DefinitionPayload magic/version split for the v2 defs.
 # TODO: remove once trezor >= 0.20.3 ships
 [tool.uv.sources]
-trezor = { git = "https://github.com/trezor/trezor-firmware.git", subdirectory = "python", rev = "ad4ba1377a75eda4787fefd68a2aa459cba7aac8" }
+trezor = { git = "https://github.com/trezor/trezor-firmware.git", subdirectory = "python", rev = "7acff3cc2f33b2e048ab8fb24284b80ea0e52fe9" }
 
 # Sourcify's fork of LedgerHQ/python-erc7730, the one the clear-signing
 # registry's CI lints with.

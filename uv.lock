@@ -267,7 +267,7 @@ requires-dist = [
     { name = "readchar", specifier = ">=4.2.0,<5" },
     { name = "requests", specifier = ">=2.28.2,<3" },
     { name = "rich", specifier = ">=13.8.0,<14" },
-    { name = "trezor", git = "https://github.com/trezor/trezor-firmware.git?subdirectory=python&rev=ad4ba1377a75eda4787fefd68a2aa459cba7aac8" },
+    { name = "trezor", git = "https://github.com/trezor/trezor-firmware.git?subdirectory=python&rev=7acff3cc2f33b2e048ab8fb24284b80ea0e52fe9" },
     { name = "urllib3", specifier = ">=2.7.0,<3" },
 ]
 
@@ -1030,7 +1030,7 @@ wheels = [
 [[package]]
 name = "trezor"
 version = "0.20.3"
-source = { git = "https://github.com/trezor/trezor-firmware.git?subdirectory=python&rev=ad4ba1377a75eda4787fefd68a2aa459cba7aac8#ad4ba1377a75eda4787fefd68a2aa459cba7aac8" }
+source = { git = "https://github.com/trezor/trezor-firmware.git?subdirectory=python&rev=7acff3cc2f33b2e048ab8fb24284b80ea0e52fe9#7acff3cc2f33b2e048ab8fb24284b80ea0e52fe9" }
 dependencies = [
     { name = "click" },
     { name = "construct" },
