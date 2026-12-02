@@ -49,86 +49,111 @@ ENABLED_PROVIDERS = frozenset(
     {
         "10102",
         "1inch",
-        # "HyperDiscipline", 712 only
+        "HyperDiscipline",
         "aave",
-        "across",
-        "base",
+        # "across", Cross-chain. Not merged in FW yet. TODO
+        "arbitrum",
+        "aster",
+        "avvatar-labs-alia",
+        # "base", Cross-chain. Not merged in FW yet. TODO
         "bedrock",
         "benqi",
-        "blast",
-        # "bureaucrawl", NFT game
+        # "blast", Cross-chain. Not merged in FW yet. TODO
+        "blur",
+        # "bureaucrawl",
         "celo",
         "chainlink",
         "circle",
+        "cofund",
         "consensus-specs",
         "corestake",
+        "cosmix",
         "cow-protocol",
         "degate",
         "disperse",
-        # "ekubo",
+        "ekubo",
         "ens",
+        "enso",
         "ethena",
-        # "ethos",
-        # "feral-file", NFT
+        "ethos",
+        # "feral-file", # NFT
         "figment",
         "flare",
-        # "flyingtulip", NFT
-        "gondi",
+        # "flyingtulip", # NFT
+        "glue",
+        # "gondi", # NFT
         "harbor",
         "hyperliquid",
         "kiln",
         "kyberswap",
         "layerswap",
-        # "ledgerquest",
+        # "ledgerquest", # Not used much
         "lens",
         "lido",
         "lifi",
         "livepeer",
         "llamapay",
+        "localcoinswap",
         "lombard",
+        # "m0", Cross-chain. Not merged in FW yet. TODO
+        "maya",
+        "metamask",
         "midas",
-        "morpho", # Multicall. Not supported in FW yet. TODO
+        "morpho", # Multicall. Not merged in FW yet. TODO
+        "nami",
         "ocarina-trade",
         "okx",
         "ondo-finance",
         "opencover",
-        # "opensea", NFT
+        # "opensea", # NFT
+        "ophis",
         "p2p",
         "paraswap",
         "pendle",
         "permit",
-        # "poap", Discontinued.
+        # "poap", # Discontinued
+        "polygon",
         "porto",
+        "propeller-heads",
+        "puddleswap",
         "quickswap",
+        "railgun",
         "railnet",
         # "rarible", NFT
         "relay",
+        "robinhood",
         "rocketpool",
-        # "safe", Unsupported. TODO.
-        # "sei", Removed upstream (registry #3042, unverifiable on Sourcify).
-        "serenita", # Multicall. Not supported in FW yet. TODO
+        # "safe",
+        "serenita", # Multicall. Not merged in FW yet. TODO
         "sky",
         "slice",
         "smartcredit",
         "stakedotlink",
         "starkgate",
+        "superrare",
         "surge",
         "sushi",
-        # "swell", Discontinued.
+        # "swell", Discontinued
         "swft",
         "swissborg",
+        "symbiotic",
         "tally",
         "teraswap",
         "tesseract",
         "tether",
         "thorchain",
         "threshold",
+        "transient-labs",
+        "transit",
+        "uma",
         "uniswap",
         "walletconnect",
         "weth",
         "wormhole",
         "yieldxyz",
-        # "zama", FHEVM support
+        # "zama", # TODO
+        "zkstables",
+        "zksync",
     }
 )
 
