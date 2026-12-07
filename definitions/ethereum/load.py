@@ -42,120 +42,17 @@ DISPLAY_FORMATS_PATH = ERC7730_REGISTRY / "registry"
 
 TESTNET_WORDS = ("testnet", "devnet")
 
-# Registry providers (top-level directory names) whose descriptors we emit.
-# The whole registry is still scanned so the log inventories what the other
-# providers would cost us, but only these feed the emitted records.
-ENABLED_PROVIDERS = frozenset(
-    {
-        "10102",
-        "1inch",
-        "HyperDiscipline",
-        "aave",
-        # "across", Cross-chain. Not merged in FW yet. TODO
-        "arbitrum",
-        "aster",
-        "avvatar-labs-alia",
-        # "base", Cross-chain. Not merged in FW yet. TODO
-        "bedrock",
-        "benqi",
-        # "blast", Cross-chain. Not merged in FW yet. TODO
-        "blur",
-        # "bureaucrawl",
-        "celo",
-        "chainlink",
-        "circle",
-        "cofund",
-        "consensus-specs",
-        "corestake",
-        "cosmix",
-        "cow-protocol",
-        "degate",
-        "disperse",
-        "ekubo",
-        "ens",
-        "enso",
-        "ethena",
-        "ethos",
-        # "feral-file", # NFT
-        "figment",
-        "flare",
-        # "flyingtulip", # NFT
-        "glue",
-        # "gondi", # NFT
-        "harbor",
-        "hyperliquid",
-        "kiln",
-        "kyberswap",
-        "layerswap",
-        # "ledgerquest", # Not used much
-        "lens",
-        "lido",
-        "lifi",
-        "livepeer",
-        "llamapay",
-        "localcoinswap",
-        "lombard",
-        # "m0", Cross-chain. Not merged in FW yet. TODO
-        "maya",
-        "metamask",
-        "midas",
-        "morpho", # Multicall. Not merged in FW yet. TODO
-        "nami",
-        "ocarina-trade",
-        "okx",
-        "ondo-finance",
-        "opencover",
-        # "opensea", # NFT
-        "ophis",
-        "p2p",
-        "paraswap",
-        "pendle",
-        "permit",
-        # "poap", # Discontinued
-        "polygon",
-        "porto",
-        "propeller-heads",
-        "puddleswap",
-        "quickswap",
-        "railgun",
-        "railnet",
-        # "rarible", NFT
-        "relay",
-        "robinhood",
-        "rocketpool",
-        # "safe",
-        "serenita", # Multicall. Not merged in FW yet. TODO
-        "sky",
-        "slice",
-        "smartcredit",
-        "stakedotlink",
-        "starkgate",
-        "superrare",
-        "surge",
-        "sushi",
-        # "swell", Discontinued
-        "swft",
-        "swissborg",
-        "symbiotic",
-        "tally",
-        "teraswap",
-        "tesseract",
-        "tether",
-        "thorchain",
-        "threshold",
-        "transient-labs",
-        "transit",
-        "uma",
-        "uniswap",
-        "walletconnect",
-        "weth",
-        "wormhole",
-        "yieldxyz",
-        # "zama", # TODO
-        "zkstables",
-        "zksync",
-    }
-)
+CLEAR_SIGNING_PROVIDERS_PATH = Path(__file__).parent / "clear_signing_providers.json"
+
+
+def _load_enabled_providers() -> frozenset[str]:
+    providers = load_json_file(CLEAR_SIGNING_PROVIDERS_PATH)
+    return frozenset(
+        name for name, info in providers.items() if info["status"] == "included"
+    )
+
+
+ENABLED_PROVIDERS = _load_enabled_providers()
 
 
 def _get_testnet_status(*strings: str) -> bool:
