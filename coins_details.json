@@ -12234,10 +12234,12 @@
   },
   "advanced-micro-devices-stove-tokenized-stock": {
    "coingecko_id": "advanced-micro-devices-stove-tokenized-stock",
-   "id": "erc20:arb1:0xfcf8a981faef857b294c97485e89fe0317dd416d",
+   "id": "erc20:bnb:0xfb618679a73391fa0b048a20d43c6ae306da2288",
    "name": "Advanced Micro Devices (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "AMDS",
    "support": {
@@ -16479,36 +16481,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "ai-caricature": {
-   "coingecko_id": "ai-caricature",
-   "id": "solana:sDLRYc96bWkJCVgRaR8FTvokw2iSg8bSQrHR7vHpump",
-   "name": "Ai Caricature",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "CARICATURE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -21851,36 +21823,6 @@
     }
    ]
   },
-  "aletheia": {
-   "coingecko_id": "aletheia",
-   "id": "solana:6Xx8p2WmY1Uk2GD35uxhEyuniNrVEeSu3CUThb8Upump",
-   "name": "Aletheia",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "ALETHEIA",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "alexanderelorenzo": {
    "coingecko_id": "alexanderelorenzo",
    "id": "erc20:base:0xf426daeecf204f71dcabbca92e89db47b15cd141",
@@ -25109,10 +25051,12 @@
   },
   "alphabet-a-stove-tokenized-stock": {
    "coingecko_id": "alphabet-a-stove-tokenized-stock",
-   "id": "erc20:arb1:0xbb7dd7e3ec6de8a16f8845690993da4a0a9388ab",
+   "id": "erc20:bnb:0x94a49f4e6ef436687ddbfc703895989a028d50ce",
    "name": "Alphabet-A (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "GOOGLS",
    "support": {
@@ -28720,10 +28664,12 @@
   },
   "american-airlines-stove-tokenized-stock": {
    "coingecko_id": "american-airlines-stove-tokenized-stock",
-   "id": "erc20:arb1:0xb41e59b27fcd33de0825e07d1d79261542081293",
+   "id": "erc20:bnb:0x81494ae877c8daabb9392a12f6acdb027719950b",
    "name": "American Airlines (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "AALS",
    "support": {
@@ -43464,6 +43410,36 @@
     }
    ]
   },
+  "army-5": {
+   "coingecko_id": "army-5",
+   "id": "solana:ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh",
+   "name": "ARMY",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "ARMY",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
   "arok-vc": {
    "coingecko_id": "arok-vc",
    "id": "solana:Cwe5k2iEy8dt7vCGY93GBrqQS4FWyac6pQjvjLcPD6qp",
@@ -44565,36 +44541,6 @@
     }
    ]
   },
-  "artificial-girlfriend-intelligence": {
-   "coingecko_id": "artificial-girlfriend-intelligence",
-   "id": "solana:EJRs2ephB8kZX1w196DBt7q3uvLAVqs6LEVgXEwhpump",
-   "name": "ArtificialGirlfriendIntelligence",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "AGI",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "artificial-girlfriend-intelligence-2": {
    "coingecko_id": "artificial-girlfriend-intelligence-2",
    "id": "erc20:robinhoodchain:0xfa31d04462746aaa24bc7e5626403e09e4b106ec",
@@ -44985,66 +44931,6 @@
     }
    ]
   },
-  "artsted": {
-   "coingecko_id": "artsted",
-   "id": "erc20:base:0x0a455245148fa54129d8266f5d8742dd0d05f0c6",
-   "name": "ARTSTED",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "ARTS",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "artyfact": {
-   "coingecko_id": "artyfact",
-   "id": "erc20:bnb:0x617cab4aaae1f8dfb3ee138698330776a1e1b324",
-   "name": "Artyfact",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "ARTY",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "arvo": {
    "coingecko_id": "arvo",
    "id": "erc20:robinhoodchain:0x6457da6fca3c807b7f430770dbbe8ab5a767234a",
@@ -45398,36 +45284,6 @@
     "morph-l2"
    ],
    "shortcut": "RASX",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "asenseai": {
-   "coingecko_id": "asenseai",
-   "id": "erc20:eth:0xc552b5706baa14c1f0104e95380ea3dc102a481f",
-   "name": "AsenseAI",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "ASENSE",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -50500,6 +50356,36 @@
     }
    ]
   },
+  "aurora-innovation-inc-coinbase-tokenized-stock": {
+   "coingecko_id": "aurora-innovation-inc-coinbase-tokenized-stock",
+   "id": "erc20:base:0xb200000000000000000000cf62d7125cc77d2f96",
+   "name": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)",
+   "networks": [
+    "base"
+   ],
+   "shortcut": "AURC",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "aurora-innovation-inc-robinhood-token": {
    "coingecko_id": "aurora-innovation-inc-robinhood-token",
    "id": "erc20:robinhoodchain:0x373c06c4f7bde527d7dae4ba169e42b55e393ced",
@@ -52717,36 +52603,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "average-guy": {
-   "coingecko_id": "average-guy",
-   "id": "solana:9LQ3ruKXhXoMJk5334bunknq1kUErXJjdFkAJXrapump",
-   "name": "Average Guy",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "AVERAGEGUY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -56502,36 +56358,6 @@
     }
    ]
   },
-  "baby-rage": {
-   "coingecko_id": "baby-rage",
-   "id": "solana:t7rBF8JNqENeDAy7U2PRYYhbbT24qJ8mzFZmpDMpump",
-   "name": "Baby Rage",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BABYRAGE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "baby-samo-coin": {
    "coingecko_id": "baby-samo-coin",
    "id": "solana:Uuc6hiKT9Y6ASoqs2phonGGw2LAtecfJu9yEohppzWH",
@@ -59685,36 +59511,6 @@
     }
    ]
   },
-  "bakso": {
-   "coingecko_id": "bakso",
-   "id": "solana:FqnqT1GKi8S4Gyk5wnSKvJjXW48HqGtKJt9WS4o2pump",
-   "name": "BAKSO",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BAKSO",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "balajis": {
    "coingecko_id": "balajis",
    "id": "erc20:base:0xcaf75598b8b9a6e645b60d882845d361f549f5ec",
@@ -61065,36 +60861,6 @@
     }
    ]
   },
-  "bane": {
-   "coingecko_id": "bane",
-   "id": "solana:BMocPvavt5CLXvJpQohTRbg17WhPMfkFxibHEQpSpump",
-   "name": "bane",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "$BANE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "bangchain-ai": {
    "coingecko_id": "bangchain-ai",
    "id": "solana:8SVVCGzYwnAkDwwvc5fSHZdCenUyhPccnGirWecVpump",
@@ -61133,36 +60899,6 @@
     "robinhood"
    ],
    "shortcut": "BANGERCAT",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "bangkit": {
-   "coingecko_id": "bangkit",
-   "id": "erc20:base:0x262a9f4e84efa2816d87a68606bb4c1ea3874bf1",
-   "name": "Bangkit",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "BKIT",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -61352,7 +61088,8 @@
    "name": "Bank of America (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "BACS",
    "support": {
@@ -64244,36 +63981,6 @@
     "base"
    ],
    "shortcut": "BASEFOREVER",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "basefrog": {
-   "coingecko_id": "basefrog",
-   "id": "erc20:base:0x1308ae20e66e43d575a76b5dfb30771a50c9256a",
-   "name": "BaseFrog",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "BFROG",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -80817,6 +80524,36 @@
     }
    ]
   },
+  "blip": {
+   "coingecko_id": "blip",
+   "id": "solana:2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+   "name": "Blip",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "BLIP",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
   "blitz": {
    "coingecko_id": "blitz",
    "id": "erc20:pls:0x05af3a42f897da27130bd32ca4146dfdf9281885",
@@ -82032,36 +81769,6 @@
     "ethereum"
    ],
    "shortcut": "BLOCKYBOY",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "bloodboy": {
-   "coingecko_id": "bloodboy",
-   "id": "erc20:eth:0x6abaf438f098f75c5892e1fabf08b1896c805967",
-   "name": "Bloodboy",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "BLOOD",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -83320,36 +83027,6 @@
     "base"
    ],
    "shortcut": "BLUECHIP",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "blueclaw": {
-   "coingecko_id": "blueclaw",
-   "id": "erc20:base:0x35bf529320899d661803d2794c8084dc1dc28599",
-   "name": "BlueClaw",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "BCLAW",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -84642,36 +84319,6 @@
     }
    ]
   },
-  "bns-token": {
-   "coingecko_id": "bns-token",
-   "id": "erc20:eth:0x19e2a43fbbc643c3b2d9667d858d49cad17bc2b5",
-   "name": "BNS",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "BNS",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "bnsd-finance": {
    "coingecko_id": "bnsd-finance",
    "id": "erc20:eth:0x668dbf100635f593a3847c0bdaf21f0a09380188",
@@ -85135,36 +84782,6 @@
   "bobby-the-cat": {
    "coingecko_id": "bobby-the-cat",
    "id": "solana:2XYgocKz9MvkNVVyj85kdM2VxsUwrJeQUZVD4qmD4dYT",
-   "name": "Bobby The Cat",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BTC",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "bobby-the-cat-2": {
-   "coingecko_id": "bobby-the-cat-2",
-   "id": "solana:BoBBYtpE2kpAJwh5TPPky72KND2cWmtdYa63bqo2yiKs",
    "name": "Bobby The Cat",
    "networks": [
     "solana"
@@ -88481,36 +88098,6 @@
     }
    ]
   },
-  "booty": {
-   "coingecko_id": "booty",
-   "id": "solana:bootyAfCh1eSQeKhFaDjN9Pu6zwPmAoQPoJWVuPasjJ",
-   "name": "BOOTY",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BOOTY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "booty-2": {
    "coingecko_id": "booty-2",
    "id": "erc20:avax:0x4a5bb433132b7e7f75d6a9a3e4136bb85ce6e4d5",
@@ -88684,6 +88271,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "bopzop": {
+   "coingecko_id": "bopzop",
+   "id": "solana:2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
+   "name": "bopzop",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "BOPZOP",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -89370,7 +88987,8 @@
    "name": "Boston Scientific (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "BSXS",
    "support": {
@@ -89891,36 +89509,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "bowie-2": {
-   "coingecko_id": "bowie-2",
-   "id": "solana:FPZhuPKkhgNpTGvZmx7SoBLuGDCffiZT6qvqGDmkpump",
-   "name": "Bowie",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BOWIE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -93548,32 +93136,6 @@
     }
    ]
   },
-  "bridged-wrapped-steth-fuse": {
-   "coingecko_id": "bridged-wrapped-steth-fuse",
-   "id": "erc20:fuse:0x2931b47c2cee4febad348ba3d322cb4a17662c34",
-   "name": "Bridged Wrapped stETH (Fuse)",
-   "networks": [
-    "fuse"
-   ],
-   "shortcut": "WSTETH",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "bridged-wrapped-steth-gnosis": {
    "coingecko_id": "bridged-wrapped-steth-gnosis",
    "id": "erc20:gno:0x6c76971f98945ae98dd7d4dfca8711ebea946ea6",
@@ -94222,36 +93784,6 @@
     }
    ]
   },
-  "bro-3": {
-   "coingecko_id": "bro-3",
-   "id": "solana:BdDUwvG4ozPFi7mR8RACmdgKztTJ9ZGFHvofD7ubpump",
-   "name": "Bro",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BRO",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "bro-4": {
    "coingecko_id": "bro-4",
    "id": "solana:8wbxHYCKbGimALpDvNkxcvzGm1tAG4GN69Jzfejtpump",
@@ -94600,10 +94132,12 @@
   },
   "broadcom-stove-tokenized-stock": {
    "coingecko_id": "broadcom-stove-tokenized-stock",
-   "id": "erc20:arb1:0x7e69c73c71eac1bd3e6a7a3ed7f64e25ae6a90b4",
+   "id": "erc20:bnb:0x147f65a37337b8aa3dadde8d73b63947eefd100e",
    "name": "Broadcom (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "AVGOS",
    "support": {
@@ -95056,6 +94590,36 @@
     "ethereum"
    ],
    "shortcut": "BRKL",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "bron": {
+   "coingecko_id": "bron",
+   "id": "erc20:eth:0xba2c598e11ed093079cc324fca5bbba99f616e83",
+   "name": "Bron",
+   "networks": [
+    "ethereum"
+   ],
+   "shortcut": "BRON",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -96674,36 +96238,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "bug": {
-   "coingecko_id": "bug",
-   "id": "erc20:eth:0x89fd2d8fd8d937f55c89b7da3ceed44fa27e4a81",
-   "name": "Bug",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "BUG",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -99942,36 +99476,6 @@
     }
    ]
   },
-  "but-why": {
-   "coingecko_id": "but-why",
-   "id": "solana:5EvPAtkL5r8PhGedwafiTvDDLi5JoqZMyiSQFfUvpump",
-   "name": "but why?",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BUTWHY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "butler": {
    "coingecko_id": "butler",
    "id": "erc20:base:0x84b9c2be78ad93843c96c106a22f12ccb2cfdb07",
@@ -100250,36 +99754,6 @@
     "robinhood"
    ],
    "shortcut": "BUTTERCOIN",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "butterfly-miracle": {
-   "coingecko_id": "butterfly-miracle",
-   "id": "erc20:bnb:0x6c104b6b8f61236fda2b751ccdebcc00a11c7777",
-   "name": "Butterfly Miracle",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "\u8774\u8776\u5947\u8ff9",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -100610,36 +100084,6 @@
     "solana"
    ],
    "shortcut": "BTC",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "buy-the-forehead": {
-   "coingecko_id": "buy-the-forehead",
-   "id": "solana:8mejbHqzKhPZvZ6j3vikLrbi4GsggZ3UJrBcYdGvpump",
-   "name": "BUY THE FOREHEAD",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "FOREHEAD",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -109374,36 +108818,6 @@
     }
    ]
   },
-  "cbdc": {
-   "coingecko_id": "cbdc",
-   "id": "erc20:eth:0xe07c41e9cdf7e0a7800e4bbf90d414654fd6413d",
-   "name": "CBDC",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "CBDC",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "cboe-global-markets-dinari-tokenized-stock": {
    "coingecko_id": "cboe-global-markets-dinari-tokenized-stock",
    "id": "erc20:eth:0x480d1a08a9d76420d0f534f3195e6911453c83dc",
@@ -112749,36 +112163,6 @@
     "binance-smart-chain"
    ],
    "shortcut": "AWARE",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "chainback": {
-   "coingecko_id": "chainback",
-   "id": "erc20:eth:0xc7f950271d118a5bdf250dffc39128dcced8472c",
-   "name": "Chainback",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "ARCHIVE",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -118046,36 +117430,6 @@
     }
    ]
   },
-  "chippy": {
-   "coingecko_id": "chippy",
-   "id": "solana:3T9mBXQzfAn8Rf1LKDutvGMTd1EruJbFh3cM7MSMq3Py",
-   "name": "Chippy",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "CHIPPY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "chirper-ai": {
    "coingecko_id": "chirper-ai",
    "id": "solana:Cy7rUZ5rK2ukitsAVVfK5Kn8t35TR417RRuURPWoRBAF",
@@ -118806,66 +118160,6 @@
     "robinhood"
    ],
    "shortcut": "CHWDR",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "chrema-coin": {
-   "coingecko_id": "chrema-coin",
-   "id": "erc20:pol:0x61ca155f1660b0af117ed00321d1c3ee264ef943",
-   "name": "Chrema Coin",
-   "networks": [
-    "polygon-pos"
-   ],
-   "shortcut": "CRMC",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "christ-is-king": {
-   "coingecko_id": "christ-is-king",
-   "id": "erc20:base:0xb5d409f6e679b0f89a669ac9714173177683eb7c",
-   "name": "Christ Is King",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "CIK",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -120362,7 +119656,8 @@
    "name": "Cipher Digital (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "CIFRS",
    "support": {
@@ -122716,36 +122011,6 @@
     }
    ]
   },
-  "claus": {
-   "coingecko_id": "claus",
-   "id": "erc20:robinhoodchain:0xb18a4bcf9018bedb1fcb90ed80f87087151c09f4",
-   "name": "Claus",
-   "networks": [
-    "robinhood"
-   ],
-   "shortcut": "CLAUS",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "claus-2": {
    "coingecko_id": "claus-2",
    "id": "erc20:robinhoodchain:0x163015276f3244bc2ccb78b4d69cc8a4069effac",
@@ -122833,36 +122098,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "claw-mode": {
-   "coingecko_id": "claw-mode",
-   "id": "solana:EahUihCyvsJVg8wWafXc5ytxaReFXms514wKvmBQcLAw",
-   "name": "Claw Mode",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "CLAW",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -123407,36 +122642,6 @@
     }
    ]
   },
-  "clawshi": {
-   "coingecko_id": "clawshi",
-   "id": "erc20:base:0x6a54aa801607a09f11be4f83fcc324696163bb07",
-   "name": "Clawshi",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "CLAWSHI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "clawvatar": {
    "coingecko_id": "clawvatar",
    "id": "erc20:base:0x1f86071a55bdee5601687679a2947b3bf1f24ba3",
@@ -123907,36 +123112,6 @@
     "morph-l2"
    ],
    "shortcut": "RCLW",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "clecoin": {
-   "coingecko_id": "clecoin",
-   "id": "erc20:avax:0x9987b9992ecf263318c7701392c3fd6450bc8847",
-   "name": "CLECOIN",
-   "networks": [
-    "avalanche"
-   ],
-   "shortcut": "CLE",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -124525,36 +123700,6 @@
     }
    ]
   },
-  "cloudai": {
-   "coingecko_id": "cloudai",
-   "id": "erc20:base:0x2425598dd959e47a294a737ee4104316864817cf",
-   "name": "CloudAI",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "CLOUD",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "cloudbank": {
    "coingecko_id": "cloudbank",
    "id": "erc20:bnb:0x800d454a087fac862d6336e46136e95d6a074fe1",
@@ -125069,32 +124214,6 @@
      "name": "NuFi",
      "url": "https://nu.fi"
     },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "clu": {
-   "coingecko_id": "clu",
-   "id": "erc20:abstract:0xce286666021d2441c16dd6023c5efaa783f91ff4",
-   "name": "CLU",
-   "networks": [
-    "abstract"
-   ],
-   "shortcut": "CLU",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -134906,7 +134025,8 @@
    "name": "CoreWeave (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "CRWVS",
    "support": {
@@ -134966,36 +134086,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "corex": {
-   "coingecko_id": "corex",
-   "id": "erc20:bnb:0xf9a2e332b1ecd3d6ab51618432d68c8d5995c992",
-   "name": "COREX",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "CORX",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
     },
     {
      "name": "MetaMask",
@@ -142161,36 +141251,6 @@
     }
    ]
   },
-  "crypto-index-pool": {
-   "coingecko_id": "crypto-index-pool",
-   "id": "erc20:arb1:0xd7a892f28dedc74e6b7b33f93be08abfc394a360",
-   "name": "Crypto Index Pool",
-   "networks": [
-    "arbitrum-one"
-   ],
-   "shortcut": "CIP",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "crypto-is-a-joke": {
    "coingecko_id": "crypto-is-a-joke",
    "id": "solana:o86kpPZy4Vo37Pdg3SBkmzgTNhkAM2sfghirvgSpump",
@@ -144361,36 +143421,6 @@
     }
    ]
   },
-  "curly": {
-   "coingecko_id": "curly",
-   "id": "solana:4gWDfyqELKDoVv1xv3NczHEpMgWDg5kDXZMHmvsypump",
-   "name": "Curly",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "CURLY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "currenc-group-inc": {
    "coingecko_id": "currenc-group-inc",
    "id": "erc20:eth:0x0885f310222f3c8d237b36861d1a84e551cd4aa3",
@@ -144840,36 +143870,6 @@
     "polygon-pos"
    ],
    "shortcut": "CVPAD",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "cv3": {
-   "coingecko_id": "cv3",
-   "id": "erc20:base:0x7f2c169e3243da4e03acd95a45fbaa96aaeb2803",
-   "name": "CV3",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "CV3AI",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -145910,36 +144910,6 @@
     "base"
    ],
    "shortcut": "CYPR",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "cypher-3": {
-   "coingecko_id": "cypher-3",
-   "id": "erc20:eth:0xa279ca693d66fe65ba0062d0218578f424249dfd",
-   "name": "Cypher",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "CYPH",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -151706,36 +150676,6 @@
     }
    ]
   },
-  "decrypting": {
-   "coingecko_id": "decrypting",
-   "id": "erc20:base:0x1dce1604933dafb2c894481c631db34134738a7d",
-   "name": "Decrypting",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "DCRYPT",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "decubate": {
    "coingecko_id": "decubate",
    "id": "erc20:bnb:0xeac9873291ddaca754ea5642114151f3035c67a2",
@@ -155771,36 +154711,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "department-of-gains-coin": {
-   "coingecko_id": "department-of-gains-coin",
-   "id": "solana:313t1ZZcLBEmw4uWRjSei1xCDEK4B73KqawJ5xfCpump",
-   "name": "Department Of Gains Coin",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "D.O.G.C",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -167797,36 +166707,6 @@
     }
    ]
   },
-  "doge-rocket": {
-   "coingecko_id": "doge-rocket",
-   "id": "erc20:bnb:0x4a1c76b8e8b347e1852352ea931bfe649fc64444",
-   "name": "DOGE ROCKET",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "ROCKET",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "dogeai": {
    "coingecko_id": "dogeai",
    "id": "erc20:eth:0xd31e53966bf212e860d48a3a8651a23d09a7fdc3",
@@ -170402,36 +169282,6 @@
     }
    ]
   },
-  "dolphin": {
-   "coingecko_id": "dolphin",
-   "id": "solana:ZFwVfRtyQw4ark6ci6SNdvgMvTk4iDmb8RZU1SqBAGS",
-   "name": "Dolphin",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "DOLPHIN",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "dolphin-2": {
    "coingecko_id": "dolphin-2",
    "id": "erc20:base:0xed664536023d8e4b1640c394777d34abaff1df8f",
@@ -170885,36 +169735,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "don-t-buy-this-coin": {
-   "coingecko_id": "don-t-buy-this-coin",
-   "id": "solana:BUAv6q4v5E2Pt5ms15uzxhFF1L6rXsG5i4NmSim9pump",
-   "name": "Don't buy this coin",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "DBTC",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -172472,36 +171292,6 @@
     "solana"
    ],
    "shortcut": "2Z",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "doublezero-staked-sol": {
-   "coingecko_id": "doublezero-staked-sol",
-   "id": "solana:Gekfj7SL2fVpTDxJZmeC46cTYxinjB6gkAnb6EGT6mnn",
-   "name": "DoubleZero Staked SOL",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "DZSOL",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -174972,45 +173762,6 @@
     {
      "name": "Trezor Suite",
      "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "ducky-3": {
-   "coingecko_id": "ducky-3",
-   "id": "erc20:bnb:0x804c3f94a9d693ec35afe8d140098e5046816495",
-   "name": "DUCKY",
-   "networks": [
-    "binance-smart-chain",
-    "solana"
-   ],
-   "shortcut": "DUCKY",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     },
     {
      "name": "MetaMask",
@@ -179196,36 +177947,6 @@
     }
    ]
   },
-  "edum": {
-   "coingecko_id": "edum",
-   "id": "erc20:eth:0xac9518ba93eeb2336a03137d254d8cc2e4d0fa38",
-   "name": "EDUM",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "EDUM",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "eduvantage-ai": {
    "coingecko_id": "eduvantage-ai",
    "id": "solana:7a8JSTTMnynE689y1AvxHTywdQVFdpfdE61rPvgzpump",
@@ -180466,66 +179187,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "ekubo-stock-liquidity-token": {
-   "coingecko_id": "ekubo-stock-liquidity-token",
-   "id": "erc20:robinhoodchain:0x570c5aa79c798e7a418412cc8399ae5bcce570c5",
-   "name": "Ekubo Stock Liquidity Token",
-   "networks": [
-    "robinhood"
-   ],
-   "shortcut": "STONX",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "el-dorito": {
-   "coingecko_id": "el-dorito",
-   "id": "solana:FgWto1nfArQTpg3o74sYkti753caPfHNXHG8CkedDpMg",
-   "name": "El Dorito",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "DORITO",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -190338,6 +188999,7 @@
     "base",
     "cronos",
     "ethereum",
+    "ink",
     "optimistic-ethereum",
     "plasma",
     "solana",
@@ -195785,36 +194447,6 @@
     }
    ]
   },
-  "fapcoin-2": {
-   "coingecko_id": "fapcoin-2",
-   "id": "solana:J5CpjMaYHYdZu2WBUPT79mALDJM14FKCiVVPwUDcpump",
-   "name": "FAPCOIN",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "FAPCOIN",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "fapcoin-3": {
    "coingecko_id": "fapcoin-3",
    "id": "solana:GvhKJQGSLsPN49AM4cHS6YSDZysPmP5zq3E3Shwubonk",
@@ -196535,36 +195167,6 @@
     "solana"
    ],
    "shortcut": "FARTGIRL",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "fartgoat-2": {
-   "coingecko_id": "fartgoat-2",
-   "id": "solana:HS9MCtW3Q2R3GV2fjPTkSL66tGfNQaSMvjuSz4Hx5wCP",
-   "name": "FARTGOAT",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "FARTGOAT",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -197470,36 +196072,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "fdrive-coin": {
-   "coingecko_id": "fdrive-coin",
-   "id": "erc20:pol:0x40445993b0122456ec9e5c679f4f0485e1a5b474",
-   "name": "FDrive Coin",
-   "networks": [
-    "polygon-pos"
-   ],
-   "shortcut": "FDC",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -200816,36 +199388,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "financial-freedom-2": {
-   "coingecko_id": "financial-freedom-2",
-   "id": "solana:758yZPp2QEmrMgMACiUS2K2sTLsfSw9NprWoGxdxbonk",
-   "name": "Financial Freedom",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "FF",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -205200,36 +203742,6 @@
     }
    ]
   },
-  "floof": {
-   "coingecko_id": "floof",
-   "id": "solana:3jzdrXXKxwkBk82u2eCWASZLCKoZs1LQTg87HBEAmBJw",
-   "name": "FLOOF",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "FLOOF",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "floor": {
    "coingecko_id": "floor",
    "id": "erc20:robinhoodchain:0x8ad25c65587979533fa1ca0d2194a76d5bae305d",
@@ -206413,66 +204925,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "fluid-wrapped-ether": {
-   "coingecko_id": "fluid-wrapped-ether",
-   "id": "erc20:eth:0x90551c1795392094fe6d29b758eccd233cfaa260",
-   "name": "Fluid Wrapped Ether",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "FWETH",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "fluid-wrapped-staked-eth": {
-   "coingecko_id": "fluid-wrapped-staked-eth",
-   "id": "erc20:eth:0x2411802d8bea09be0af8fd8d08314a63e706b29c",
-   "name": "Fluid Wrapped Staked ETH",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "FWSTETH",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
     },
     {
      "name": "MetaMask",
@@ -209249,6 +207701,36 @@
     }
    ]
   },
+  "forevers": {
+   "coingecko_id": "forevers",
+   "id": "erc20:eth:0xa392bb3be681535bd3bac31b12098745a8c921aa",
+   "name": "FOREVERS",
+   "networks": [
+    "ethereum"
+   ],
+   "shortcut": "FRVRS",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "forg": {
    "coingecko_id": "forg",
    "id": "erc20:eth:0x99420584706e47b1c5198cd80fef64d09f94adf1",
@@ -209472,7 +207954,8 @@
    "name": "Forgent Power Solutions (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "FPSS",
    "support": {
@@ -213880,36 +212363,6 @@
     }
    ]
   },
-  "frog-x-toad-6900": {
-   "coingecko_id": "frog-x-toad-6900",
-   "id": "erc20:eth:0xe41caa3b971fb35c6872eee02ff6b0dbc6eb9fa2",
-   "name": "Frog X Toad 6900",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "FXT",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "frogbull": {
    "coingecko_id": "frogbull",
    "id": "solana:BDbNwA95183CdqUhx2P6R3fWXbefubVbx2wNnCp6pump",
@@ -215889,6 +214342,36 @@
     "solana"
    ],
    "shortcut": "FUNLESS",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
+  "funny-money-2": {
+   "coingecko_id": "funny-money-2",
+   "id": "solana:GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+   "name": "Funny Money",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "FUNNY",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -220566,36 +219049,6 @@
     }
    ]
   },
-  "gateway-to-mars": {
-   "coingecko_id": "gateway-to-mars",
-   "id": "erc20:eth:0xc3d2b3e23855001508e460a6dbe9f9e3116201af",
-   "name": "GATEWAY TO MARS",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "MARS",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "gatsby-inu-new": {
    "coingecko_id": "gatsby-inu-new",
    "id": "erc20:eth:0x5d0ebc4ec5ac18d30512fb6287886245061b3dbd",
@@ -223280,36 +221733,6 @@
     }
    ]
   },
-  "generative-intelligence": {
-   "coingecko_id": "generative-intelligence",
-   "id": "solana:7uerT1tMCury3t6HHhAMbBmq7t75dP9H4T9ug8AKpump",
-   "name": "Generative Intelligence",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "GEN",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "generative-market-explorer": {
    "coingecko_id": "generative-market-explorer",
    "id": "erc20:base:0x56ca7ea740f54501cc6ffb2b6fb9ba46eaf8b51c",
@@ -224101,36 +222524,6 @@
     }
    ]
   },
-  "geojam": {
-   "coingecko_id": "geojam",
-   "id": "erc20:eth:0x23894dc9da6c94ecb439911caf7d337746575a72",
-   "name": "Geojam",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "JAM",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "geom": {
    "coingecko_id": "geom",
    "id": "solana:6dX5M8DY6VTFtVRX5yzWn9RE4MkJTyoAVbAodk6cpump",
@@ -224429,36 +222822,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "get-bagged": {
-   "coingecko_id": "get-bagged",
-   "id": "solana:DpFkEmSqYBd2vq1yPHa2awRGwYT55ksAczpF9YepBAGS",
-   "name": "Get Bagged",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "BAGGED",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -224954,36 +223317,6 @@
     "solana"
    ],
    "shortcut": "GHOST",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "ghostwifhat": {
-   "coingecko_id": "ghostwifhat",
-   "id": "solana:Cc3voFEFTrGmnhnP8x77ncZ6pivG8Kk9ir1t8AhBBaby",
-   "name": "Ghostwifhat",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "GIF",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -235904,36 +234237,6 @@
     }
    ]
   },
-  "grape-2-2": {
-   "coingecko_id": "grape-2-2",
-   "id": "erc20:eth:0xec70ff4a5b09110e4d20ada4f2db4a86ec61fac6",
-   "name": "Grape",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "GRP",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "graphai": {
    "coingecko_id": "graphai",
    "id": "erc20:base:0x3489256febdb1dc930dc3743617ad387cd6d3568",
@@ -238125,6 +236428,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "grokami": {
+   "coingecko_id": "grokami",
+   "id": "solana:AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
+   "name": "GROKAMI",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "GROKAMI",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -245022,36 +243355,6 @@
     }
    ]
   },
-  "heavenland-hto": {
-   "coingecko_id": "heavenland-hto",
-   "id": "solana:htoHLBJV1err8xP5oxyQdV2PLQhtVjxLXpKB7FsgJQD",
-   "name": "Heavenland HTO",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "HTO",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "heavier": {
    "coingecko_id": "heavier",
    "id": "solana:4tkupXEGfbYPCVN37CagviJd3tgWnudT9avKZvouT3Dm",
@@ -245149,7 +243452,8 @@
    "name": "Hecla Mining (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "HLS",
    "support": {
@@ -250400,32 +248704,6 @@
     }
    ]
   },
-  "hocus-pocus-finance": {
-   "coingecko_id": "hocus-pocus-finance",
-   "id": "erc20:pls:0xd22e78c22d7e77229d60cc9fc57b0e294f54488e",
-   "name": "Hocus Pocus Finance",
-   "networks": [
-    "pulsechain"
-   ],
-   "shortcut": "HOC",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "hodl": {
    "coingecko_id": "hodl",
    "id": "solana:58UC31xFjDJhv1NnBF73mtxcsxN92SWjhYRzbfmvDREJ",
@@ -250854,6 +249132,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "hokori": {
+   "coingecko_id": "hokori",
+   "id": "solana:5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+   "name": "HOKORI",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "HKR",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -252245,36 +250553,6 @@
     "T3W1": true
    },
    "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "hood-inu": {
-   "coingecko_id": "hood-inu",
-   "id": "erc20:robinhoodchain:0xee049979960d5e42b389b941ec45790ca7b6e1f7",
-   "name": "Hood Inu",
-   "networks": [
-    "robinhood"
-   ],
-   "shortcut": "HI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -254905,36 +253183,6 @@
     }
    ]
   },
-  "house-gold": {
-   "coingecko_id": "house-gold",
-   "id": "solana:BR4sacH5vBdoJsdV7aC3X4JZTAAtBPFsDEQsGLy3pump",
-   "name": "House + Gold",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "HOLD",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "house-of-the-people": {
    "coingecko_id": "house-of-the-people",
    "id": "solana:7cdrkiEUHp2d9BpUUCc2s7biPoA3AuRv7KRTzC8qpump",
@@ -257218,6 +255466,36 @@
    "coingecko_id": "huss",
    "id": "solana:3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
    "name": "HUSS",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "HUSS",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
+  "huss-2": {
+   "coingecko_id": "huss-2",
+   "id": "solana:CUg7AzWL5p8imZVqqdjEPgRhUsXAkBMW5JxkSJ9fpump",
+   "name": "Huss",
    "networks": [
     "solana"
    ],
@@ -259703,36 +257981,6 @@
     }
    ]
   },
-  "hypurliqwid": {
-   "coingecko_id": "hypurliqwid",
-   "id": "solana:iJMcUZNW9KXVXwkTMJMXZWgGrs8EPwVUK7xxHvxpump",
-   "name": "hypurliqwid",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "HYPU",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "hypurr-fun": {
    "coingecko_id": "hypurr-fun",
    "id": "erc20:hype:0xa320d9f65ec992eff38622c63627856382db726c",
@@ -261520,36 +259768,6 @@
     "T3W1": true
    },
    "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "idena": {
-   "coingecko_id": "idena",
-   "id": "erc20:bnb:0x0de08c1abe5fb86dd7fd2ac90400ace305138d5b",
-   "name": "Idena",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "IDNA",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -270860,10 +269078,13 @@
   },
   "invesco-qqq-trust-series-1-dinari-tokenized-etf": {
    "coingecko_id": "invesco-qqq-trust-series-1-dinari-tokenized-etf",
-   "id": "erc20:hype:0xd1234e7dc6c710e9f95c4eec5f90907d0db2daf1",
+   "id": "erc20:eth:0xbb19ea4de2fcd217ca5e4bd413adc49b52855b2b",
    "name": "Invesco QQQ Trust, Series 1 (Dinari Tokenized ETF)",
    "networks": [
+    "arbitrum-one",
     "avalanche",
+    "base",
+    "ethereum",
     "hyperevm"
    ],
    "shortcut": "QQQ",
@@ -271918,32 +270139,6 @@
     "iotex"
    ],
    "shortcut": "GEOD",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "iotube-bridged-xnet-iotex": {
-   "coingecko_id": "iotube-bridged-xnet-iotex",
-   "id": "erc20:iotex-mainnet:0x52df59be0be8abdabba9e3862c8c0f1f8b3fe9ca",
-   "name": "ioTube Bridged XNET (IoTeX)",
-   "networks": [
-    "iotex"
-   ],
-   "shortcut": "XNET",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -280532,36 +278727,6 @@
     }
    ]
   },
-  "japanese-pygmy-hippo": {
-   "coingecko_id": "japanese-pygmy-hippo",
-   "id": "erc20:eth:0x3a7ed34c31e88a65184de33ea217226e9245cb40",
-   "name": "Japanese Pygmy Hippo",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "UTA",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "jargonquest": {
    "coingecko_id": "jargonquest",
    "id": "erc20:bnb:0x9c30537f0116be1cceb1397ae0b1cb6792647d79",
@@ -281034,6 +279199,36 @@
     "ethereum"
    ],
    "shortcut": "JAY",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "jazz": {
+   "coingecko_id": "jazz",
+   "id": "erc20:robinhoodchain:0x1f243c6638a6becd787f326b240227687a3835bc",
+   "name": "JAZZ",
+   "networks": [
+    "robinhood"
+   ],
+   "shortcut": "JAZZ",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -282015,6 +280210,36 @@
     "solana"
    ],
    "shortcut": "JELLYBEAN",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
+  "jellykit": {
+   "coingecko_id": "jellykit",
+   "id": "solana:As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+   "name": "Jellykit",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "JELLYKIT",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -283447,36 +281672,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "john-mcaifee": {
-   "coingecko_id": "john-mcaifee",
-   "id": "solana:86QASyebqezuPdbbkWyYMK5jmTAL1td1SuqobeKEpump",
-   "name": "John McAIfee",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "MCAIFEE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -285927,36 +284122,6 @@
     }
    ]
   },
-  "just-a-chart-guy": {
-   "coingecko_id": "just-a-chart-guy",
-   "id": "solana:HFyN8wr8B9AY5VeWgWTaWxSowVjpkXnDjPJ7DJUrpump",
-   "name": "Just a Chart Guy",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "CHARTGUY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "just-a-chill-cat": {
    "coingecko_id": "just-a-chill-cat",
    "id": "solana:DeaY79QpPqArVG4PuLxvvAZeg31zfFaxhvT7ybTspump",
@@ -286501,36 +284666,6 @@
     "solana"
    ],
    "shortcut": "DETECTIVE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "just-delulucoin": {
-   "coingecko_id": "just-delulucoin",
-   "id": "solana:6RxB1KdzVMXrrYn7nQWvaGgh5e2EpbA1FcEFtq74pump",
-   "name": "just delulucoin",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "DELULU",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -291999,36 +290134,6 @@
     "polygon-pos"
    ],
    "shortcut": "KEYFI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "keyoflife": {
-   "coingecko_id": "keyoflife",
-   "id": "erc20:bnb:0x5569edd2e1535be2003470b2663f2ff77e83d27e",
-   "name": "KeyOfLife",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "KOL",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -302827,36 +300932,6 @@
     }
    ]
   },
-  "larpcoin": {
-   "coingecko_id": "larpcoin",
-   "id": "solana:HtHknhf3sFPMnEyz8EszVvjGs4pU8fFZXuqTN5C5pump",
-   "name": "Larpcoin",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "LARP",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "larping-cat": {
    "coingecko_id": "larping-cat",
    "id": "erc20:robinhoodchain:0x15ed9ae7f55b832988df1b6745afe209f380b5ff",
@@ -304999,36 +303074,6 @@
     }
    ]
   },
-  "leek": {
-   "coingecko_id": "leek",
-   "id": "solana:Fdp3GvvkJZkaKLF7DBwLs5Ar1xeNgg4sPR3LCoSgXn58",
-   "name": "LEEK",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "LEEK",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "leeroy-jenkins": {
    "coingecko_id": "leeroy-jenkins",
    "id": "erc20:eth:0x1e971b5b21367888239f00da16f0a6b0effecb03",
@@ -305721,6 +303766,36 @@
     "solana"
    ],
    "shortcut": "LEMONBOB",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
+  "lendr-2": {
+   "coingecko_id": "lendr-2",
+   "id": "solana:AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend",
+   "name": "Lendr",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "LENDR",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -306607,36 +304682,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "lester": {
-   "coingecko_id": "lester",
-   "id": "erc20:eth:0xf5809f3348ff40906bb509f936aba43e6d1961ab",
-   "name": "Lester",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "LESTER",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -307744,36 +305789,6 @@
     "ethereum"
    ],
    "shortcut": "LF",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "lfit": {
-   "coingecko_id": "lfit",
-   "id": "erc20:pol:0x5b901182b9b2820a713ff5d88519999c550d40e8",
-   "name": "LFIT",
-   "networks": [
-    "polygon-pos"
-   ],
-   "shortcut": "LFIT",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -309163,40 +307178,6 @@
     "arbitrum-one"
    ],
    "shortcut": "RLPTH",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "lightspeed": {
-   "coingecko_id": "lightspeed",
-   "id": "erc20:eth:0xb01cf1be9568f09449382a47cd5bf58e2a9d5922",
-   "name": "Lightspeed",
-   "networks": [
-    "arbitrum-one",
-    "base",
-    "binance-smart-chain",
-    "ethereum",
-    "polygon-pos"
-   ],
-   "shortcut": "SPEED",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -311534,36 +309515,6 @@
     }
    ]
   },
-  "liquid-sonic-drop": {
-   "coingecko_id": "liquid-sonic-drop",
-   "id": "erc20:base:0x4c7e7371e40b3f8c74dda97e967a47eee6b0b38f",
-   "name": "Liquid Sonic Drop",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "LSD",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "liquid-staked-ethereum": {
    "coingecko_id": "liquid-staked-ethereum",
    "id": "erc20:eth:0x8c1bed5b9a0928467c9b1341da1d7bd5e10b6549",
@@ -311585,32 +309536,6 @@
      "name": "Trezor Suite",
      "url": "https://trezor.io/trezor-suite"
     },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "liquid-staked-nibi": {
-   "coingecko_id": "liquid-staked-nibi",
-   "id": "erc20:cataclysm-1:0xca0a9fb5fbf692fa12fd13c0a900ec56bb3f0a7b",
-   "name": "Liquid Staked NIBI",
-   "networks": [
-    "nibiru"
-   ],
-   "shortcut": "STNIBI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -311788,6 +309713,36 @@
     "hyperevm"
    ],
    "shortcut": "LIQD",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "liquidmanzana": {
+   "coingecko_id": "liquidmanzana",
+   "id": "erc20:eth:0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+   "name": "LiquidManzana",
+   "networks": [
+    "ethereum"
+   ],
+   "shortcut": "LQDM",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -315458,6 +313413,32 @@
     }
    ]
   },
+  "longcat-6": {
+   "coingecko_id": "longcat-6",
+   "id": "erc20:elysium:0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6",
+   "name": "LONGCAT",
+   "networks": [
+    "elysium-kinetiq"
+   ],
+   "shortcut": "LONGCAT",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "longevity-ai": {
    "coingecko_id": "longevity-ai",
    "id": "solana:9yBr75m6TBZzQqHeh1ztfv454pmqAiAvHUHdpPQcpump",
@@ -318991,6 +316972,32 @@
     }
    ]
   },
+  "luminaries": {
+   "coingecko_id": "luminaries",
+   "id": "erc20:PYR:0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
+   "name": "Luminaries",
+   "networks": [
+    "elysium"
+   ],
+   "shortcut": "LUMI",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "luminous": {
    "coingecko_id": "luminous",
    "id": "erc20:base:0x0fd7a301b51d0a83fcaf6718628174d527b373b6",
@@ -321226,36 +319233,6 @@
     }
    ]
   },
-  "maga-dog": {
-   "coingecko_id": "maga-dog",
-   "id": "solana:D4n99BqHGvdL3ExyvdETV6Y4rWXkf2WwRxhaV1Epump",
-   "name": "MAGA DOG",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "ATLAS",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "maga-doge": {
    "coingecko_id": "maga-doge",
    "id": "solana:8igRQGU3C1dAMrgc5qJWbZr8Bo7zxkucQvq2eFkgZMMW",
@@ -323017,36 +320994,6 @@
     "sonic"
    ],
    "shortcut": "MSUSD",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "main-street-yield": {
-   "coingecko_id": "main-street-yield",
-   "id": "erc20:eth:0x890a5122aa1da30fec4286de7904ff808f0bd74a",
-   "name": "Main Street Yield",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "MSY",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -325451,7 +323398,8 @@
    "id": "erc20:eth:0xee53ee4c6532cf81b63ea49be4bbdb0c2ab398be",
    "name": "Midas Hyperithm Arbitrage",
    "networks": [
-    "ethereum"
+    "ethereum",
+    "monad"
    ],
    "shortcut": "MARB",
    "support": {
@@ -326912,36 +324860,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "marutaro-2": {
-   "coingecko_id": "marutaro-2",
-   "id": "erc20:eth:0x7afd0d633e0a2b1db97506d97cadc880c894eca9",
-   "name": "Marutaro",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "$MARU",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -328940,36 +326858,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "matt-furry": {
-   "coingecko_id": "matt-furry",
-   "id": "solana:2PXZ2Q55YNttMiZ2e4owrAjoevFAwkKSqYy6D6cGpump",
-   "name": "Matt Furry",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "MATT",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -331568,45 +329456,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "medusa-3": {
-   "coingecko_id": "medusa-3",
-   "id": "erc20:eth:0xe34ba9cbdf45c9d5dcc80e96424337365b6fe889",
-   "name": "Medusa",
-   "networks": [
-    "ethereum",
-    "solana"
-   ],
-   "shortcut": "MEDUSA",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -338646,32 +336495,6 @@
     }
    ]
   },
-  "mgold": {
-   "coingecko_id": "mgold",
-   "id": "erc20:ron:0x6a1d85c9876ea93ee460ca1d36ae7d95d0cd8f05",
-   "name": "MGold",
-   "networks": [
-    "ronin"
-   ],
-   "shortcut": "MGT",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "mhcash": {
    "coingecko_id": "mhcash",
    "id": "erc20:bnb:0xd58b8747307936d1324bf8c40f45687c7bacc6b9",
@@ -339897,10 +337720,12 @@
   },
   "microsoft-stove-tokenized-stock": {
    "coingecko_id": "microsoft-stove-tokenized-stock",
-   "id": "erc20:arb1:0xaf85ba504e7dc33865598384a31e060d1e4f63fd",
+   "id": "erc20:bnb:0x28f09cbb6ef1b20fd4f9b660cb825517ad7cbe2f",
    "name": "Microsoft (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "MSFTS",
    "support": {
@@ -342943,6 +340768,36 @@
     }
    ]
   },
+  "minerva-2": {
+   "coingecko_id": "minerva-2",
+   "id": "erc20:robinhoodchain:0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
+   "name": "Minerva",
+   "networks": [
+    "robinhood"
+   ],
+   "shortcut": "MRV",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "minerva-wallet": {
    "coingecko_id": "minerva-wallet",
    "id": "erc20:gno:0x63e62989d9eb2d37dfdb1f93a22f063635b07d51",
@@ -343387,6 +341242,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "mint-desk": {
+   "coingecko_id": "mint-desk",
+   "id": "solana:DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+   "name": "Mint Desk",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "MINT",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -348961,36 +346846,6 @@
     }
    ]
   },
-  "monkey-cat": {
-   "coingecko_id": "monkey-cat",
-   "id": "solana:WTF69x41ZbgyxCCXi6qpyLyDZdPpv5yRSLpga8JQ5cR",
-   "name": "Monkey Cat",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "WTF",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "monkey-cult": {
    "coingecko_id": "monkey-cult",
    "id": "solana:HyLXondhNhGkvWPXr8z4EPSgZNRRs4j8BHdyqMdVpump",
@@ -349635,36 +347490,6 @@
     "base"
    ],
    "shortcut": "MONSTRO",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "monstro-usdc-vault": {
-   "coingecko_id": "monstro-usdc-vault",
-   "id": "erc20:base:0xfa68ac5ca298ab4b96bce6542ec74bb9516b0397",
-   "name": "Monstro USDC Vault",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "MUSDC",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -350506,36 +348331,6 @@
     }
    ]
   },
-  "moon-moon": {
-   "coingecko_id": "moon-moon",
-   "id": "solana:99YFbXS6iA7s1qkRDTMBXEywtLNmrRtHtGKvNxpKWcdT",
-   "name": "Moon Moon",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "MOON",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "moon-rocks": {
    "coingecko_id": "moon-rocks",
    "id": "solana:moon3CP11XLvrAxUPBnPtueDEJvmjqAyZwPuq7wBC1y",
@@ -350845,6 +348640,36 @@
     "solana"
    ],
    "shortcut": "BIRB",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
+  "moonboy": {
+   "coingecko_id": "moonboy",
+   "id": "solana:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+   "name": "MoonBoy",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "MOONBOY",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -357419,36 +355244,6 @@
     }
    ]
   },
-  "mysticdao": {
-   "coingecko_id": "mysticdao",
-   "id": "solana:mysticrSzUfD2pz4RayXF5oEHGfNNAFsSY3z5hTQZSN",
-   "name": "MysticDAO",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "MYSTIC",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "mythic-2": {
    "coingecko_id": "mythic-2",
    "id": "solana:5UP2iL9DefXC3yovX9b4XG2EiCnyxuVo3S2F6ik5pump",
@@ -359443,6 +357238,36 @@
     }
    ]
   },
+  "national-beverage-corp-coinbase-tokenized-stock": {
+   "coingecko_id": "national-beverage-corp-coinbase-tokenized-stock",
+   "id": "erc20:base:0xb200000000000000000000ee6fd7de967ea1a0dc",
+   "name": "National Beverage Corp. (Coinbase Tokenized Stock)",
+   "networks": [
+    "base"
+   ],
+   "shortcut": "FIZZC",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "national-trust-fund-system": {
    "coingecko_id": "national-trust-fund-system",
    "id": "solana:NTFSzFdqyjt4babasFp6RxsQj8QLs6xYYKcQMnhmBe7",
@@ -361005,36 +358830,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "nekokichi": {
-   "coingecko_id": "nekokichi",
-   "id": "solana:H4fafmgoZFjEPtrxiTFFwKa8xTXqRbGaeA5oWQCHpump",
-   "name": "NEKOKICHI",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "NEKO",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -363257,6 +361052,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "netflix-securitize-tokenized-stock": {
+   "coingecko_id": "netflix-securitize-tokenized-stock",
+   "id": "solana:3i57nfnGeTccVgPfNG2PGAkdH7Mfs81mG2CwijtBTbcX",
+   "name": "Netflix (Securitize Tokenized Stock)",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "NFLX",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -370549,36 +368374,6 @@
     }
    ]
   },
-  "noorung": {
-   "coingecko_id": "noorung",
-   "id": "solana:5Vt84ukEKHuxYA7wjH3PDwCzTGumPS7MDNGX4cFLpump",
-   "name": "\ub9c8\ub77c\ub3c4\uc758 \ud30c\uc218\uafbc",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "NOORUNG",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "noot-noot": {
    "coingecko_id": "noot-noot",
    "id": "erc20:abstract:0x85ca16fd0e81659e0b8be337294149e722528731",
@@ -373931,10 +371726,11 @@
   },
   "numen": {
    "coingecko_id": "numen",
-   "id": "erc20:base:0xc947c4c1aa52d1651cee45d63c7f08aaa140adf3",
+   "id": "eth:NUMN:32026",
    "name": "Numen",
    "networks": [
-    "base"
+    "base",
+    "numen-network"
    ],
    "shortcut": "NUMN",
    "support": {
@@ -374824,6 +372620,36 @@
     }
    ]
   },
+  "nvdia-securitize-tokenized-stock": {
+   "coingecko_id": "nvdia-securitize-tokenized-stock",
+   "id": "solana:6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3",
+   "name": "NVIDIA (Securitize Tokenized Stock)",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "NVDA",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
   "nvent-electric-ondo-tokenized": {
    "coingecko_id": "nvent-electric-ondo-tokenized",
    "id": "erc20:eth:0x38cbbbf83ab583e231960b5c112145324bef55ae",
@@ -375020,11 +372846,12 @@
   },
   "nvidia-dinari-tokenized-stock": {
    "coingecko_id": "nvidia-dinari-tokenized-stock",
-   "id": "erc20:hype:0x4b16f5251cd4c853f28998809dca61cccbcb898b",
+   "id": "erc20:eth:0x62ec03c917face0e6841afdafc166bf571e55e4f",
    "name": "NVIDIA (Dinari Tokenized Stock)",
    "networks": [
     "avalanche",
     "base",
+    "ethereum",
     "hyperevm"
    ],
    "shortcut": "NVDA",
@@ -377500,36 +375327,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "ocularai": {
-   "coingecko_id": "ocularai",
-   "id": "erc20:bnb:0x575abfc711d630189cfd048788519782a1914444",
-   "name": "OcularAI",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "VISION",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -385695,36 +383492,6 @@
     }
    ]
   },
-  "openworld-app": {
-   "coingecko_id": "openworld-app",
-   "id": "solana:6cEeWxTBe6TcE5SsFRAXPUYsid8EbaRDQ1PkoopSkdkT",
-   "name": "Openworld App",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "OWA",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "openxai": {
    "coingecko_id": "openxai",
    "id": "erc20:base:0xa66b448f97cbf58d12f00711c02bac2d9eac6f7f",
@@ -387046,10 +384813,12 @@
   },
   "oracle-stove-tokenized-stock": {
    "coingecko_id": "oracle-stove-tokenized-stock",
-   "id": "erc20:arb1:0xc4d4ba785dddb467689aa7e840319dedb7ab532a",
+   "id": "erc20:bnb:0xf8b864f2657ed3ed8f87217b27a30403fb7c59f5",
    "name": "Oracle (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "ORCLS",
    "support": {
@@ -389367,6 +387136,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "oshi-2": {
+   "coingecko_id": "oshi-2",
+   "id": "solana:76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi",
+   "name": "OSHI",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "OSHI",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -393361,36 +391160,6 @@
    "coingecko_id": "palu",
    "id": "erc20:bnb:0x02e75d28a8aa2a0033b8cf866fcf0bb0e1ee4444",
    "name": "Palu",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "PALU",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "palu-the-8th-builder": {
-   "coingecko_id": "palu-the-8th-builder",
-   "id": "erc20:bnb:0x1123d47a13cfe2ff26750ed7b4fa8ad5794e4444",
-   "name": "Palu the 8th builder",
    "networks": [
     "binance-smart-chain"
    ],
@@ -398839,36 +396608,6 @@
     }
    ]
   },
-  "peng-id": {
-   "coingecko_id": "peng-id",
-   "id": "solana:5gdmkH7fRf2cHeX8AtrmRS75s87gbnDd4SpXHiVcpump",
-   "name": "PENG ID",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "PENGID",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "penguin-finance": {
    "coingecko_id": "penguin-finance",
    "id": "erc20:avax:0xe896cdeaac9615145c0ca09c8cd5c25bced6384c",
@@ -401469,36 +399208,6 @@
     }
    ]
   },
-  "pepewifhat-3": {
-   "coingecko_id": "pepewifhat-3",
-   "id": "solana:EAvKa9kGRMcQ44Eg3MPbXUP8ZEpfxgd5dToHBRF8m8ui",
-   "name": "Pepewifhat",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "PEPEWIFHAT",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "pepewifhood": {
    "coingecko_id": "pepewifhood",
    "id": "erc20:robinhoodchain:0xa4bd8def4b887fd1851defe10acdcf7a84437a88",
@@ -403556,36 +401265,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "peshi-2": {
-   "coingecko_id": "peshi-2",
-   "id": "erc20:base:0xab5002429127fb97b9074f5a58132db3b9dbe34d",
-   "name": "PESHI",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "PESHI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -408121,36 +405800,6 @@
     }
    ]
   },
-  "pirate-token": {
-   "coingecko_id": "pirate-token",
-   "id": "erc20:eth:0x7613c48e0cd50e42dd9bf0f6c235063145f6f8dc",
-   "name": "Pirate Nation Token",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "PIRATE",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "piratecash": {
    "coingecko_id": "piratecash",
    "id": "erc20:eth:0xb990d93c308a31c737aa91839e8ba8eaf4017d7a",
@@ -408250,36 +405899,6 @@
     "solana"
    ],
    "shortcut": "PISCES",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "pisscoin-2": {
-   "coingecko_id": "pisscoin-2",
-   "id": "solana:5EqRDhtdM5We4a5oyLeebJz7LfsRyXMNC52DMNEhpump",
-   "name": "Pisscoin",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "PISSCOIN",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -408628,36 +406247,6 @@
     }
    ]
   },
-  "pixelated-farting-unicorn": {
-   "coingecko_id": "pixelated-farting-unicorn",
-   "id": "solana:GYJiHto1hfxa5eKmZF8gLbXeCmekGYwG4qUmqN13pump",
-   "name": "Pixelated Farting Unicorn",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "PFU",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "pixelization": {
    "coingecko_id": "pixelization",
    "id": "solana:H43xqMLiFLNLLGRhXKxJUVXdEe8uVdXs93Emo5Wzpump",
@@ -408956,32 +406545,6 @@
     }
    ]
   },
-  "plan-bee": {
-   "coingecko_id": "plan-bee",
-   "id": "erc20:abstract:0x9301d2debe3c501a4bef6ba5b273b7bd346fa57e",
-   "name": "Plan Bee",
-   "networks": [
-    "abstract"
-   ],
-   "shortcut": "PLANB",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "plandemic": {
    "coingecko_id": "plandemic",
    "id": "solana:HPjpSWqAAK4iq7yEk2e7NKha4aoNgiEBnBnWRGdHpump",
@@ -409131,6 +406694,36 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "planet-labs-pbc-coinbase-tokenized-stock": {
+   "coingecko_id": "planet-labs-pbc-coinbase-tokenized-stock",
+   "id": "erc20:base:0xb200000000000000000000cb6b2f4e33f0471556",
+   "name": "Planet Labs PBC (Coinbase Tokenized Stock)",
+   "networks": [
+    "base"
+   ],
+   "shortcut": "PLC",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
     },
     {
      "name": "MetaMask",
@@ -420883,6 +418476,36 @@
     }
    ]
   },
+  "proprietary-trading-network": {
+   "coingecko_id": "proprietary-trading-network",
+   "id": "erc20:base:0xf1a8a3604898a4b0204a208df2955ed3428aabc5",
+   "name": "Vanta Network",
+   "networks": [
+    "base"
+   ],
+   "shortcut": "VANTA",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "propy": {
    "coingecko_id": "propy",
    "id": "erc20:eth:0x226bb599a12c826476e3a771454697ea52e9e220",
@@ -423833,32 +421456,6 @@
      "name": "Trezor Suite",
      "url": "https://trezor.io/trezor-suite"
     },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "pulsetrailerpark": {
-   "coingecko_id": "pulsetrailerpark",
-   "id": "erc20:pls:0x880dd541e00b966d829968c3198f11c8ca38a877",
-   "name": "PulseTrailerPark",
-   "networks": [
-    "pulsechain"
-   ],
-   "shortcut": "PTP",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -429023,36 +426620,6 @@
     }
    ]
   },
-  "quantum-inu": {
-   "coingecko_id": "quantum-inu",
-   "id": "erc20:robinhoodchain:0xb862389bf1ad271c70edbc2249bf1b0a6cd8783b",
-   "name": "Quantum Inu",
-   "networks": [
-    "robinhood"
-   ],
-   "shortcut": "QI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "quantum-inu-2": {
    "coingecko_id": "quantum-inu-2",
    "id": "solana:8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
@@ -430341,7 +427908,8 @@
    "name": "QXO Inc (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "QXOS",
    "support": {
@@ -432217,36 +429785,6 @@
     }
    ]
   },
-  "ram900": {
-   "coingecko_id": "ram900",
-   "id": "solana:FCbkxpEMKRJLw8kikXN6VwTZbKzvuWRdqcLaBpz6pump",
-   "name": "RAM900",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "RAM900",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "ramaco-resources-inc-astock": {
    "coingecko_id": "ramaco-resources-inc-astock",
    "id": "erc20:eth:0x297df276f30a22c1f94eab7daf1e280e54bc439a",
@@ -433057,36 +430595,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "rastopyry": {
-   "coingecko_id": "rastopyry",
-   "id": "erc20:eth:0x5408d3883ec28c2de205064ae9690142b035fed2",
-   "name": "Rastopyry",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "RASTO",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -437446,36 +434954,6 @@
     }
    ]
   },
-  "reelrush-fun": {
-   "coingecko_id": "reelrush-fun",
-   "id": "solana:EvKFvTQcSESeUPRpcBf8WKAYC4a1Er3jAQRYmTCi46x3",
-   "name": "ReelRush.fun",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "REELRUSH",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "reental": {
    "coingecko_id": "reental",
    "id": "erc20:pol:0x27ab6e82f3458edbc0703db2756391b899ce6324",
@@ -441783,36 +439261,6 @@
     }
    ]
   },
-  "reterd": {
-   "coingecko_id": "reterd",
-   "id": "solana:3Rt9t4vM1KShncfMgya69ahrktmKewnHz11FUhdapump",
-   "name": "reterd",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "RETERD",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "reth2": {
    "coingecko_id": "reth2",
    "id": "erc20:eth:0x20bc832ca081b91433ff6c17f85701b6e92486c5",
@@ -442322,7 +439770,7 @@
   "revolut-gbp": {
    "coingecko_id": "revolut-gbp",
    "id": "erc20:eth:0x8407f7245dbb72e1570fdee4fecb267dd3edbb0d",
-   "name": "Revolut GBP",
+   "name": "Revolut Pound",
    "networks": [
     "ethereum"
    ],
@@ -443510,36 +440958,6 @@
     "ethereum"
    ],
    "shortcut": "RBN",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "ribus": {
-   "coingecko_id": "ribus",
-   "id": "erc20:pol:0x3af2dd7b91d8faceccc26d21a065267817213d37",
-   "name": "Ribus",
-   "networks": [
-    "polygon-pos"
-   ],
-   "shortcut": "RIB",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -447680,10 +445098,12 @@
   },
   "robinhood-stove-tokenized-stock": {
    "coingecko_id": "robinhood-stove-tokenized-stock",
-   "id": "erc20:arb1:0xddad311a85cd1eaa0eca878d58d2cdd4f60fd6e3",
+   "id": "erc20:bnb:0x868f10cad2cdd6e53193fda96d424a412497f1bb",
    "name": "Robinhood (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "HOODS",
    "support": {
@@ -449633,7 +447053,8 @@
    "name": "Rocket (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "RKTS",
    "support": {
@@ -449757,36 +447178,6 @@
     "ethereum"
    ],
    "shortcut": "ROCKI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "rocksolid-reth": {
-   "coingecko_id": "rocksolid-reth",
-   "id": "erc20:eth:0x936facdf10c8c36294e7b9d28345255539d81bc7",
-   "name": "RockSolid rETH",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "ROCK.RETH",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -450972,36 +448363,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "roo-the-kangaroo": {
-   "coingecko_id": "roo-the-kangaroo",
-   "id": "solana:GJ6kzPJWiK7ZJuYCeBz2vVsjGFXnGV7ymhVLm3Swpump",
-   "name": "Roo the Kangaroo",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "ROO",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -453187,36 +450548,6 @@
     }
    ]
   },
-  "rugproof-v2": {
-   "coingecko_id": "rugproof-v2",
-   "id": "solana:2yHXtrPGH6G8H51nCeN5LbohemtAdgu4uWLjyGYKpump",
-   "name": "RugProof v2",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "RUGPROOFV2",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "rugriot": {
    "coingecko_id": "rugriot",
    "id": "solana:EWuKfiF8mQFo4YWtKbALzyFtYMhxePjs1HJ4eCG9pump",
@@ -454015,32 +451346,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "rustyai": {
-   "coingecko_id": "rustyai",
-   "id": "erc20:linea:0x12bbdc004a0e9085ff94df1717336ecbc9f9e5fe",
-   "name": "RustyAI",
-   "networks": [
-    "linea"
-   ],
-   "shortcut": "RUSTY",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -457486,36 +454791,6 @@
     }
    ]
   },
-  "samsara-build": {
-   "coingecko_id": "samsara-build",
-   "id": "erc20:base:0x4c95cd5b24cba798c56f9c3045975d7b24437415",
-   "name": "Samsara.Build",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "SAMS",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "samsara-rstock": {
    "coingecko_id": "samsara-rstock",
    "id": "erc20:arb1:0xd1a2b5a14a42f330c83e390626ec921842a69540",
@@ -458578,6 +455853,36 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
+    }
+   ]
+  },
+  "santa-ai": {
+   "coingecko_id": "santa-ai",
+   "id": "erc20:robinhoodchain:0xbd45e923dd225bcb1865557d92f08d0a51637f56",
+   "name": "Santa Ai",
+   "networks": [
+    "robinhood"
+   ],
+   "shortcut": "SANTA",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
     }
    ]
   },
@@ -461953,36 +459258,6 @@
     }
    ]
   },
-  "scrapt": {
-   "coingecko_id": "scrapt",
-   "id": "erc20:robinhoodchain:0x33e8a3e73bfeb324a40164730c3659827f2cd3e8",
-   "name": "SCRAPT",
-   "networks": [
-    "robinhood"
-   ],
-   "shortcut": "SCRPT",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "scrat": {
    "coingecko_id": "scrat",
    "id": "solana:3GEznP41VaAGv9yRdBiuYdA8zkffNc8b7DzNJgFbH4Kh",
@@ -463174,36 +460449,6 @@
     }
    ]
   },
-  "sebasdev": {
-   "coingecko_id": "sebasdev",
-   "id": "solana:5tiRQ5jPyZPNqmmpCStdLPX9i9HMgWCoUPcFynTwpump",
-   "name": "SebasDev",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SDEV",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "seccash": {
    "coingecko_id": "seccash",
    "id": "solana:3oKUDGkNqbfKKrYNALjCX3kPsvDTjawnsf9v4dkneUC7",
@@ -463636,36 +460881,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "sedux-ai": {
-   "coingecko_id": "sedux-ai",
-   "id": "solana:5Kh2xc7X2qfRig2DZyGkuEXw7jeXUXoei7U6GBjfpump",
-   "name": "SEDUX AI",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SEDUX",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -472726,6 +469941,36 @@
     }
    ]
   },
+  "sigil": {
+   "coingecko_id": "sigil",
+   "id": "erc20:robinhoodchain:0x1e786d31934fc64f450ee47e3f61b41516312f4e",
+   "name": "Sigil",
+   "networks": [
+    "robinhood"
+   ],
+   "shortcut": "SIGIL",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "sigma": {
    "coingecko_id": "sigma",
    "id": "solana:5SVG3T9CNQsm2kEwzbRq6hASqh1oGfjqTtLXYUibpump",
@@ -473681,36 +470926,6 @@
     }
    ]
   },
-  "simon-for-nyc-dog-mayor": {
-   "coingecko_id": "simon-for-nyc-dog-mayor",
-   "id": "solana:5NmDofUfjrAydmLGRyXrbiYRDZ2LhvdEG3jLWHUTpump",
-   "name": "Simon for NYC  dog Mayor",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SIMON",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "simon-property-rstock": {
    "coingecko_id": "simon-property-rstock",
    "id": "erc20:morph:0x768190d5b9b8ce15449db26d6c3f74b249f4cd28",
@@ -474010,36 +471225,6 @@
     }
    ]
   },
-  "simulize-ai": {
-   "coingecko_id": "simulize-ai",
-   "id": "solana:G9FwFW4KzzNGzA18BgWXxmiXfhFTEjdKHCt6bGWKpump",
-   "name": "Simulize AI",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SMZAI",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "sin-city": {
    "coingecko_id": "sin-city",
    "id": "erc20:bnb:0x6397de0f9aedc0f7a8fa8b438dde883b9c201010",
@@ -474127,36 +471312,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "sinex": {
-   "coingecko_id": "sinex",
-   "id": "solana:p1ZwX2bBUgojd4CQQRC2RL4wof9xxWaXqguTQFsSiNX",
-   "name": "sinex",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SINX",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -474275,6 +471430,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "singularity-foundation": {
+   "coingecko_id": "singularity-foundation",
+   "id": "solana:CDhpXQLLoAxmTEPpVgPivX25TgGQaKDZ3Jf7n3YfwSCc",
+   "name": "Singularity Foundation",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "SFSI",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -476548,36 +473733,6 @@
     "T3W1": true
    },
    "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "skyhash": {
-   "coingecko_id": "skyhash",
-   "id": "erc20:bnb:0xca003170865d064002d0ee140d3092efa60cd74c",
-   "name": "Skyhash",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "SKH",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -488283,32 +485438,6 @@
     }
    ]
   },
-  "sovryn-dollar": {
-   "coingecko_id": "sovryn-dollar",
-   "id": "erc20:rsk:0xc1411567d2670e24d9c4daaa7cda95686e1250aa",
-   "name": "Sovryn Dollar",
-   "networks": [
-    "rootstock"
-   ],
-   "shortcut": "DLLR",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "sowaka": {
    "coingecko_id": "sowaka",
    "id": "erc20:eth:0xddfbe9173c90deb428fdd494cb16125653172919",
@@ -488750,6 +485879,36 @@
     }
    ]
   },
+  "space-exploration-technologies-securitize-tokenized-stock": {
+   "coingecko_id": "space-exploration-technologies-securitize-tokenized-stock",
+   "id": "solana:CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj",
+   "name": "Space Exploration Technologies (Securitize Tokenized Stock)",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "SPCX",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
   "space-frog-x": {
    "coingecko_id": "space-frog-x",
    "id": "erc20:bnb:0xb8fd1438ca2af47b940fff34d13cf58c64ac96a1",
@@ -488878,36 +486037,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "space-troll": {
-   "coingecko_id": "space-troll",
-   "id": "solana:FoePfchN3A6LeJ2jvN8uVe4No9pK7zHYhhgD3Qidpump",
-   "name": "SPACE TROLL",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SPCTROLL",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -491302,36 +488431,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "speedrun": {
-   "coingecko_id": "speedrun",
-   "id": "solana:5TRsf8t14xpoBYnzfUQyjk5SExCYqYzapEc8f6fEnU9k",
-   "name": "Speedrun",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "RUN",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -498588,36 +495687,6 @@
     }
    ]
   },
-  "starpay-cards": {
-   "coingecko_id": "starpay-cards",
-   "id": "solana:A9v1uzDFSon5X7TgGYqd2HFpcioJntkFfpozzLCdpump",
-   "name": "Starpay Cards",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "STARPAY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "starpower": {
    "coingecko_id": "starpower",
    "id": "erc20:bnb:0x8fce7206e3043dd360f115afa956ee31b90b787c",
@@ -502788,36 +499857,6 @@
     }
    ]
   },
-  "stork": {
-   "coingecko_id": "stork",
-   "id": "solana:51Yc9NkkNKMbo31XePni6ZFKMFz4d6H273M8CRhCpump",
-   "name": "Stork",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SMS",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "storm-warfare": {
    "coingecko_id": "storm-warfare",
    "id": "erc20:eth:0x5a9261b023692405f2f680240c6b010638e416dd",
@@ -503865,7 +500904,9 @@
    "id": "erc20:eth:0xcd08eb87d94bdb0957541a86e2252c81c0c8a9d1",
    "name": "Strategy (Dinari Tokenized Stock)",
    "networks": [
+    "arbitrum-one",
     "avalanche",
+    "base",
     "ethereum"
    ],
    "shortcut": "MSTR",
@@ -504022,10 +501063,12 @@
   },
   "strategy-stove-tokenized-stock": {
    "coingecko_id": "strategy-stove-tokenized-stock",
-   "id": "erc20:arb1:0xce6c2305476b7294542b4a5be826e71afd93f451",
+   "id": "erc20:bnb:0xf052fb3b9b34d4bf78525c2080786cd777a7f752",
    "name": "Strategy (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "MSTRS",
    "support": {
@@ -506088,36 +503131,6 @@
     }
    ]
   },
-  "styro-steve": {
-   "coingecko_id": "styro-steve",
-   "id": "solana:HswqmpB6is4ih9pPLNwYCFnG7YbAdwKvdZXW18aKpump",
-   "name": "Styro Steve",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SS",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "subquery-network": {
    "coingecko_id": "subquery-network",
    "id": "erc20:eth:0x09395a2a58db45db0da254c7eaa5ac469d8bdc85",
@@ -506359,36 +503372,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "suckypanther": {
-   "coingecko_id": "suckypanther",
-   "id": "solana:EA6zg6e9RcqWDgUpkhRu2YZn7LamGTNntivL7h5qpump",
-   "name": "Suckypanther",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "SUCKYP",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -507377,6 +504360,36 @@
     }
    ]
   },
+  "sunrun-inc-coinbase-tokenized-stock": {
+   "coingecko_id": "sunrun-inc-coinbase-tokenized-stock",
+   "id": "erc20:base:0xb200000000000000000000b1b9200405fb52a8cf",
+   "name": "Sunrun Inc. (Coinbase Tokenized Stock)",
+   "networks": [
+    "base"
+   ],
+   "shortcut": "RUNC",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "sunrun-inc-robinhood-token": {
    "coingecko_id": "sunrun-inc-robinhood-token",
    "id": "erc20:robinhoodchain:0x756bc80af765c82da966a788858d65adf14f3793",
@@ -507829,36 +504842,6 @@
     }
    ]
   },
-  "super-inu": {
-   "coingecko_id": "super-inu",
-   "id": "erc20:robinhoodchain:0xe0cd4e72769e7317891d1e49905878b7b14c67ac",
-   "name": "Super Inu",
-   "networks": [
-    "robinhood"
-   ],
-   "shortcut": "SI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "super-inu-2": {
    "coingecko_id": "super-inu-2",
    "id": "solana:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
@@ -507889,36 +504872,6 @@
     }
    ]
   },
-  "super-inu-3": {
-   "coingecko_id": "super-inu-3",
-   "id": "erc20:eth:0x6d34013052c8fe696805dde682ae8086be5655cc",
-   "name": "Super Inu",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "SI",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "super-inu-accelerationism": {
    "coingecko_id": "super-inu-accelerationism",
    "id": "erc20:robinhoodchain:0x00de8b9e3c9141ec16599253fa4c4da5707c120c",
@@ -507927,36 +504880,6 @@
     "robinhood"
    ],
    "shortcut": "SI/ACC",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "super-inu-force": {
-   "coingecko_id": "super-inu-force",
-   "id": "erc20:robinhoodchain:0x8e41fd25e85e624560fa50ff9f117a02cd30b8b3",
-   "name": "Super Inu Force",
-   "networks": [
-    "robinhood"
-   ],
-   "shortcut": "SIF",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -510017,6 +506940,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "suzy": {
+   "coingecko_id": "suzy",
+   "id": "solana:HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "name": "\u0e2b\u0e21\u0e39\u0e0a\u0e32\u0e0b\u0e39",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "SUZY",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -514759,6 +511712,36 @@
     }
    ]
   },
+  "take-two-interactive-software-bstocks-tokenized-stock": {
+   "coingecko_id": "take-two-interactive-software-bstocks-tokenized-stock",
+   "id": "erc20:bnb:0x253905a715d855c99661edc73261134eded405be",
+   "name": "Take-Two Interactive Software (bStocks Tokenized Stock)",
+   "networks": [
+    "binance-smart-chain"
+   ],
+   "shortcut": "TTWOB",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "take-two-interactive-software-inc-coinbase-tokenized-stock": {
    "coingecko_id": "take-two-interactive-software-inc-coinbase-tokenized-stock",
    "id": "erc20:base:0xb200000000000000000000f720c26062bc3067da",
@@ -515291,36 +512274,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "talking-objects": {
-   "coingecko_id": "talking-objects",
-   "id": "solana:H4EkHReWbjJpqNUiUeYNNZbNKLqLfH8Jt9MkceXGpump",
-   "name": "Talking Objects",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "OBJECTS",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -518992,7 +515945,7 @@
   },
   "ten-best-coins": {
    "coingecko_id": "ten-best-coins",
-   "id": "erc20:eth:0x03042ae6fcfd53e3a0baa1fab5ce70e0cb74e6fb",
+   "id": "erc20:eth:0xfe4107d99f24d2318ff04e3df44637503e146def",
    "name": "Ten Best Coins",
    "networks": [
     "ethereum"
@@ -520091,7 +517044,8 @@
    "name": "TeraWulf (Stove Tokenized Stock)",
    "networks": [
     "arbitrum-one",
-    "binance-smart-chain"
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "WULFS",
    "support": {
@@ -520885,6 +517839,36 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "tesla-securitize-tokenized-stock": {
+   "coingecko_id": "tesla-securitize-tokenized-stock",
+   "id": "solana:HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv",
+   "name": "Tesla (Securitize Tokenized Stock)",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "TSLA",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     }
    ]
   },
@@ -528485,36 +525469,6 @@
     }
    ]
   },
-  "the-order-of-the-golden-bull": {
-   "coingecko_id": "the-order-of-the-golden-bull",
-   "id": "solana:9qY5Bu9qLnrddN8cx7jtQim2Sx8ywUszatUp3E4VJn6a",
-   "name": "The Order of the Golden Bull",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "$GOLDEN",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "the-original-doge": {
    "coingecko_id": "the-original-doge",
    "id": "solana:utLyQQCPvjuCc6zeaXdsFeEC3JNdxKS3vxaZWoGdoge",
@@ -530547,36 +527501,6 @@
     }
    ]
   },
-  "the-vibecodoor": {
-   "coingecko_id": "the-vibecodoor",
-   "id": "solana:Aj1mSpD4vJDN5r3xptnHsjHQgGWDLge8bRQi2W6pump",
-   "name": "The Vibecodoor",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "VIBECODOOR",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "the-void-2": {
    "coingecko_id": "the-void-2",
    "id": "solana:2KK4YMi24Tqo6tDn8mzYWkNdGjG3ufdXBjmLv7Fapump",
@@ -531954,36 +528878,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "thetruth-fun": {
-   "coingecko_id": "thetruth-fun",
-   "id": "erc20:base:0x4aeddec84df07ddd121f214fbe4c0fa5b33ef3e5",
-   "name": "thetruth.fun",
-   "networks": [
-    "base"
-   ],
-   "shortcut": "THETRUTH",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -533614,36 +530508,6 @@
     }
    ]
   },
-  "timmythetoaster": {
-   "coingecko_id": "timmythetoaster",
-   "id": "solana:a788oktKgqmoZUQvLyxPN95sDWE7Wpu7hyPNmGDxfun",
-   "name": "timmythetoaster",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "TIMMY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "tin-hat-cat": {
    "coingecko_id": "tin-hat-cat",
    "id": "erc20:robinhoodchain:0x11fddcac2c8b3df9a06730ca888add8ba07ea27d",
@@ -534847,36 +531711,6 @@
     "solana"
    ],
    "shortcut": "TOBI",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "toby-2": {
-   "coingecko_id": "toby-2",
-   "id": "solana:2k2Smcn2CNygC4gocaipRUMzeqnqPtGg3S6e72j13jBM",
-   "name": "TOBY",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "TBY",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -536516,36 +533350,6 @@
     }
    ]
   },
-  "tommy": {
-   "coingecko_id": "tommy",
-   "id": "solana:FiBSKnRpjNHChN1BANpr3dsVFQuuHhETMen4xUDgpump",
-   "name": "TOMMY",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "TOMMY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "tomochain": {
    "coingecko_id": "tomochain",
    "id": "eth:VIC:88",
@@ -536599,36 +533403,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "tomoe": {
-   "coingecko_id": "tomoe",
-   "id": "erc20:eth:0x05d3606d5c81eb9b7b18530995ec9b29da05faba",
-   "name": "TomoChain ERC-20",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "TOMOE",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -541108,36 +537882,6 @@
     }
    ]
   },
-  "trend-bot": {
-   "coingecko_id": "trend-bot",
-   "id": "solana:D2WtV5Jpb1yVcDfJLAhUaS5DLN1J3Rb3LDFYrRBrpump",
-   "name": "Trend Bot",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "TREND",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "trend-coin": {
    "coingecko_id": "trend-coin",
    "id": "erc20:bnb:0x20d7847ea105f5b5b7f48c10d6559b7b84343127",
@@ -542416,36 +539160,6 @@
     }
    ]
   },
-  "trollge": {
-   "coingecko_id": "trollge",
-   "id": "solana:5mMrEEDRyFutXr7GB4NdJLkhRDQzrK5VC9Qc3Tr8bonk",
-   "name": "TROLLGE",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "TROLLGE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "trollhouse": {
    "coingecko_id": "trollhouse",
    "id": "solana:FESx6q1owjzTqaysjSkcaJRBKvNAcE6TEwSuaY65pump",
@@ -542766,36 +539480,6 @@
     "ethereum"
    ],
    "shortcut": "TROPPY",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "trubadger": {
-   "coingecko_id": "trubadger",
-   "id": "erc20:bnb:0xc003f5193cabe3a6cbb56948dfeaae2276a6aa5e",
-   "name": "TruBadger",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "TRUBGR",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -546605,10 +543289,13 @@
   },
   "uber-technologies-dinari-tokenized-stock": {
    "coingecko_id": "uber-technologies-dinari-tokenized-stock",
-   "id": "erc20:avax:0x69e245ca478df2a33a3c4ea3fd0ac92e2486a0c0",
+   "id": "erc20:eth:0xf89983560d466efa2c38f3308886e5a3127ab1c1",
    "name": "Uber Technologies (Dinari Tokenized Stock)",
    "networks": [
-    "avalanche"
+    "arbitrum-one",
+    "avalanche",
+    "base",
+    "ethereum"
    ],
    "shortcut": "UBER",
    "support": {
@@ -556125,6 +552812,36 @@
     }
    ]
   },
+  "usd-infra": {
+   "coingecko_id": "usd-infra",
+   "id": "solana:dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL",
+   "name": "USD.infra",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "USD.INFRA",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
   "usd-mars": {
    "coingecko_id": "usd-mars",
    "id": "erc20:bnb:0xbb0fa2fbe9b37444f5d1dbd22e0e5bdd2afbbe85",
@@ -559375,46 +556092,6 @@
     {
      "name": "Trezor Suite",
      "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "vaneck-agribusiness-etf-xstock": {
-   "coingecko_id": "vaneck-agribusiness-etf-xstock",
-   "id": "erc20:eth:0x06a0138f8c3e5110fd98e34a4473fb08f1304b87",
-   "name": "VanEck Agribusiness ETF xStock",
-   "networks": [
-    "ethereum",
-    "ink",
-    "solana"
-   ],
-   "shortcut": "MOOX",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     },
     {
      "name": "MetaMask",
@@ -564193,6 +560870,36 @@
     }
    ]
   },
+  "verityai": {
+   "coingecko_id": "verityai",
+   "id": "erc20:eth:0x4cf53e07e940e35a5c9ecb781af40cea0682b081",
+   "name": "VerityAI",
+   "networks": [
+    "ethereum"
+   ],
+   "shortcut": "VERITY",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
   "verivault-chain": {
    "coingecko_id": "verivault-chain",
    "id": "erc20:eth:0x9e2435cb2abff805d6ae1f775a4b5f51bc259f04",
@@ -566792,36 +563499,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "village-boy": {
-   "coingecko_id": "village-boy",
-   "id": "solana:7N6LiPfbb9PPhvQ5wRVMGPyQucbY52ExKcKsVs6Cpump",
-   "name": "VILLAGE BOY",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "VILLAGEBOY",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -569691,36 +566368,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "voltaic-finance-systems-token": {
-   "coingecko_id": "voltaic-finance-systems-token",
-   "id": "solana:9VfYm416nEB6iuP8h4Cb9xks7tcdvbwknuMCGEBXpump",
-   "name": "Voltaic Finance Systems Token",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "VFS",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -572633,10 +569280,12 @@
   },
   "walmart-stove-tokenized-stock": {
    "coingecko_id": "walmart-stove-tokenized-stock",
-   "id": "erc20:arb1:0x93ea3b15f26d0411e05d4777f3f4258cf3503500",
+   "id": "erc20:bnb:0x8a9da5fb6805d8008ac3eb5ea43d21bdcb3839bb",
    "name": "Walmart (Stove Tokenized Stock)",
    "networks": [
-    "arbitrum-one"
+    "arbitrum-one",
+    "binance-smart-chain",
+    "pharos"
    ],
    "shortcut": "WMTS",
    "support": {
@@ -573183,36 +569832,6 @@
     "solana"
    ],
    "shortcut": "WAR",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
-  "war-dogs": {
-   "coingecko_id": "war-dogs",
-   "id": "solana:D26ztC28zZf1QBhrY47NtvK7aeLfDvj41H5wgkUqpump",
-   "name": "War Dogs",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "WARDOGS",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -574076,36 +570695,6 @@
     }
    ]
   },
-  "water-5": {
-   "coingecko_id": "water-5",
-   "id": "solana:WATERR4RJzjvDGZjuMhiy155f6uA9qbbjNFfRPvAKfP",
-   "name": "Water",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "WATER",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "water-coin": {
    "coingecko_id": "water-coin",
    "id": "solana:B6h248NJkAcBAkaCnji889a26tCiGXGN8cxhEJ4dX391",
@@ -574595,6 +571184,36 @@
     "base"
    ],
    "shortcut": "WAV3",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "wave-2": {
+   "coingecko_id": "wave-2",
+   "id": "erc20:bnb:0x2bf84642a3f5ec5d9b8d5d67179a968fd89e2ac3",
+   "name": "Wave",
+   "networks": [
+    "binance-smart-chain"
+   ],
+   "shortcut": "WAVE",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -576445,6 +573064,36 @@
     "solana"
    ],
    "shortcut": "WMM",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
+  "weirdcore": {
+   "coingecko_id": "weirdcore",
+   "id": "solana:5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+   "name": "WEIRDCORE",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "WEIRDCORE",
    "support": {
     "T1B1": false,
     "T2B1": true,
@@ -579601,36 +576250,6 @@
     }
    ]
   },
-  "white-horse": {
-   "coingecko_id": "white-horse",
-   "id": "erc20:bnb:0x610a07435f5683a7eea1b9d8479c4ec34e284444",
-   "name": "\u767d\u9a6c (White Horse)",
-   "networks": [
-    "binance-smart-chain"
-   ],
-   "shortcut": "\u767d\u9a6c",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "white-lotus": {
    "coingecko_id": "white-lotus",
    "id": "erc20:arb1:0xef261714f7e5ba6b86f4780eb6e3bf26b10729cf",
@@ -580209,36 +576828,6 @@
     {
      "name": "NuFi",
      "url": "https://nu.fi"
-    }
-   ]
-  },
-  "wibx": {
-   "coingecko_id": "wibx",
-   "id": "erc20:eth:0xbb97e381f1d1e94ffa2a5844f6875e6146981009",
-   "name": "Wibx",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "WBX",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
     }
    ]
   },
@@ -581919,6 +578508,50 @@
     {
      "name": "Trezor Suite",
      "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "MetaMask",
+     "url": "https://metamask.io/"
+    },
+    {
+     "name": "Rabby",
+     "url": "https://rabby.io/"
+    }
+   ]
+  },
+  "wisdomtree-500-digital-fund": {
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "id": "erc20:eth:0x873d589f38abbcdd1fca27261aba2f1aa0661d44",
+   "name": "WisdomTree 500 Digital Fund",
+   "networks": [
+    "arbitrum-one",
+    "avalanche",
+    "base",
+    "ethereum",
+    "optimistic-ethereum",
+    "plume-network",
+    "solana"
+   ],
+   "shortcut": "SPXUX",
+   "support": {
+    "T1B1": true,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
     },
     {
      "name": "MetaMask",
@@ -586338,66 +582971,6 @@
     }
    ]
   },
-  "wrapped-aave-ethereum-lido-gho": {
-   "coingecko_id": "wrapped-aave-ethereum-lido-gho",
-   "id": "erc20:eth:0xc71ea051a5f82c67adcf634c36ffe6334793d24c",
-   "name": "Wrapped Aave Ethereum Lido GHO",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "WAETHLIDOGHO",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "wrapped-aave-ethereum-lido-weth": {
-   "coingecko_id": "wrapped-aave-ethereum-lido-weth",
-   "id": "erc20:eth:0x0fe906e030a44ef24ca8c7dc7b7c53a6c4f00ce9",
-   "name": "Wrapped Aave Ethereum Lido WETH",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "WAETHLIDOWETH",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "wrapped-aave-ethereum-lido-wsteth": {
    "coingecko_id": "wrapped-aave-ethereum-lido-wsteth",
    "id": "erc20:eth:0x775f661b0bd1739349b9a2a3ef60be277c5d2d29",
@@ -586458,36 +583031,6 @@
     }
    ]
   },
-  "wrapped-aave-ethereum-usdc": {
-   "coingecko_id": "wrapped-aave-ethereum-usdc",
-   "id": "erc20:eth:0xd4fa2d31b7968e448877f69a96de69f5de8cd23e",
-   "name": "Wrapped Aave Ethereum USDC",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "WAETHUSDC",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "wrapped-aave-ethereum-usde": {
    "coingecko_id": "wrapped-aave-ethereum-usde",
    "id": "erc20:eth:0x5f9d59db355b4a60501544637b00e94082ca575b",
@@ -586496,36 +583039,6 @@
     "ethereum"
    ],
    "shortcut": "WAETHUSDE",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "wrapped-aave-ethereum-usdt": {
-   "coingecko_id": "wrapped-aave-ethereum-usdt",
-   "id": "erc20:eth:0x7bc3485026ac48b6cf9baf0a377477fff5703af8",
-   "name": "Wrapped Aave Ethereum USDT",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "WAETHUSDT",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -587018,32 +583531,6 @@
      "name": "Trezor Suite",
      "url": "https://trezor.io/trezor-suite"
     },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "wrapped-area": {
-   "coingecko_id": "wrapped-area",
-   "id": "erc20:area:0x1d1bc800e71576a59f9ef88bb679fa13c2e10abf",
-   "name": "Wrapped AREA",
-   "networks": [
-    "areon-network"
-   ],
-   "shortcut": "WAREA",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -589999,32 +586486,6 @@
     }
    ]
   },
-  "wrapped-grx": {
-   "coingecko_id": "wrapped-grx",
-   "id": "erc20:vord-legacy:0x45c7287f897b3a79cd3f6e4f14b4ce568f023bd5",
-   "name": "Wrapped GRX",
-   "networks": [
-    "grx-chain"
-   ],
-   "shortcut": "WGRX",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "wrapped-hlp": {
    "coingecko_id": "wrapped-hlp",
    "id": "erc20:hype:0x1359b05241ca5076c9f59605214f4f84114c0de8",
@@ -591442,32 +587903,6 @@
     }
    ]
   },
-  "wrapped-neverland-usdc": {
-   "coingecko_id": "wrapped-neverland-usdc",
-   "id": "erc20:mon:0x8d5c2df3eef09088fcccf3376d8ecd0dd505f642",
-   "name": "Wrapped Neverland USDC",
-   "networks": [
-    "monad"
-   ],
-   "shortcut": "WNUSDC",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "wrapped-neverland-usdt0": {
    "coingecko_id": "wrapped-neverland-usdt0",
    "id": "erc20:mon:0x4e8aaecce10ad9394e96fe5f2bd4e587a7b04298",
@@ -591476,32 +587911,6 @@
     "monad"
    ],
    "shortcut": "WNUSDT0",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "wrapped-nibiru": {
-   "coingecko_id": "wrapped-nibiru",
-   "id": "erc20:cataclysm-1:0x0cacf669f8446beca826913a3c6b96acd4b02a97",
-   "name": "Wrapped Nibiru",
-   "networks": [
-    "nibiru"
-   ],
-   "shortcut": "WNIBI",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -591728,38 +588137,6 @@
     }
    ]
   },
-  "wrapped-one": {
-   "coingecko_id": "wrapped-one",
-   "id": "erc20:bnb:0x03ff0ff224f904be3118461335064bb48df47938",
-   "name": "Wrapped One",
-   "networks": [
-    "binance-smart-chain",
-    "energi",
-    "harmony-shard-0"
-   ],
-   "shortcut": "WONE",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
   "wrapped-optidoge": {
    "coingecko_id": "wrapped-optidoge",
    "id": "erc20:oeth:0xc26921b5b9ee80773774d36c84328ccb22c3a819",
@@ -591841,32 +588218,6 @@
      "name": "Trezor Suite",
      "url": "https://trezor.io/trezor-suite"
     },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "wrapped-parasail-staked-peaq": {
-   "coingecko_id": "wrapped-parasail-staked-peaq",
-   "id": "erc20:PEAQ:0xe5330a9fba99504c534127d39727729899c9a506",
-   "name": "Wrapped Parasail Staked PEAQ",
-   "networks": [
-    "peaq"
-   ],
-   "shortcut": "WSTPEAQ",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
     {
      "name": "MetaMask",
      "url": "https://metamask.io/"
@@ -594958,36 +591309,6 @@
     }
    ]
   },
-  "x-trade-ai": {
-   "coingecko_id": "x-trade-ai",
-   "id": "solana:2vfBxPmHSW2YijUcFCRoMMkAWP9fp8FGWnKxVvJnpump",
-   "name": "X Trade AI",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "XTRADE",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "x-world-games": {
    "coingecko_id": "x-world-games",
    "id": "erc20:eth:0x0a77ef9bf662d62fbf9ba4cf861eaa83f9cc4fec",
@@ -597895,6 +594216,36 @@
     }
    ]
   },
+  "xmas-inu": {
+   "coingecko_id": "xmas-inu",
+   "id": "solana:4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+   "name": "xmas inu",
+   "networks": [
+    "solana"
+   ],
+   "shortcut": "XMAS",
+   "support": {
+    "T1B1": false,
+    "T2B1": true,
+    "T2T1": true,
+    "T3T1": true,
+    "T3W1": true
+   },
+   "wallets": [
+    {
+     "name": "Trezor Suite",
+     "url": "https://trezor.io/trezor-suite"
+    },
+    {
+     "name": "Backpack",
+     "url": "https://backpack.app/"
+    },
+    {
+     "name": "NuFi",
+     "url": "https://nu.fi"
+    }
+   ]
+  },
   "xmax-inc-rstock": {
    "coingecko_id": "xmax-inc-rstock",
    "id": "erc20:arb1:0xf4988d36327ee8e7e799f203727caeca6eee6ec6",
@@ -598843,36 +595194,6 @@
     }
    ]
   },
-  "xrp1000": {
-   "coingecko_id": "xrp1000",
-   "id": "solana:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-   "name": "XRP1000",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "XRP1000",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "xrp20": {
    "coingecko_id": "xrp20",
    "id": "erc20:eth:0xe4ab0be415e277d82c38625b72bd7dea232c2e7d",
@@ -598881,36 +595202,6 @@
     "ethereum"
    ],
    "shortcut": "XRP20",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "xrun": {
-   "coingecko_id": "xrun",
-   "id": "erc20:eth:0x5833dbb0749887174b254ba4a5df747ff523a905",
-   "name": "XRun",
-   "networks": [
-    "ethereum"
-   ],
-   "shortcut": "XRUN",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -599952,36 +596243,6 @@
     }
    ]
   },
-  "yadom-hongthai": {
-   "coingecko_id": "yadom-hongthai",
-   "id": "solana:8fLJCxZiMDd4e5wsXAGWEDdX7q2UgdW7EKeQU7jypump",
-   "name": "Yadom Hongthai",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "YADOM",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
-    }
-   ]
-  },
   "yae": {
    "coingecko_id": "yae",
    "id": "solana:GbuHq6UTNUp8CaFsoPgUhxpPBnkVXGepDHgFhN2kpump",
@@ -600660,46 +596921,6 @@
     "sei-v2"
    ],
    "shortcut": "CLO",
-   "support": {
-    "T1B1": true,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "MetaMask",
-     "url": "https://metamask.io/"
-    },
-    {
-     "name": "Rabby",
-     "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "yel-finance": {
-   "coingecko_id": "yel-finance",
-   "id": "erc20:eth:0x949185d3be66775ea648f4a306740ea9eff9c567",
-   "name": "Yel.Finance",
-   "networks": [
-    "arbitrum-one",
-    "avalanche",
-    "base",
-    "berachain",
-    "binance-smart-chain",
-    "blast",
-    "ethereum",
-    "fantom",
-    "optimistic-ethereum",
-    "polygon-pos",
-    "sonic"
-   ],
-   "shortcut": "YEL",
    "support": {
     "T1B1": true,
     "T2B1": true,
@@ -603402,36 +599623,6 @@
     {
      "name": "Rabby",
      "url": "https://rabby.io/"
-    }
-   ]
-  },
-  "younes": {
-   "coingecko_id": "younes",
-   "id": "solana:ANAuiz2JjRvNtyW8cd7UsQ4LRWB1PTGhyrgMWPxtpump",
-   "name": "YOUNES",
-   "networks": [
-    "solana"
-   ],
-   "shortcut": "YOUNES",
-   "support": {
-    "T1B1": false,
-    "T2B1": true,
-    "T2T1": true,
-    "T3T1": true,
-    "T3W1": true
-   },
-   "wallets": [
-    {
-     "name": "Trezor Suite",
-     "url": "https://trezor.io/trezor-suite"
-    },
-    {
-     "name": "Backpack",
-     "url": "https://backpack.app/"
-    },
-    {
-     "name": "NuFi",
-     "url": "https://nu.fi"
     }
    ]
   },
@@ -611942,13 +608133,13 @@
  },
  "info": {
   "support_counter": {
-   "T1B1": 14421,
-   "T2B1": 19562,
-   "T2T1": 19568,
-   "T3T1": 19562,
-   "T3W1": 19562
+   "T1B1": 14351,
+   "T2B1": 19433,
+   "T2T1": 19439,
+   "T3T1": 19433,
+   "T3W1": 19433
   },
-  "updated_at": 1796227369,
-  "updated_at_readable": "Wed Dec  2 17:02:49 2026"
+  "updated_at": 1796664251,
+  "updated_at_readable": "Mon Dec  7 18:24:11 2026"
  }
 }
