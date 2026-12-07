@@ -1232,11 +1232,11 @@ def _reject_rule_on_unsupported_target(
 ) -> None:
     """Drop a rule the device can't evaluate as intended.
 
-      * `@.from` — the firmware resolves it to the sender's account label,
-        not a 20-byte address, so no encoded value can ever match.
-      * a whole array (`xs.[]`) — the firmware compares one value against
-        the list and raises InvalidFormatDefinition on an array ("Arrays not
-        expected"), and per-element semantics aren't defined by the spec.
+    * `@.from` — the firmware resolves it to the sender's account label,
+      not a 20-byte address, so no encoded value can ever match.
+    * a whole array (`xs.[]`) — the firmware compares one value against
+      the list and raises InvalidFormatDefinition on an array ("Arrays not
+      expected"), and per-element semantics aren't defined by the spec.
     """
     if path.get("container_path") == "FROM":
         raise UnsupportedFeature(
