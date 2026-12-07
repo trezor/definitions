@@ -29,6 +29,9 @@ MORPHO_PAGE_SIZE = 1000  # the largest `limit` the Morpho API accepts
 # Vendor-issued key for Trezor: higher rate limits, and lets Morpho trace our
 # traffic. It is a shared secret, so it is read from the environment / `.env`.
 MORPHO_API_KEY_VAR = "MORPHO_API_KEY"
+# The global `--sleep-duration` is sized for CoinGecko's rate limit. Morpho (with
+# our key) tolerates much more, so its requests sleep at most this long.
+MORPHO_SLEEP_DURATION = 0.1
 
 # every secret `load_secrets` looks up
 SECRET_NAMES = (MORPHO_API_KEY_VAR,)
@@ -127,6 +130,7 @@ class Downloader:
         secrets = secrets or {}
         self.cache = CachedDict(CACHE_PATH)
         self.sleep_duration = sleep_duration
+        self._morpho_sleep_duration = min(sleep_duration, MORPHO_SLEEP_DURATION)
         self.refresh = refresh
         if refresh is None and not self.cache.is_valid():
             self.refresh = True
@@ -138,8 +142,13 @@ class Downloader:
         self.cache.save()
 
     def _download_json(
-        self, url: str, headers: dict[str, str] | None = None, **url_params: str
+        self,
+        url: str,
+        headers: dict[str, str] | None = None,
+        sleep_duration: float | None = None,
+        **url_params: str,
     ) -> Any:
+        """`sleep_duration` overrides the pause after a fresh download"""
         encoded_params = None
         # headers (e.g. API keys) never go into the cache key: they don't change
         # the response, and the cache file must not leak them
@@ -173,8 +182,9 @@ class Downloader:
         r.raise_for_status()
         data = r.json()
         self.cache[key] = data
-        if self.sleep_duration:
-            time.sleep(self.sleep_duration)
+        pause = self.sleep_duration if sleep_duration is None else sleep_duration
+        if pause:
+            time.sleep(pause)
         return data
 
     def _init_requests_session(self) -> None:
@@ -228,7 +238,10 @@ class Downloader:
             if cursor is not None:
                 params["cursor"] = cursor
             page = self._download_json(
-                f"{MORPHO_API_URL}/{endpoint}", headers=self.morpho_headers, **params
+                f"{MORPHO_API_URL}/{endpoint}",
+                headers=self.morpho_headers,
+                sleep_duration=self._morpho_sleep_duration,
+                **params,
             )
             vaults.extend(page["data"])
             cursor = page.get("cursor")
@@ -247,5 +260,6 @@ class Downloader:
         response = self._download_json(
             f"{MORPHO_API_URL}/tokens/{chain_id}:{address}",
             headers=self.morpho_headers,
+            sleep_duration=self._morpho_sleep_duration,
         )
         return response["data"]
