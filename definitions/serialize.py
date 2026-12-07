@@ -42,7 +42,8 @@ def serialize_definitions(
 
     def wrap(i: t.Iterable[T]) -> t.Iterator[T]:
         for item in i:
-            yield item
+            if not item.get("deleted"):
+                yield item
             progress(1)
 
     network_bytes = {
