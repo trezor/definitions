@@ -43,6 +43,7 @@ DISPLAY_FORMATS_PATH = ERC7730_REGISTRY / "registry"
 TESTNET_WORDS = ("testnet", "devnet")
 
 CLEAR_SIGNING_PROVIDERS_PATH = Path(__file__).parent / "clear_signing_providers.json"
+OVERRIDE_DISPLAY_FORMATS_PATH = Path(__file__).parent / "override_display_formats.json"
 
 
 def _load_enabled_providers() -> frozenset[str]:
@@ -458,7 +459,37 @@ def load_display_formats_from_repo(
             f"no ERC-7730 descriptors found under {DISPLAY_FORMATS_PATH} — is the "
             "clear-signing-erc7730-registry submodule initialized?"
         )
-    return display_formats
+    return apply_display_format_overrides(display_formats)
+
+
+def apply_display_format_overrides(
+    display_formats: list[ERC20DisplayFormat],
+) -> list[ERC20DisplayFormat]:
+    """Replace (or add) records from the hand-maintained override file.
+
+    Records are keyed on `(chain_id, address, func_sig)` and given in the same
+    shape as `erc20_display_formats` in `definitions-latest.json`. Overrides
+    win over the registry and bypass `ENABLED_PROVIDERS`.
+    """
+    if not OVERRIDE_DISPLAY_FORMATS_PATH.exists():
+        return display_formats
+
+    def key(r: ERC20DisplayFormat) -> tuple[int, str, str]:
+        return (r["chain_id"], r["address"].lower(), r["func_sig"].lower())
+
+    display_format_dict = {key(r): r for r in display_formats}
+    for override_value in load_json_file(OVERRIDE_DISPLAY_FORMATS_PATH):
+        overriding_index = key(override_value)
+        logging.warning(
+            f"display-format override from {OVERRIDE_DISPLAY_FORMATS_PATH.name}: "
+            f"{'replacing' if overriding_index in display_format_dict else 'adding'} {overriding_index}"
+        )
+        override_value["address"], override_value["func_sig"] = (
+            overriding_index[1],
+            overriding_index[2],
+        )  # case preservation
+        display_format_dict[overriding_index] = override_value
+    return list(display_format_dict.values())
 
 
 def contract_name_formats(

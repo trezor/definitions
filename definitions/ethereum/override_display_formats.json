@@ -1,0 +1,78 @@
+[
+  {
+    "address": "0xac4c6e212a361c968f1725b4d055b47e63f80b75",
+    "chain_id": 1,
+    "field_definitions": [
+      {
+        "formatter": "FORMATTER_TOKEN_AMOUNT",
+        "label": "Amount to Send",
+        "path": {
+          "path": [
+            1
+          ]
+        },
+        "token_path": {
+          "path": [
+            0
+          ]
+        },
+        "native_currency_address": [
+          "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        ]
+      },
+      {
+        "formatter": "FORMATTER_TOKEN_AMOUNT",
+        "label": "Minimum to Receive",
+        "native_currency_address": [
+          "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        ],
+        "path": {
+          "path": [
+            4
+          ]
+        },
+        "token_path": {
+          "path": [
+            3
+          ]
+        }
+      },
+      {
+        "formatter": "FORMATTER_ADDRESS_NAME",
+        "label": "Recipient",
+        "lookup_address": true,
+        "path": {
+          "path": [
+            2
+          ]
+        }
+      }
+    ],
+    "func_sig": "0x5f3bd1c8",
+    "intent": "Swap",
+    "parameter_definitions": [
+      {
+        "atomic": "ABI_ADDRESS"
+      },
+      {
+        "atomic": "ABI_UINT256"
+      },
+      {
+        "atomic": "ABI_ADDRESS"
+      },
+      {
+        "atomic": "ABI_ADDRESS"
+      },
+      {
+        "atomic": "ABI_UINT256"
+      },
+      {
+        "atomic": "ABI_ADDRESS"
+      },
+      {
+        "dynamic": "ABI_BYTES"
+      }
+    ],
+    "provider_name": "Sushi: RedSnwapper"
+  }
+]
