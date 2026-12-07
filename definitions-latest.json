@@ -102541,6 +102541,9 @@
     {
      "formatter": "FORMATTER_TOKEN_AMOUNT",
      "label": "Amount to Send",
+     "native_currency_address": [
+      "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+     ],
      "path": {
       "path": [
        1
@@ -102577,16 +102580,6 @@
       "path": [
        2
       ]
-     }
-    },
-    {
-     "formatter": "FORMATTER_RAW",
-     "label": "ETH Sent",
-     "must_match": [
-      "0000000000000000000000000000000000000000000000000000000000000000"
-     ],
-     "path": {
-      "container_path": "VALUE"
      }
     }
    ],
@@ -743541,7 +743534,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "true-usd",
-   "coingecko_rank": 96,
+   "coingecko_rank": 93,
    "decimals": 18,
    "name": "TrueUSD",
    "shortcut": "TUSD"
@@ -744030,7 +744023,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "internet-computer",
-   "coingecko_rank": 65,
+   "coingecko_rank": 68,
    "decimals": 8,
    "name": "Internet Computer",
    "shortcut": "ICP"
@@ -744555,6 +744548,7 @@
    "chain_id": 1,
    "coingecko_id": "ten-best-coins",
    "decimals": 18,
+   "deleted": true,
    "name": "Ten Best Coins",
    "shortcut": "TBC"
   },
@@ -745396,6 +745390,7 @@
    "chain_id": 1,
    "coingecko_id": "tomoe",
    "decimals": 18,
+   "deleted": true,
    "name": "TomoChain ERC-20",
    "shortcut": "TOMOE"
   },
@@ -745658,6 +745653,7 @@
    "chain_id": 1,
    "coingecko_id": "vaneck-agribusiness-etf-xstock",
    "decimals": 18,
+   "deleted": true,
    "name": "VanEck Agribusiness ETF xStock",
    "shortcut": "MOOX"
   },
@@ -746455,7 +746451,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "spiko-amundi-overnight-swap-fund-eur",
-   "coingecko_rank": 42,
+   "coingecko_rank": 37,
    "decimals": 5,
    "name": "Spiko Amundi Overnight Swap Fund (EUR)",
    "shortcut": "EURSAFO"
@@ -747742,7 +747738,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "pieverse",
-   "coingecko_rank": 77,
+   "coingecko_rank": 62,
    "decimals": 18,
    "name": "Pieverse",
    "shortcut": "PIEVERSE"
@@ -748113,6 +748109,7 @@
    "chain_id": 1,
    "coingecko_id": "wrapped-aave-ethereum-lido-weth",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped Aave Ethereum Lido WETH",
    "shortcut": "WAETHLIDOWETH"
   },
@@ -749037,7 +749034,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "hashnote-usyc",
-   "coingecko_rank": 38,
+   "coingecko_rank": 35,
    "decimals": 6,
    "name": "Circle USYC",
    "shortcut": "USYC"
@@ -749525,7 +749522,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -749772,7 +749769,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "worldcoin-wld",
-   "coingecko_rank": 70,
+   "coingecko_rank": 73,
    "decimals": 18,
    "name": "Worldcoin",
    "shortcut": "WLD"
@@ -750801,6 +750798,7 @@
    "chain_id": 1,
    "coingecko_id": "bns-token",
    "decimals": 8,
+   "deleted": true,
    "name": "BNS",
    "shortcut": "BNS"
   },
@@ -751052,7 +751050,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -752297,7 +752295,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -753150,7 +753148,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "lighter",
-   "coingecko_rank": 82,
+   "coingecko_rank": 97,
    "decimals": 18,
    "name": "Lighter",
    "shortcut": "LIT"
@@ -753285,6 +753283,7 @@
    "chain_id": 1,
    "coingecko_id": "geojam",
    "decimals": 18,
+   "deleted": true,
    "name": "Geojam",
    "shortcut": "JAM"
   },
@@ -753431,6 +753430,7 @@
    "chain_id": 1,
    "coingecko_id": "fluid-wrapped-staked-eth",
    "decimals": 18,
+   "deleted": true,
    "name": "Fluid Wrapped Staked ETH",
    "shortcut": "FWSTETH"
   },
@@ -755219,7 +755219,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "leo-token",
-   "coingecko_rank": 13,
+   "coingecko_rank": 12,
    "decimals": 18,
    "name": "LEO Token",
    "shortcut": "LEO"
@@ -759275,7 +759275,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "bitway",
-   "coingecko_rank": 36,
+   "coingecko_rank": 50,
    "decimals": 18,
    "name": "Bitway",
    "shortcut": "BTW"
@@ -759286,6 +759286,7 @@
    "chain_id": 1,
    "coingecko_id": "japanese-pygmy-hippo",
    "decimals": 9,
+   "deleted": true,
    "name": "Japanese Pygmy Hippo",
    "shortcut": "UTA"
   },
@@ -759635,7 +759636,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "mantle",
-   "coingecko_rank": 58,
+   "coingecko_rank": 66,
    "decimals": 18,
    "name": "Mantle",
    "shortcut": "MNT"
@@ -760478,7 +760479,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -761311,7 +761312,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "superstate-short-duration-us-government-securities-fund-ustb",
-   "coingecko_rank": 84,
+   "coingecko_rank": 72,
    "decimals": 6,
    "name": "Invesco Short Duration US Government Securities Fund",
    "shortcut": "USTB"
@@ -762000,7 +762001,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "polygon-ecosystem-token",
-   "coingecko_rank": 75,
+   "coingecko_rank": 82,
    "decimals": 18,
    "name": "POL (ex-MATIC)",
    "shortcut": "POL"
@@ -762028,7 +762029,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "pax-gold",
-   "coingecko_rank": 47,
+   "coingecko_rank": 43,
    "decimals": 18,
    "name": "PAX Gold",
    "shortcut": "PAXG"
@@ -763265,7 +763266,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "quant-network",
-   "coingecko_rank": 39,
+   "coingecko_rank": 42,
    "decimals": 18,
    "name": "Quant",
    "shortcut": "QNT"
@@ -764050,11 +764051,20 @@
    "shortcut": "WPR"
   },
   {
+   "address": "0x4cf53e07e940e35a5c9ecb781af40cea0682b081",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "verityai",
+   "decimals": 18,
+   "name": "VerityAI",
+   "shortcut": "VERITY"
+  },
+  {
    "address": "0x4cf5920df52f5b1f246e2e38e1786ae1cf03ecf5",
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "usdgo",
-   "coingecko_rank": 69,
+   "coingecko_rank": 65,
    "decimals": 6,
    "name": "USDGO",
    "shortcut": "USDGO"
@@ -765980,6 +765990,7 @@
    "chain_id": 1,
    "coingecko_id": "rastopyry",
    "decimals": 9,
+   "deleted": true,
    "name": "Rastopyry",
    "shortcut": "RASTO"
   },
@@ -766381,7 +766392,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "sky",
-   "coingecko_rank": 62,
+   "coingecko_rank": 61,
    "decimals": 18,
    "name": "Sky",
    "shortcut": "SKY"
@@ -766802,7 +766813,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -766857,7 +766868,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "the-open-network",
-   "coingecko_rank": 31,
+   "coingecko_rank": 34,
    "decimals": 9,
    "name": "Gram (prev. Toncoin)",
    "shortcut": "GRAM"
@@ -766895,6 +766906,7 @@
    "chain_id": 1,
    "coingecko_id": "xrun",
    "decimals": 18,
+   "deleted": true,
    "name": "XRun",
    "shortcut": "XRUN"
   },
@@ -767104,7 +767116,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "morpho",
-   "coingecko_rank": 64,
+   "coingecko_rank": 69,
    "decimals": 18,
    "name": "Morpho",
    "shortcut": "MORPHO"
@@ -767405,7 +767417,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "janus-henderson-anemoy-aaa-clo-fund",
-   "coingecko_rank": 88,
+   "coingecko_rank": 83,
    "decimals": 6,
    "name": "Janus Henderson Anemoy AAA CLO Fund",
    "shortcut": "JAAA"
@@ -769726,6 +769738,15 @@
    "shortcut": "LASRON"
   },
   {
+   "address": "0x62da71e8e2bd84dc718bdf570f56e077fbb9c502",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "liquidmanzana",
+   "decimals": 18,
+   "name": "LiquidManzana",
+   "shortcut": "LQDM"
+  },
+  {
    "address": "0x62dc4817588d53a056cbbd18231d91ffccd34b2a",
    "chain": "eth",
    "chain_id": 1,
@@ -769742,6 +769763,15 @@
    "decimals": 18,
    "name": "Merck (Dinari Tokenized Stock)",
    "shortcut": "MRK"
+  },
+  {
+   "address": "0x62ec03c917face0e6841afdafc166bf571e55e4f",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "nvidia-dinari-tokenized-stock",
+   "decimals": 18,
+   "name": "NVIDIA (Dinari Tokenized Stock)",
+   "shortcut": "NVDA"
   },
   {
    "address": "0x62f03b52c377fea3eb71d451a95ad86c818755d1",
@@ -771278,7 +771308,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "tether-gold",
-   "coingecko_rank": 27,
+   "coingecko_rank": 24,
    "decimals": 6,
    "name": "Tether Gold",
    "shortcut": "XAUT"
@@ -771678,7 +771708,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "pepe",
-   "coingecko_rank": 53,
+   "coingecko_rank": 47,
    "decimals": 18,
    "name": "Pepe",
    "shortcut": "PEPE"
@@ -771697,6 +771727,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "layerzero",
+   "coingecko_rank": 98,
    "decimals": 18,
    "name": "LayerZero",
    "shortcut": "ZRO"
@@ -772053,6 +772084,7 @@
    "chain_id": 1,
    "coingecko_id": "bloodboy",
    "decimals": 9,
+   "deleted": true,
    "name": "Bloodboy",
    "shortcut": "BLOOD"
   },
@@ -772537,7 +772569,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "paypal-usd",
-   "coingecko_rank": 35,
+   "coingecko_rank": 33,
    "decimals": 6,
    "name": "PayPal USD",
    "shortcut": "PYUSD"
@@ -772700,6 +772732,7 @@
    "chain_id": 1,
    "coingecko_id": "super-inu-3",
    "decimals": 18,
+   "deleted": true,
    "name": "Super Inu",
    "shortcut": "SI"
   },
@@ -772874,7 +772907,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "render-token",
-   "coingecko_rank": 80,
+   "coingecko_rank": 84,
    "decimals": 18,
    "name": "Render",
    "shortcut": "RENDER"
@@ -774366,7 +774399,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "usual-usd",
-   "coingecko_rank": 91,
+   "coingecko_rank": 89,
    "decimals": 18,
    "name": "Usual USD",
    "shortcut": "USD0"
@@ -774757,7 +774790,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "okb",
-   "coingecko_rank": 44,
+   "coingecko_rank": 46,
    "decimals": 18,
    "name": "OKB",
    "shortcut": "OKB"
@@ -774961,6 +774994,7 @@
    "chain_id": 1,
    "coingecko_id": "pirate-token",
    "decimals": 18,
+   "deleted": true,
    "name": "Pirate Nation Token",
    "shortcut": "PIRATE"
   },
@@ -775246,7 +775280,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
-   "coingecko_rank": 49,
+   "coingecko_rank": 44,
    "decimals": 6,
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "shortcut": "BUIDL"
@@ -776161,6 +776195,7 @@
    "chain_id": 1,
    "coingecko_id": "marutaro-2",
    "decimals": 9,
+   "deleted": true,
    "name": "Marutaro",
    "shortcut": "$MARU"
   },
@@ -776293,6 +776328,7 @@
    "chain_id": 1,
    "coingecko_id": "wrapped-aave-ethereum-usdt",
    "decimals": 6,
+   "deleted": true,
    "name": "Wrapped Aave Ethereum USDT",
    "shortcut": "WAETHUSDT"
   },
@@ -777149,7 +777185,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -777926,7 +777962,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "ripple-usd",
-   "coingecko_rank": 29,
+   "coingecko_rank": 26,
    "decimals": 18,
    "name": "Ripple USD",
    "shortcut": "RLUSD"
@@ -778299,7 +778335,7 @@
    "chain_id": 1,
    "coingecko_id": "revolut-gbp",
    "decimals": 6,
-   "name": "Revolut GBP",
+   "name": "Revolut Pound",
    "shortcut": "GBPR"
   },
   {
@@ -779054,6 +779090,15 @@
    "shortcut": "JET"
   },
   {
+   "address": "0x873d589f38abbcdd1fca27261aba2f1aa0661d44",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "decimals": 18,
+   "name": "WisdomTree 500 Digital Fund",
+   "shortcut": "SPXUX"
+  },
+  {
    "address": "0x873fb544277fd7b977b196a826459a69e27ea4ea",
    "chain": "eth",
    "chain_id": 1,
@@ -779622,6 +779667,7 @@
    "chain_id": 1,
    "coingecko_id": "main-street-yield",
    "decimals": 18,
+   "deleted": true,
    "name": "Main Street Yield",
    "shortcut": "MSY"
   },
@@ -779875,6 +779921,7 @@
    "chain_id": 1,
    "coingecko_id": "bug",
    "decimals": 9,
+   "deleted": true,
    "name": "Bug",
    "shortcut": "BUG"
   },
@@ -780689,7 +780736,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "usd1-wlfi",
-   "coingecko_rank": 33,
+   "coingecko_rank": 38,
    "decimals": 18,
    "name": "USD1",
    "shortcut": "USD1"
@@ -781125,6 +781172,14 @@
    "shortcut": "SEDGON"
   },
   {
+   "address": "0x8e83c59ce4a3b21f23dfcc75669a8cbb8e374dcc",
+   "chain": "eth",
+   "chain_id": 1,
+   "decimals": 18,
+   "name": "RockawayX OnRe Ecosystem",
+   "shortcut": "roxONRE"
+  },
+  {
    "address": "0x8e870d67f660d95d5be530380d0ec0bd388289e1",
    "chain": "eth",
    "chain_id": 1,
@@ -781543,6 +781598,7 @@
    "chain_id": 1,
    "coingecko_id": "fluid-wrapped-ether",
    "decimals": 18,
+   "deleted": true,
    "name": "Fluid Wrapped Ether",
    "shortcut": "FWETH"
   },
@@ -781938,7 +781994,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "whitebit",
-   "coingecko_rank": 15,
+   "coingecko_rank": 16,
    "decimals": 8,
    "name": "WhiteBIT Coin",
    "shortcut": "WBT"
@@ -782250,6 +782306,7 @@
    "chain_id": 1,
    "coingecko_id": "rocksolid-reth",
    "decimals": 18,
+   "deleted": true,
    "name": "RockSolid rETH",
    "shortcut": "ROCK.RETH"
   },
@@ -782609,6 +782666,7 @@
    "chain_id": 1,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -782900,7 +782958,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "shiba-inu",
-   "coingecko_rank": 40,
+   "coingecko_rank": 39,
    "decimals": 18,
    "name": "Shiba Inu",
    "shortcut": "SHIB"
@@ -783270,7 +783328,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "ondo-us-dollar-yield",
-   "coingecko_rank": 34,
+   "coingecko_rank": 32,
    "decimals": 18,
    "name": "Ondo US Dollar Yield",
    "shortcut": "USDY"
@@ -785633,7 +785691,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "open-usd",
-   "coingecko_rank": 66,
+   "coingecko_rank": 49,
    "decimals": 6,
    "name": "Open USD",
    "shortcut": "OUSD"
@@ -785976,7 +786034,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "eutbl",
-   "coingecko_rank": 99,
+   "coingecko_rank": 95,
    "decimals": 5,
    "name": "Spiko EU T-Bills Money Market Fund",
    "shortcut": "EUTBL"
@@ -786003,7 +786061,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "crypto-com-chain",
-   "coingecko_rank": 43,
+   "coingecko_rank": 40,
    "decimals": 8,
    "name": "Cronos",
    "shortcut": "CRO"
@@ -786013,7 +786071,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -786510,6 +786568,7 @@
    "chain_id": 1,
    "coingecko_id": "cypher-3",
    "decimals": 18,
+   "deleted": true,
    "name": "Cypher",
    "shortcut": "CYPH"
   },
@@ -786767,6 +786826,15 @@
    "decimals": 18,
    "name": "Data Ownership Protocol 2",
    "shortcut": "DOP2"
+  },
+  {
+   "address": "0xa392bb3be681535bd3bac31b12098745a8c921aa",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "forevers",
+   "decimals": 18,
+   "name": "FOREVERS",
+   "shortcut": "FRVRS"
   },
   {
    "address": "0xa3931d71877c0e7a3148cb7eb4463524fec27fbd",
@@ -788945,6 +789013,7 @@
    "chain_id": 1,
    "coingecko_id": "edum",
    "decimals": 18,
+   "deleted": true,
    "name": "EDUM",
    "shortcut": "EDUM"
   },
@@ -789983,6 +790052,7 @@
    "chain_id": 1,
    "coingecko_id": "lightspeed",
    "decimals": 18,
+   "deleted": true,
    "name": "Lightspeed",
    "shortcut": "SPEED"
   },
@@ -791174,7 +791244,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "arbitrum",
-   "coingecko_rank": 72,
+   "coingecko_rank": 79,
    "decimals": 18,
    "name": "Arbitrum",
    "shortcut": "ARB"
@@ -791504,7 +791574,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "nexo",
-   "coingecko_rank": 87,
+   "coingecko_rank": 90,
    "decimals": 18,
    "name": "NEXO",
    "shortcut": "NEXO"
@@ -792124,7 +792194,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "binancecoin",
-   "coingecko_rank": 4,
+   "coingecko_rank": 5,
    "decimals": 18,
    "name": "BNB",
    "shortcut": "BNB"
@@ -792525,6 +792595,15 @@
    "shortcut": "IRO"
   },
   {
+   "address": "0xba2c598e11ed093079cc324fca5bbba99f616e83",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "bron",
+   "decimals": 18,
+   "name": "Bron",
+   "shortcut": "BRON"
+  },
+  {
    "address": "0xba3335588d9403515223f109edc4eb7269a9ab5d",
    "chain": "eth",
    "chain_id": 1,
@@ -792785,6 +792864,15 @@
    "shortcut": "FANC"
   },
   {
+   "address": "0xbb19ea4de2fcd217ca5e4bd413adc49b52855b2b",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "invesco-qqq-trust-series-1-dinari-tokenized-etf",
+   "decimals": 18,
+   "name": "Invesco QQQ Trust, Series 1 (Dinari Tokenized ETF)",
+   "shortcut": "QQQ"
+  },
+  {
    "address": "0xbb1e1399eee1f577f1b4359224155f5db39ca084",
    "chain": "eth",
    "chain_id": 1,
@@ -792910,9 +792998,8 @@
    "address": "0xbb97e381f1d1e94ffa2a5844f6875e6146981009",
    "chain": "eth",
    "chain_id": 1,
-   "coingecko_id": "wibx",
    "decimals": 18,
-   "name": "Wibx",
+   "name": "WiBX Utility Token",
    "shortcut": "WBX"
   },
   {
@@ -795344,6 +795431,7 @@
    "chain_id": 1,
    "coingecko_id": "gateway-to-mars",
    "decimals": 9,
+   "deleted": true,
    "name": "GATEWAY TO MARS",
    "shortcut": "MARS"
   },
@@ -795714,6 +795802,7 @@
    "chain_id": 1,
    "coingecko_id": "asenseai",
    "decimals": 18,
+   "deleted": true,
    "name": "AsenseAI",
    "shortcut": "ASENSE"
   },
@@ -796161,6 +796250,7 @@
    "chain_id": 1,
    "coingecko_id": "wrapped-aave-ethereum-lido-gho",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped Aave Ethereum Lido GHO",
    "shortcut": "WAETHLIDOGHO"
   },
@@ -796355,6 +796445,7 @@
    "chain_id": 1,
    "coingecko_id": "chainback",
    "decimals": 18,
+   "deleted": true,
    "name": "Chainback",
    "shortcut": "ARCHIVE"
   },
@@ -796905,6 +796996,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "starknet",
+   "coingecko_rank": 99,
    "decimals": 18,
    "name": "Starknet",
    "shortcut": "STRK"
@@ -797951,7 +798043,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "united-stables",
-   "coingecko_rank": 48,
+   "coingecko_rank": 45,
    "decimals": 18,
    "name": "United Stables",
    "shortcut": "U"
@@ -799683,6 +799775,7 @@
    "chain_id": 1,
    "coingecko_id": "wrapped-aave-ethereum-usdc",
    "decimals": 6,
+   "deleted": true,
    "name": "Wrapped Aave Ethereum USDC",
    "shortcut": "WAETHUSDC"
   },
@@ -801627,7 +801720,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "usds",
-   "coingecko_rank": 16,
+   "coingecko_rank": 14,
    "decimals": 18,
    "name": "USDS",
    "shortcut": "USDS"
@@ -802682,6 +802775,7 @@
    "chain_id": 1,
    "coingecko_id": "cbdc",
    "decimals": 9,
+   "deleted": true,
    "name": "CBDC",
    "shortcut": "CBDC"
   },
@@ -803226,7 +803320,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "injective-protocol",
-   "coingecko_rank": 89,
+   "coingecko_rank": 91,
    "decimals": 18,
    "name": "Injective",
    "shortcut": "INJ"
@@ -803410,7 +803504,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "global-dollar",
-   "coingecko_rank": 32,
+   "coingecko_rank": 29,
    "decimals": 6,
    "name": "Global Dollar",
    "shortcut": "USDG"
@@ -803430,6 +803524,7 @@
    "chain_id": 1,
    "coingecko_id": "medusa-3",
    "decimals": 9,
+   "deleted": true,
    "name": "Medusa",
    "shortcut": "MEDUSA"
   },
@@ -803603,6 +803698,7 @@
    "chain_id": 1,
    "coingecko_id": "frog-x-toad-6900",
    "decimals": 9,
+   "deleted": true,
    "name": "Frog X Toad 6900",
    "shortcut": "FXT"
   },
@@ -805804,6 +805900,7 @@
    "chain_id": 1,
    "coingecko_id": "grape-2-2",
    "decimals": 18,
+   "deleted": true,
    "name": "Grape",
    "shortcut": "GRP"
   },
@@ -808205,6 +808302,7 @@
    "chain_id": 1,
    "coingecko_id": "lester",
    "decimals": 9,
+   "deleted": true,
    "name": "Lester",
    "shortcut": "LESTER"
   },
@@ -808959,6 +809057,15 @@
    "shortcut": "GAMER"
   },
   {
+   "address": "0xf89983560d466efa2c38f3308886e5a3127ab1c1",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "uber-technologies-dinari-tokenized-stock",
+   "decimals": 18,
+   "name": "Uber Technologies (Dinari Tokenized Stock)",
+   "shortcut": "UBER"
+  },
+  {
    "address": "0xf8a6f43ce478aac1db99c07661dfd3acb5890792",
    "chain": "eth",
    "chain_id": 1,
@@ -809452,7 +809559,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "falcon-finance",
-   "coingecko_rank": 45,
+   "coingecko_rank": 51,
    "decimals": 18,
    "name": "Falcon USD",
    "shortcut": "USDF"
@@ -809604,7 +809711,7 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "ondo-finance",
-   "coingecko_rank": 55,
+   "coingecko_rank": 60,
    "decimals": 18,
    "name": "Ondo",
    "shortcut": "ONDO"
@@ -810530,7 +810637,6 @@
    "chain": "eth",
    "chain_id": 1,
    "coingecko_id": "ether-fi",
-   "coingecko_rank": 100,
    "decimals": 18,
    "name": "Ether.fi",
    "shortcut": "ETHFI"
@@ -810587,6 +810693,15 @@
    "decimals": 18,
    "name": "PHOENIX",
    "shortcut": "PHX"
+  },
+  {
+   "address": "0xfe4107d99f24d2318ff04e3df44637503e146def",
+   "chain": "eth",
+   "chain_id": 1,
+   "coingecko_id": "ten-best-coins",
+   "decimals": 18,
+   "name": "Ten Best Coins",
+   "shortcut": "TBC"
   },
   {
    "address": "0xfe4ec50e0413148021d2f50d114cc44de6ffbf23",
@@ -811735,7 +811850,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -812225,6 +812340,15 @@
    "decimals": 18,
    "name": "Xerox xStock",
    "shortcut": "XRXX"
+  },
+  {
+   "address": "0x1a149e21bd3e74b7018db79c988b4ba3bbc1873d",
+   "chain": "oeth",
+   "chain_id": 10,
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "decimals": 18,
+   "name": "WisdomTree 500 Digital Fund",
+   "shortcut": "SPXUX"
   },
   {
    "address": "0x1a1a1459bebba0c9f64a9005fc056d258bb2f0e1",
@@ -814121,7 +814245,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -814681,6 +814805,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "layerzero",
+   "coingecko_rank": 98,
    "decimals": 18,
    "name": "LayerZero",
    "shortcut": "ZRO"
@@ -814851,7 +814976,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -815131,7 +815256,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -815825,7 +815950,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "ripple-usd",
-   "coingecko_rank": 29,
+   "coingecko_rank": 26,
    "decimals": 18,
    "name": "Ripple USD",
    "shortcut": "RLUSD"
@@ -816124,6 +816249,7 @@
    "chain_id": 10,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -816600,7 +816726,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
-   "coingecko_rank": 49,
+   "coingecko_rank": 44,
    "decimals": 6,
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "shortcut": "BUIDL"
@@ -818661,7 +818787,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "worldcoin-wld",
-   "coingecko_rank": 70,
+   "coingecko_rank": 73,
    "decimals": 18,
    "name": "Worldcoin",
    "shortcut": "WLD"
@@ -818680,7 +818806,7 @@
    "chain": "oeth",
    "chain_id": 10,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -820778,7 +820904,7 @@
    "chain": "cro",
    "chain_id": 25,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -821194,7 +821320,7 @@
    "chain": "cro",
    "chain_id": 25,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -821519,7 +821645,7 @@
    "chain": "cro",
    "chain_id": 25,
    "coingecko_id": "crypto-com-chain",
-   "coingecko_rank": 43,
+   "coingecko_rank": 40,
    "decimals": 18,
    "name": "Cronos",
    "shortcut": "CRO"
@@ -821953,6 +822079,7 @@
    "chain_id": 30,
    "coingecko_id": "sovryn-dollar",
    "decimals": 18,
+   "deleted": true,
    "name": "Sovryn Dollar",
    "shortcut": "DLLR"
   },
@@ -822220,6 +822347,15 @@
    "shortcut": "ELK"
   },
   {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "TelosEVM",
+   "chain_id": 40,
+   "coingecko_id": "telos",
+   "decimals": 18,
+   "name": "Telos",
+   "shortcut": "TLOS"
+  },
+  {
    "address": "0xf1815bd50389c46847f0bda824ec8da914045d14",
    "chain": "TelosEVM",
    "chain_id": 40,
@@ -822360,7 +822496,7 @@
    "chain": "xdc",
    "chain_id": 50,
    "coingecko_id": "falcon-finance",
-   "coingecko_rank": 45,
+   "coingecko_rank": 51,
    "decimals": 18,
    "name": "Falcon USD",
    "shortcut": "USDF"
@@ -822461,7 +822597,7 @@
    "chain": "xdc",
    "chain_id": 50,
    "coingecko_id": "xdce-crowd-sale",
-   "coingecko_rank": 92,
+   "coingecko_rank": 94,
    "decimals": 18,
    "name": "XDC Network",
    "shortcut": "XDC"
@@ -822471,7 +822607,7 @@
    "chain": "xdc",
    "chain_id": 50,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -822585,7 +822721,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "aster-2",
-   "coingecko_rank": 61,
+   "coingecko_rank": 64,
    "decimals": 18,
    "name": "Aster",
    "shortcut": "ASTER"
@@ -823154,6 +823290,7 @@
    "chain_id": 56,
    "coingecko_id": "wrapped-one",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped One",
    "shortcut": "WONE"
   },
@@ -823540,7 +823677,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -824685,6 +824822,7 @@
    "chain_id": 56,
    "coingecko_id": "idena",
    "decimals": 18,
+   "deleted": true,
    "name": "Idena",
    "shortcut": "IDNA"
   },
@@ -824702,7 +824840,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -824775,7 +824913,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "pieverse",
-   "coingecko_rank": 77,
+   "coingecko_rank": 62,
    "decimals": 18,
    "name": "Pieverse",
    "shortcut": "PIEVERSE"
@@ -825138,6 +825276,7 @@
    "chain_id": 56,
    "coingecko_id": "palu-the-8th-builder",
    "decimals": 18,
+   "deleted": true,
    "name": "Palu the 8th builder",
    "shortcut": "PALU"
   },
@@ -825662,6 +825801,15 @@
    "decimals": 18,
    "name": "CYBER",
    "shortcut": "CYBER"
+  },
+  {
+   "address": "0x147f65a37337b8aa3dadde8d73b63947eefd100e",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "broadcom-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Broadcom (Stove Tokenized Stock)",
+   "shortcut": "AVGOS"
   },
   {
    "address": "0x149bda9e7251dc36f536d1fe7f92a5ea203f4f3d",
@@ -827891,7 +828039,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "memecore",
-   "coingecko_rank": 46,
+   "coingecko_rank": 48,
    "decimals": 18,
    "name": "MemeCore",
    "shortcut": "M"
@@ -828392,6 +828540,15 @@
    "shortcut": "NEZHA"
   },
   {
+   "address": "0x253905a715d855c99661edc73261134eded405be",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "take-two-interactive-software-bstocks-tokenized-stock",
+   "decimals": 18,
+   "name": "Take-Two Interactive Software (bStocks Tokenized Stock)",
+   "shortcut": "TTWOB"
+  },
+  {
    "address": "0x25574cad6f03ffacd9d08b288e8d5d88997fb2f3",
    "chain": "bnb",
    "chain_id": 56,
@@ -828522,7 +828679,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "pepe",
-   "coingecko_rank": 53,
+   "coingecko_rank": 47,
    "decimals": 18,
    "name": "Pepe",
    "shortcut": "PEPE"
@@ -828960,6 +829117,15 @@
    "shortcut": "FAME"
   },
   {
+   "address": "0x28f09cbb6ef1b20fd4f9b660cb825517ad7cbe2f",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "microsoft-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Microsoft (Stove Tokenized Stock)",
+   "shortcut": "MSFTS"
+  },
+  {
    "address": "0x28f6267de2d654d407253ac41bffd24fd21ff985",
    "chain": "bnb",
    "chain_id": 56,
@@ -829338,6 +829504,15 @@
    "shortcut": "VC"
   },
   {
+   "address": "0x2bf84642a3f5ec5d9b8d5d67179a968fd89e2ac3",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "wave-2",
+   "decimals": 18,
+   "name": "Wave",
+   "shortcut": "WAVE"
+  },
+  {
    "address": "0x2c29d6da871a6b90d7b4ae470079cdf5252df5f8",
    "chain": "bnb",
    "chain_id": 56,
@@ -829468,7 +829643,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
-   "coingecko_rank": 49,
+   "coingecko_rank": 44,
    "decimals": 6,
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "shortcut": "BUIDL"
@@ -832313,7 +832488,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "true-usd",
-   "coingecko_rank": 96,
+   "coingecko_rank": 93,
    "decimals": 18,
    "name": "TrueUSD",
    "shortcut": "TUSD"
@@ -832827,7 +833002,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "bitway",
-   "coingecko_rank": 36,
+   "coingecko_rank": 50,
    "decimals": 18,
    "name": "Bitway",
    "shortcut": "BTW"
@@ -833964,6 +834139,7 @@
    "chain_id": 56,
    "coingecko_id": "doge-rocket",
    "decimals": 18,
+   "deleted": true,
    "name": "DOGE ROCKET",
    "shortcut": "ROCKET"
   },
@@ -836043,6 +836219,7 @@
    "chain_id": 56,
    "coingecko_id": "keyoflife",
    "decimals": 18,
+   "deleted": true,
    "name": "KeyOfLife",
    "shortcut": "KOL"
   },
@@ -836385,6 +836562,7 @@
    "chain_id": 56,
    "coingecko_id": "ocularai",
    "decimals": 18,
+   "deleted": true,
    "name": "OcularAI",
    "shortcut": "VISION"
   },
@@ -836663,7 +836841,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "janus-henderson-anemoy-aaa-clo-fund",
-   "coingecko_rank": 88,
+   "coingecko_rank": 83,
    "decimals": 6,
    "name": "Janus Henderson Anemoy AAA CLO Fund",
    "shortcut": "JAAA"
@@ -837970,7 +838148,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "ondo-us-dollar-yield",
-   "coingecko_rank": 34,
+   "coingecko_rank": 32,
    "decimals": 18,
    "name": "Ondo US Dollar Yield",
    "shortcut": "USDY"
@@ -838017,6 +838195,7 @@
    "chain_id": 56,
    "coingecko_id": "white-horse",
    "decimals": 18,
+   "deleted": true,
    "name": "白马 (White Horse)",
    "shortcut": "白马"
   },
@@ -838071,6 +838250,7 @@
    "chain_id": 56,
    "coingecko_id": "artyfact",
    "decimals": 6,
+   "deleted": true,
    "name": "Artyfact",
    "shortcut": "ARTY"
   },
@@ -839295,6 +839475,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "layerzero",
+   "coingecko_rank": 98,
    "decimals": 18,
    "name": "LayerZero",
    "shortcut": "ZRO"
@@ -839665,6 +839846,7 @@
    "chain_id": 56,
    "coingecko_id": "butterfly-miracle",
    "decimals": 18,
+   "deleted": true,
    "name": "Butterfly Miracle",
    "shortcut": "蝴蝶奇迹"
   },
@@ -841139,7 +841321,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "usual-usd",
-   "coingecko_rank": 91,
+   "coingecko_rank": 89,
    "decimals": 18,
    "name": "Usual USD",
    "shortcut": "USD0"
@@ -841329,7 +841511,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "the-open-network",
-   "coingecko_rank": 31,
+   "coingecko_rank": 34,
    "decimals": 9,
    "name": "Gram (prev. Toncoin)",
    "shortcut": "GRAM"
@@ -842672,6 +842854,7 @@
    "chain_id": 56,
    "coingecko_id": "ducky-3",
    "decimals": 18,
+   "deleted": true,
    "name": "DUCKY",
    "shortcut": "DUCKY"
   },
@@ -842809,6 +842992,15 @@
    "decimals": 18,
    "name": "Capricor Therapeutics (Ondo Tokenized)",
    "shortcut": "CAPRON"
+  },
+  {
+   "address": "0x81494ae877c8daabb9392a12f6acdb027719950b",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "american-airlines-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "American Airlines (Stove Tokenized Stock)",
+   "shortcut": "AALS"
   },
   {
    "address": "0x814981cf5df4a14d4d7328f9abf0d02e9ed54cd1",
@@ -843504,6 +843696,15 @@
    "shortcut": "BCDT"
   },
   {
+   "address": "0x868f10cad2cdd6e53193fda96d424a412497f1bb",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "robinhood-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Robinhood (Stove Tokenized Stock)",
+   "shortcut": "HOODS"
+  },
+  {
    "address": "0x868fced65edbf0056c4163515dd840e9f287a4c3",
    "chain": "bnb",
    "chain_id": 56,
@@ -844125,6 +844326,15 @@
    "shortcut": "OHIS"
   },
   {
+   "address": "0x8a9da5fb6805d8008ac3eb5ea43d21bdcb3839bb",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "walmart-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Walmart (Stove Tokenized Stock)",
+   "shortcut": "WMTS"
+  },
+  {
    "address": "0x8aa688ab789d1848d131c65d98ceaa8875d97ef1",
    "chain": "bnb",
    "chain_id": 56,
@@ -844525,7 +844735,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "usd1-wlfi",
-   "coingecko_rank": 33,
+   "coingecko_rank": 38,
    "decimals": 18,
    "name": "USD1",
    "shortcut": "USD1"
@@ -844535,7 +844745,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "hashnote-usyc",
-   "coingecko_rank": 38,
+   "coingecko_rank": 35,
    "decimals": 6,
    "name": "Circle USYC",
    "shortcut": "USYC"
@@ -845310,6 +845520,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "bianrensheng",
+   "coingecko_rank": 96,
    "decimals": 18,
    "name": "币安人生 (BinanceLife)",
    "shortcut": "币安人生"
@@ -845698,6 +845909,7 @@
    "chain_id": 56,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -845718,6 +845930,15 @@
    "decimals": 18,
    "name": "Merit Circle",
    "shortcut": "MC"
+  },
+  {
+   "address": "0x94a49f4e6ef436687ddbfc703895989a028d50ce",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "alphabet-a-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Alphabet-A (Stove Tokenized Stock)",
+   "shortcut": "GOOGLS"
   },
   {
    "address": "0x94a8b4ee5cd64c79d0ee816f467ea73009f51aa0",
@@ -847209,7 +847430,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "beldex",
-   "coingecko_rank": 95,
+   "coingecko_rank": 88,
    "decimals": 9,
    "name": "Beldex",
    "shortcut": "BDX"
@@ -848028,7 +848249,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "injective-protocol",
-   "coingecko_rank": 89,
+   "coingecko_rank": 91,
    "decimals": 18,
    "name": "Injective",
    "shortcut": "INJ"
@@ -849992,6 +850213,7 @@
    "chain_id": 56,
    "coingecko_id": "lightspeed",
    "decimals": 18,
+   "deleted": true,
    "name": "Lightspeed",
    "shortcut": "SPEED"
   },
@@ -850530,7 +850752,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "falcon-finance",
-   "coingecko_rank": 45,
+   "coingecko_rank": 51,
    "decimals": 18,
    "name": "Falcon USD",
    "shortcut": "USDF"
@@ -852341,6 +852563,7 @@
    "chain_id": 56,
    "coingecko_id": "trubadger",
    "decimals": 18,
+   "deleted": true,
    "name": "TruBadger",
    "shortcut": "TRUBGR"
   },
@@ -853861,6 +854084,7 @@
    "chain_id": 56,
    "coingecko_id": "skyhash",
    "decimals": 18,
+   "deleted": true,
    "name": "Skyhash",
    "shortcut": "SKH"
   },
@@ -854499,7 +854723,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "united-stables",
-   "coingecko_rank": 48,
+   "coingecko_rank": 45,
    "decimals": 18,
    "name": "United Stables",
    "shortcut": "U"
@@ -859603,7 +859827,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "binancecoin",
-   "coingecko_rank": 4,
+   "coingecko_rank": 5,
    "decimals": 18,
    "name": "BNB Smart Chain",
    "shortcut": "BNB"
@@ -859778,6 +860002,15 @@
    "decimals": 18,
    "name": "Edu3Labs",
    "shortcut": "NFE"
+  },
+  {
+   "address": "0xf052fb3b9b34d4bf78525c2080786cd777a7f752",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "strategy-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Strategy (Stove Tokenized Stock)",
+   "shortcut": "MSTRS"
   },
   {
    "address": "0xf05e6b8cb6916b0466a2603bf4d985a20073a700",
@@ -861095,6 +861328,15 @@
    "shortcut": "INTCX"
   },
   {
+   "address": "0xf8b864f2657ed3ed8f87217b27a30403fb7c59f5",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "oracle-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Oracle (Stove Tokenized Stock)",
+   "shortcut": "ORCLS"
+  },
+  {
    "address": "0xf8cc82e3427443f36b6d3925110cefa8a5da93d0",
    "chain": "bnb",
    "chain_id": 56,
@@ -861271,6 +861513,7 @@
    "chain_id": 56,
    "coingecko_id": "corex",
    "decimals": 18,
+   "deleted": true,
    "name": "COREX",
    "shortcut": "CORX"
   },
@@ -861549,10 +861792,19 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
+  },
+  {
+   "address": "0xfb618679a73391fa0b048a20d43c6ae306da2288",
+   "chain": "bnb",
+   "chain_id": 56,
+   "coingecko_id": "advanced-micro-devices-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Advanced Micro Devices (Stove Tokenized Stock)",
+   "shortcut": "AMDS"
   },
   {
    "address": "0xfb69e2d3d673a8db9fa74ffc036a8cf641255769",
@@ -862116,7 +862368,7 @@
    "chain": "bnb",
    "chain_id": 56,
    "coingecko_id": "midnight-3",
-   "coingecko_rank": 76,
+   "coingecko_rank": 75,
    "decimals": 18,
    "name": "Midnight",
    "shortcut": "NIGHT"
@@ -862478,7 +862730,7 @@
    "chain": "etc",
    "chain_id": 61,
    "coingecko_id": "ethereum-classic",
-   "coingecko_rank": 71,
+   "coingecko_rank": 77,
    "decimals": 18,
    "name": "Ethereum Classic",
    "shortcut": "ETC"
@@ -862556,7 +862808,7 @@
    "chain": "okt",
    "chain_id": 66,
    "coingecko_id": "okb",
-   "coingecko_rank": 44,
+   "coingecko_rank": 46,
    "decimals": 18,
    "name": "OKB",
    "shortcut": "OKB"
@@ -863446,7 +863698,7 @@
    "chain": "gno",
    "chain_id": 100,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -864087,7 +864339,7 @@
    "chain": "gno",
    "chain_id": 100,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -864404,6 +864656,7 @@
    "chain_id": 122,
    "coingecko_id": "bridged-wrapped-steth-fuse",
    "decimals": 18,
+   "deleted": true,
    "name": "Bridged Wrapped stETH (Fuse)",
    "shortcut": "WSTETH"
   },
@@ -864632,7 +864885,7 @@
    "chain": "heco",
    "chain_id": 128,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -864822,7 +865075,7 @@
    "chain": "unichain",
    "chain_id": 130,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -864992,7 +865245,7 @@
    "chain": "unichain",
    "chain_id": 130,
    "coingecko_id": "ripple-usd",
-   "coingecko_rank": 29,
+   "coingecko_rank": 26,
    "decimals": 18,
    "name": "Ripple USD",
    "shortcut": "RLUSD"
@@ -865002,7 +865255,7 @@
    "chain": "unichain",
    "chain_id": 130,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -865102,7 +865355,7 @@
    "chain": "unichain",
    "chain_id": 130,
    "coingecko_id": "jupiter-exchange-solana",
-   "coingecko_rank": 74,
+   "coingecko_rank": 80,
    "decimals": 6,
    "name": "Jupiter",
    "shortcut": "JUP"
@@ -865225,7 +865478,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "polygon-ecosystem-token",
-   "coingecko_rank": 75,
+   "coingecko_rank": 82,
    "decimals": 18,
    "name": "POL (ex-MATIC)",
    "shortcut": "POL"
@@ -866450,7 +866703,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "spiko-amundi-overnight-swap-fund-eur",
-   "coingecko_rank": 42,
+   "coingecko_rank": 37,
    "decimals": 5,
    "name": "Spiko Amundi Overnight Swap Fund (EUR)",
    "shortcut": "EURSAFO"
@@ -866541,7 +866794,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
-   "coingecko_rank": 49,
+   "coingecko_rank": 44,
    "decimals": 6,
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "shortcut": "BUIDL"
@@ -866930,6 +867183,7 @@
    "chain_id": 137,
    "coingecko_id": "ribus",
    "decimals": 8,
+   "deleted": true,
    "name": "Ribus",
    "shortcut": "RIB"
   },
@@ -866983,7 +867237,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -867083,6 +867337,7 @@
    "chain_id": 137,
    "coingecko_id": "fdrive-coin",
    "decimals": 18,
+   "deleted": true,
    "name": "FDrive Coin",
    "shortcut": "FDC"
   },
@@ -867100,7 +867355,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "nexo",
-   "coingecko_rank": 87,
+   "coingecko_rank": 90,
    "decimals": 18,
    "name": "NEXO",
    "shortcut": "NEXO"
@@ -867778,6 +868033,7 @@
    "chain_id": 137,
    "coingecko_id": "lfit",
    "decimals": 18,
+   "deleted": true,
    "name": "LFIT",
    "shortcut": "LFIT"
   },
@@ -867949,6 +868205,7 @@
    "chain_id": 137,
    "coingecko_id": "chrema-coin",
    "decimals": 8,
+   "deleted": true,
    "name": "Chrema Coin",
    "shortcut": "CRMC"
   },
@@ -868200,6 +868457,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "layerzero",
+   "coingecko_rank": 98,
    "decimals": 18,
    "name": "LayerZero",
    "shortcut": "ZRO"
@@ -869206,6 +869464,7 @@
    "chain_id": 137,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -869313,7 +869572,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "paypal-usd",
-   "coingecko_rank": 35,
+   "coingecko_rank": 33,
    "decimals": 6,
    "name": "PayPal USD",
    "shortcut": "PYUSD"
@@ -869485,7 +869744,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "eutbl",
-   "coingecko_rank": 99,
+   "coingecko_rank": 95,
    "decimals": 5,
    "name": "Spiko EU T-Bills Money Market Fund",
    "shortcut": "EUTBL"
@@ -869865,6 +870124,7 @@
    "chain_id": 137,
    "coingecko_id": "lightspeed",
    "decimals": 18,
+   "deleted": true,
    "name": "Lightspeed",
    "shortcut": "SPEED"
   },
@@ -870933,7 +871193,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -871708,7 +871968,7 @@
    "chain": "pol",
    "chain_id": 137,
    "coingecko_id": "polygon-ecosystem-token",
-   "coingecko_rank": 75,
+   "coingecko_rank": 82,
    "decimals": 18,
    "name": "POL (ex-MATIC)",
    "shortcut": "POL"
@@ -872339,7 +872599,7 @@
    "chain": "mon",
    "chain_id": 143,
    "coingecko_id": "usd1-wlfi",
-   "coingecko_rank": 33,
+   "coingecko_rank": 38,
    "decimals": 6,
    "name": "USD1",
    "shortcut": "USD1"
@@ -872433,6 +872693,15 @@
    "decimals": 18,
    "name": "Apple aStock",
    "shortcut": "AAAPL"
+  },
+  {
+   "address": "0x19d1b398c195c429db145b7ad75be29f9913b5c9",
+   "chain": "mon",
+   "chain_id": 143,
+   "coingecko_id": "marb",
+   "decimals": 18,
+   "name": "Midas Hyperithm Arbitrage",
+   "shortcut": "MARB"
   },
   {
    "address": "0x1ad7052bb331a0529c1981c3ec2bc4663498a110",
@@ -873122,7 +873391,7 @@
    "chain": "mon",
    "chain_id": 143,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -873335,6 +873604,7 @@
    "chain_id": 143,
    "coingecko_id": "wrapped-neverland-usdc",
    "decimals": 6,
+   "deleted": true,
    "name": "Wrapped Neverland USDC",
    "shortcut": "WNUSDC"
   },
@@ -873584,7 +873854,7 @@
    "chain": "mon",
    "chain_id": 143,
    "coingecko_id": "janus-henderson-anemoy-aaa-clo-fund",
-   "coingecko_rank": 88,
+   "coingecko_rank": 83,
    "decimals": 18,
    "name": "Janus Henderson Anemoy AAA CLO Fund",
    "shortcut": "JAAA"
@@ -874124,7 +874394,7 @@
    "chain": "mon",
    "chain_id": 143,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -874330,7 +874600,7 @@
    "chain": "sonic",
    "chain_id": 146,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -874675,6 +874945,7 @@
    "chain_id": 146,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -875302,7 +875573,7 @@
    "chain": "manta",
    "chain_id": 169,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -876114,6 +876385,14 @@
    "decimals": 18,
    "name": "Jack Henry & Associates xStock",
    "shortcut": "JKHYX"
+  },
+  {
+   "address": "0x11e6541c8dc39a35d3be13d8a13bb72c654468f7",
+   "chain": "okb",
+   "chain_id": 196,
+   "decimals": 18,
+   "name": "Saturn USDC",
+   "shortcut": "satUSDC"
   },
   {
    "address": "0x12b4675e66d1c43ff8550ffa63251c6c2c99c2a9",
@@ -877550,7 +877829,7 @@
    "chain": "okb",
    "chain_id": 196,
    "coingecko_id": "global-dollar",
-   "coingecko_rank": 32,
+   "coingecko_rank": 29,
    "decimals": 6,
    "name": "Global Dollar",
    "shortcut": "USDG"
@@ -877938,7 +878217,7 @@
    "chain": "okb",
    "chain_id": 196,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -879146,7 +879425,7 @@
    "chain": "okb",
    "chain_id": 196,
    "coingecko_id": "paypal-usd",
-   "coingecko_rank": 35,
+   "coingecko_rank": 33,
    "decimals": 6,
    "name": "PayPal USD",
    "shortcut": "PYUSD"
@@ -880569,7 +880848,7 @@
    "chain": "okb",
    "chain_id": 196,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -882251,7 +882530,7 @@
    "chain": "okb",
    "chain_id": 196,
    "coingecko_id": "okb",
-   "coingecko_rank": 44,
+   "coingecko_rank": 46,
    "decimals": 18,
    "name": "OKB",
    "shortcut": "OKB"
@@ -882975,7 +883254,7 @@
    "chain": "obnb",
    "chain_id": 204,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -883058,7 +883337,7 @@
    "chain": "obnb",
    "chain_id": 204,
    "coingecko_id": "binancecoin",
-   "coingecko_rank": 4,
+   "coingecko_rank": 5,
    "decimals": 18,
    "name": "BNB",
    "shortcut": "BNB"
@@ -883336,7 +883615,7 @@
    "chain": "lens",
    "chain_id": 232,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -884130,7 +884409,7 @@
    "chain": "ftm",
    "chain_id": 250,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -884212,7 +884491,7 @@
    "chain": "ftm",
    "chain_id": 250,
    "coingecko_id": "nexo",
-   "coingecko_rank": 87,
+   "coingecko_rank": 90,
    "decimals": 18,
    "name": "NEXO",
    "shortcut": "NEXO"
@@ -884385,6 +884664,7 @@
    "chain_id": 250,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -884825,7 +885105,7 @@
    "chain": "frax",
    "chain_id": 252,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -885686,7 +885966,7 @@
    "chain": "hedera-mainnet",
    "chain_id": 295,
    "coingecko_id": "hedera-hashgraph",
-   "coingecko_rank": 37,
+   "coingecko_rank": 36,
    "decimals": 18,
    "name": "Hedera",
    "shortcut": "HBAR"
@@ -885896,7 +886176,7 @@
    "chain": "kcs",
    "chain_id": 321,
    "coingecko_id": "kucoin-shares",
-   "coingecko_rank": 73,
+   "coingecko_rank": 81,
    "decimals": 18,
    "name": "KuCoin",
    "shortcut": "KCS"
@@ -885976,7 +886256,7 @@
    "chain": "zksync",
    "chain_id": 324,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -886059,7 +886339,7 @@
    "chain": "zksync",
    "chain_id": 324,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -886232,7 +886512,7 @@
    "chain": "zksync",
    "chain_id": 324,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -886874,6 +887154,24 @@
    "shortcut": "WETH"
   },
   {
+   "address": "0x4dc08b15ea0e10b96c41aec22fab934ba15c983e",
+   "chain": "theta-mainnet",
+   "chain_id": 361,
+   "coingecko_id": "wrapped-tfuel",
+   "decimals": 18,
+   "name": "Wrapped Theta Fuel",
+   "shortcut": "TFUEL"
+  },
+  {
+   "address": "0xaf537fb7e4c77c97403de94ce141b7edb9f7fcf0",
+   "chain": "theta-mainnet",
+   "chain_id": 361,
+   "coingecko_id": "wrapped-theta",
+   "decimals": 18,
+   "name": "Wrapped Theta",
+   "shortcut": "WTHETA"
+  },
+  {
    "address": "0xdff772186ace9b5513fb46d7b05b36efa0a4a20d",
    "chain": "theta-mainnet",
    "chain_id": 361,
@@ -887388,6 +887686,7 @@
    "chain_id": 369,
    "coingecko_id": "pulsetrailerpark",
    "decimals": 18,
+   "deleted": true,
    "name": "PulseTrailerPark",
    "shortcut": "PTP"
   },
@@ -887676,6 +887975,7 @@
    "chain_id": 369,
    "coingecko_id": "hocus-pocus-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Hocus Pocus Finance",
    "shortcut": "HOC"
   },
@@ -888307,6 +888607,7 @@
    "chain_id": 463,
    "coingecko_id": "wrapped-area",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped AREA",
    "shortcut": "WAREA"
   },
@@ -888428,7 +888729,7 @@
    "chain": "wc",
    "chain_id": 480,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -888456,7 +888757,7 @@
    "chain": "wc",
    "chain_id": 480,
    "coingecko_id": "worldcoin-wld",
-   "coingecko_rank": 70,
+   "coingecko_rank": 73,
    "decimals": 18,
    "name": "Worldcoin",
    "shortcut": "WLD"
@@ -888511,7 +888812,7 @@
    "chain": "wc",
    "chain_id": 480,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -888539,7 +888840,7 @@
    "chain": "wc",
    "chain_id": 480,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -890440,7 +890741,7 @@
    "chain": "stable",
    "chain_id": 988,
    "coingecko_id": "paypal-usd",
-   "coingecko_rank": 35,
+   "coingecko_rank": 33,
    "decimals": 6,
    "name": "PayPal USD",
    "shortcut": "PYUSD"
@@ -896604,7 +896905,7 @@
    "chain": "hype",
    "chain_id": 999,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -899615,7 +899916,7 @@
    "chain": "metis-andromeda",
    "chain_id": 1088,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -899830,7 +900131,7 @@
    "chain": "zkevm",
    "chain_id": 1101,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -900039,6 +900340,7 @@
    "chain_id": 1110,
    "coingecko_id": "wrapped-grx",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped GRX",
    "shortcut": "WGRX"
   },
@@ -901339,7 +901641,7 @@
    "chain": "sei",
    "chain_id": 1329,
    "coingecko_id": "ondo-us-dollar-yield",
-   "coingecko_rank": 34,
+   "coingecko_rank": 32,
    "decimals": 18,
    "name": "Ondo US Dollar Yield",
    "shortcut": "USDY"
@@ -901518,7 +901820,7 @@
    "chain": "sei",
    "chain_id": 1329,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -901690,6 +901992,15 @@
    "decimals": 18,
    "name": "voidcash",
    "shortcut": "VOID"
+  },
+  {
+   "address": "0xd564380a0e9752d25e4e8305e796a0a58d0456bf",
+   "chain": "PYR",
+   "chain_id": 1339,
+   "coingecko_id": "luminaries",
+   "decimals": 18,
+   "name": "Luminaries",
+   "shortcut": "LUMI"
   },
   {
    "address": "0xeb8bcc0fde0e76d26f1fbcb38bf476c837b92927",
@@ -902265,6 +902576,60 @@
    "shortcut": "FIGRS"
   },
   {
+   "address": "0x1343ad432f3c9015f5203d48198ddfc1a5e161f4",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "advanced-micro-devices-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Advanced Micro Devices (Stove Tokenized Stock)",
+   "shortcut": "AMDS"
+  },
+  {
+   "address": "0x1694cfc431c8c84b5d2efd17e68a6b6798730c02",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "rocket-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Rocket (Stove Tokenized Stock)",
+   "shortcut": "RKTS"
+  },
+  {
+   "address": "0x2623547d515c16e1f0a04297c0eabecead8b79d2",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "oracle-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Oracle (Stove Tokenized Stock)",
+   "shortcut": "ORCLS"
+  },
+  {
+   "address": "0x28cb82b18f78156be278184af6221f5be32f4460",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "boston-scientific-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Boston Scientific (Stove Tokenized Stock)",
+   "shortcut": "BSXS"
+  },
+  {
+   "address": "0x3ad5e97f9028022332261627282a5c9cee0e4b0a",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "terawulf-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "TeraWulf (Stove Tokenized Stock)",
+   "shortcut": "WULFS"
+  },
+  {
+   "address": "0x3c1df3aa510f4a428cb76385acddf4470b9756bc",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "forgent-power-solutions-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Forgent Power Solutions (Stove Tokenized Stock)",
+   "shortcut": "FPSS"
+  },
+  {
    "address": "0x3c990b40b93b9fe40c0bfff1e50ef1df99e1139c",
    "chain": "pharos",
    "chain_id": 1672,
@@ -902356,6 +902721,15 @@
    "shortcut": "CDES"
   },
   {
+   "address": "0x649235983fdf2adcf5ad2e779e58c55b433a5971",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "alphabet-a-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Alphabet-A (Stove Tokenized Stock)",
+   "shortcut": "GOOGLS"
+  },
+  {
    "address": "0x6601d13e9befb91e4b141f360c10bf9e9685dc91",
    "chain": "pharos",
    "chain_id": 1672,
@@ -902419,6 +902793,15 @@
    "shortcut": "DOOSANS"
   },
   {
+   "address": "0x845150250d33af9e6079f91f46e6fbffc9217a44",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "bank-of-america-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Bank of America (Stove Tokenized Stock)",
+   "shortcut": "BACS"
+  },
+  {
    "address": "0x8906c50a0ddae7da7121bff11d352673e76df00f",
    "chain": "pharos",
    "chain_id": 1672,
@@ -902435,6 +902818,15 @@
    "decimals": 18,
    "name": "Honeywell (Stove Tokenized Stock)",
    "shortcut": "HONS"
+  },
+  {
+   "address": "0x978ca93f94372e115f3693153bc4104ace85b40a",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "qxo-inc-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "QXO Inc (Stove Tokenized Stock)",
+   "shortcut": "QXOS"
   },
   {
    "address": "0x9c0657016427eb63d8808ac783cce0fbe5731a3c",
@@ -902482,6 +902874,15 @@
    "shortcut": "VZS"
   },
   {
+   "address": "0xa989e6c6d957aa9ee7f309b0a8beadd010880817",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "hecla-mining-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Hecla Mining (Stove Tokenized Stock)",
+   "shortcut": "HLS"
+  },
+  {
    "address": "0xb68aa56412258f97ba127747cbb3ab95935f20d3",
    "chain": "pharos",
    "chain_id": 1672,
@@ -902527,6 +902928,15 @@
    "shortcut": "AMATS"
   },
   {
+   "address": "0xc3ed0c6a6d3bdcdcfd1edb246c2cdde024ac8937",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "microsoft-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Microsoft (Stove Tokenized Stock)",
+   "shortcut": "MSFTS"
+  },
+  {
    "address": "0xc3f52f2b3e3bf0ecaf2e60dfa95646dbaac1500c",
    "chain": "pharos",
    "chain_id": 1672,
@@ -902540,7 +902950,7 @@
    "chain": "pharos",
    "chain_id": 1672,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -902553,6 +902963,15 @@
    "decimals": 18,
    "name": "Eli Lilly and Co (Stove Tokenized Stock)",
    "shortcut": "LLYS"
+  },
+  {
+   "address": "0xcbdf663ab4274f42095bd6369206aa20af598d0f",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "broadcom-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Broadcom (Stove Tokenized Stock)",
+   "shortcut": "AVGOS"
   },
   {
    "address": "0xccaa7e14af50040b412edf08cffb5baedb8b9210",
@@ -902600,6 +903019,15 @@
    "shortcut": "AAPLS"
   },
   {
+   "address": "0xe90d87c9601d62d4567906cce402c13da8ac18cf",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "robinhood-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Robinhood (Stove Tokenized Stock)",
+   "shortcut": "HOODS"
+  },
+  {
    "address": "0xeae205671b1f05552049fa06e15baca22e5543f3",
    "chain": "pharos",
    "chain_id": 1672,
@@ -902645,6 +903073,42 @@
    "shortcut": "HYUNDAIS"
   },
   {
+   "address": "0xf2da5b5533f1c80789330c59a77f89847734f0c1",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "walmart-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Walmart (Stove Tokenized Stock)",
+   "shortcut": "WMTS"
+  },
+  {
+   "address": "0xf40cbedcbb9ebd7f7dc01db3edc01df8b6b853f9",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "coreweave-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "CoreWeave (Stove Tokenized Stock)",
+   "shortcut": "CRWVS"
+  },
+  {
+   "address": "0xf53a34ed05bb7e8e32da63c8fb5b7c7f0ca772a9",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "american-airlines-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "American Airlines (Stove Tokenized Stock)",
+   "shortcut": "AALS"
+  },
+  {
+   "address": "0xf6d30c4ac2f2e2d8682db8e9019fb1881e80de5a",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "cipher-digital-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Cipher Digital (Stove Tokenized Stock)",
+   "shortcut": "CIFRS"
+  },
+  {
    "address": "0xf9d3b3183a972abfd213404e8411f961e41b2571",
    "chain": "pharos",
    "chain_id": 1672,
@@ -902652,6 +903116,15 @@
    "decimals": 18,
    "name": "SpaceX (Stove Tokenized Stock)",
    "shortcut": "SPCXS"
+  },
+  {
+   "address": "0xfe6b58b39b7f726eaa47de1efff62b140db6ffa0",
+   "chain": "pharos",
+   "chain_id": 1672,
+   "coingecko_id": "strategy-stove-tokenized-stock",
+   "decimals": 18,
+   "name": "Strategy (Stove Tokenized Stock)",
+   "shortcut": "MSTRS"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -902802,7 +903275,7 @@
    "chain": "injective",
    "chain_id": 1776,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -902812,7 +903285,7 @@
    "chain": "injective",
    "chain_id": 1776,
    "coingecko_id": "injective-protocol",
-   "coingecko_rank": 89,
+   "coingecko_rank": 91,
    "decimals": 18,
    "name": "Injective",
    "shortcut": "INJ"
@@ -903087,7 +903560,7 @@
    "chain": "soneium",
    "chain_id": 1868,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -903205,7 +903678,7 @@
    "chain": "wch",
    "chain_id": 1875,
    "coingecko_id": "whitebit",
-   "coingecko_rank": 15,
+   "coingecko_rank": 16,
    "decimals": 18,
    "name": "WhiteBIT Coin",
    "shortcut": "WBT"
@@ -903426,7 +903899,7 @@
    "chain": "swellchain",
    "chain_id": 1923,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -904173,6 +904646,7 @@
    "chain_id": 2020,
    "coingecko_id": "mgold",
    "decimals": 18,
+   "deleted": true,
    "name": "MGold",
    "shortcut": "MGT"
   },
@@ -904641,7 +905115,7 @@
    "chain": "memento-testnet",
    "chain_id": 2129,
    "decimals": 18,
-   "name": "Memento Testnet",
+   "name": "Memento Testnet 2129 (deprecated)",
    "shortcut": "tETH"
   },
   {
@@ -904876,7 +905350,7 @@
    "chain": "kava",
    "chain_id": 2222,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -905455,7 +905929,7 @@
    "chain": "inevm",
    "chain_id": 2525,
    "coingecko_id": "injective-protocol",
-   "coingecko_rank": 89,
+   "coingecko_rank": 91,
    "decimals": 18,
    "name": "Injective",
    "shortcut": "INJ"
@@ -905833,6 +906307,7 @@
    "chain_id": 2741,
    "coingecko_id": "plan-bee",
    "decimals": 18,
+   "deleted": true,
    "name": "Plan Bee",
    "shortcut": "PLANB"
   },
@@ -905959,6 +906434,7 @@
    "chain_id": 2741,
    "coingecko_id": "clu",
    "decimals": 18,
+   "deleted": true,
    "name": "CLU",
    "shortcut": "CLU"
   },
@@ -906827,7 +907303,7 @@
    "chain": "morph",
    "chain_id": 2818,
    "coingecko_id": "usd1-wlfi",
-   "coingecko_rank": 33,
+   "coingecko_rank": 38,
    "decimals": 18,
    "name": "USD1",
    "shortcut": "USD1"
@@ -908953,7 +909429,7 @@
    "chain": "morph",
    "chain_id": 2818,
    "coingecko_id": "usdgo",
-   "coingecko_rank": 69,
+   "coingecko_rank": 65,
    "decimals": 6,
    "name": "USDGO",
    "shortcut": "USDGO"
@@ -909224,7 +909700,7 @@
    "chain": "morph",
    "chain_id": 2818,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -913700,7 +914176,7 @@
    "chain": "morph",
    "chain_id": 2818,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -915952,6 +916428,7 @@
    "chain_id": 3338,
    "coingecko_id": "wrapped-parasail-staked-peaq",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped Parasail Staked PEAQ",
    "shortcut": "WSTPEAQ"
   },
@@ -917348,7 +917825,7 @@
    "chain": "m",
    "chain_id": 4352,
    "coingecko_id": "memecore",
-   "coingecko_rank": 46,
+   "coingecko_rank": 48,
    "decimals": 18,
    "name": "MemeCore",
    "shortcut": "M"
@@ -919095,6 +919572,15 @@
    "shortcut": "GASOLINU"
   },
   {
+   "address": "0x1e786d31934fc64f450ee47e3f61b41516312f4e",
+   "chain": "robinhoodchain",
+   "chain_id": 4663,
+   "coingecko_id": "sigil",
+   "decimals": 18,
+   "name": "Sigil",
+   "shortcut": "SIGIL"
+  },
+  {
    "address": "0x1eebee7f74517e0279dfb09d25b0407beec3fdd6",
    "chain": "robinhoodchain",
    "chain_id": 4663,
@@ -919102,6 +919588,15 @@
    "decimals": 18,
    "name": "NuScale Power Corporation • Robinhood Token",
    "shortcut": "SMR"
+  },
+  {
+   "address": "0x1f243c6638a6becd787f326b240227687a3835bc",
+   "chain": "robinhoodchain",
+   "chain_id": 4663,
+   "coingecko_id": "jazz",
+   "decimals": 18,
+   "name": "JAZZ",
+   "shortcut": "JAZZ"
   },
   {
    "address": "0x1f98becfc36d050757d6675618addc6a97dea1ef",
@@ -920108,6 +920603,7 @@
    "chain_id": 4663,
    "coingecko_id": "scrapt",
    "decimals": 18,
+   "deleted": true,
    "name": "SCRAPT",
    "shortcut": "SCRPT"
   },
@@ -921835,6 +922331,7 @@
    "chain_id": 4663,
    "coingecko_id": "ekubo-stock-liquidity-token",
    "decimals": 18,
+   "deleted": true,
    "name": "Ekubo Stock Liquidity Token",
    "shortcut": "STONX"
   },
@@ -922348,7 +922845,7 @@
    "chain": "robinhoodchain",
    "chain_id": 4663,
    "coingecko_id": "global-dollar",
-   "coingecko_rank": 32,
+   "coingecko_rank": 29,
    "decimals": 6,
    "name": "Global Dollar",
    "shortcut": "USDG"
@@ -924661,7 +925158,7 @@
    "chain": "robinhoodchain",
    "chain_id": 4663,
    "coingecko_id": "ripple-usd",
-   "coingecko_rank": 29,
+   "coingecko_rank": 26,
    "decimals": 18,
    "name": "Ripple USD",
    "shortcut": "RLUSD"
@@ -924708,6 +925205,7 @@
    "chain_id": 4663,
    "coingecko_id": "super-inu-force",
    "decimals": 18,
+   "deleted": true,
    "name": "Super Inu Force",
    "shortcut": "SIF"
   },
@@ -926831,6 +927329,7 @@
    "chain_id": 4663,
    "coingecko_id": "claus",
    "decimals": 18,
+   "deleted": true,
    "name": "Claus",
    "shortcut": "CLAUS"
   },
@@ -927182,6 +927681,7 @@
    "chain_id": 4663,
    "coingecko_id": "quantum-inu",
    "decimals": 18,
+   "deleted": true,
    "name": "Quantum Inu",
    "shortcut": "QI"
   },
@@ -927456,6 +927956,15 @@
    "shortcut": "ABE"
   },
   {
+   "address": "0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880",
+   "chain": "robinhoodchain",
+   "chain_id": 4663,
+   "coingecko_id": "minerva-2",
+   "decimals": 18,
+   "name": "Minerva",
+   "shortcut": "MRV"
+  },
+  {
    "address": "0xbd1a43744409a33d131cfc0c14103d6dcff11c12",
    "chain": "robinhoodchain",
    "chain_id": 4663,
@@ -927481,6 +927990,15 @@
    "decimals": 18,
    "name": "your hood",
    "shortcut": "UHOOD"
+  },
+  {
+   "address": "0xbd45e923dd225bcb1865557d92f08d0a51637f56",
+   "chain": "robinhoodchain",
+   "chain_id": 4663,
+   "coingecko_id": "santa-ai",
+   "decimals": 18,
+   "name": "Santa Ai",
+   "shortcut": "SANTA"
   },
   {
    "address": "0xbd4802d70448fb1d776683bebea592d66b623e29",
@@ -928386,7 +928904,7 @@
    "chain": "robinhoodchain",
    "chain_id": 4663,
    "coingecko_id": "united-stables",
-   "coingecko_rank": 48,
+   "coingecko_rank": 45,
    "decimals": 18,
    "name": "United Stables",
    "shortcut": "U"
@@ -929278,6 +929796,7 @@
    "chain_id": 4663,
    "coingecko_id": "super-inu",
    "decimals": 18,
+   "deleted": true,
    "name": "Super Inu",
    "shortcut": "SI"
   },
@@ -929899,6 +930418,7 @@
    "chain_id": 4663,
    "coingecko_id": "hood-inu",
    "decimals": 18,
+   "deleted": true,
    "name": "Hood Inu",
    "shortcut": "HI"
   },
@@ -929925,7 +930445,7 @@
    "chain": "robinhoodchain",
    "chain_id": 4663,
    "coingecko_id": "lighter",
-   "coingecko_rank": 82,
+   "coingecko_rank": 97,
    "decimals": 18,
    "name": "Lighter",
    "shortcut": "LIT"
@@ -930098,7 +930618,7 @@
    "chain": "robinhoodchain",
    "chain_id": 4663,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -930972,6 +931492,7 @@
    "chain_id": 4689,
    "coingecko_id": "iotube-bridged-xnet-iotex",
    "decimals": 18,
+   "deleted": true,
    "name": "ioTube Bridged XNET (IoTeX)",
    "shortcut": "XNET"
   },
@@ -931090,6 +931611,14 @@
    "decimals": 18,
    "name": "IoTeX Network Testnet",
    "shortcut": "tIOTX"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "dagr",
+   "chain_id": 4747,
+   "decimals": 18,
+   "name": "DAGREX",
+   "shortcut": "DAGR"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -931329,7 +931858,7 @@
    "chain": "mantle",
    "chain_id": 5000,
    "coingecko_id": "global-dollar",
-   "coingecko_rank": 32,
+   "coingecko_rank": 29,
    "decimals": 6,
    "name": "Global Dollar",
    "shortcut": "USDG"
@@ -931609,7 +932138,7 @@
    "chain": "mantle",
    "chain_id": 5000,
    "coingecko_id": "usd1-wlfi",
-   "coingecko_rank": 33,
+   "coingecko_rank": 38,
    "decimals": 18,
    "name": "USD1",
    "shortcut": "USD1"
@@ -933455,7 +933984,7 @@
    "chain": "mantle",
    "chain_id": 5000,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -933546,7 +934075,7 @@
    "chain": "mantle",
    "chain_id": 5000,
    "coingecko_id": "ondo-us-dollar-yield",
-   "coingecko_rank": 34,
+   "coingecko_rank": 32,
    "decimals": 18,
    "name": "Ondo US Dollar Yield",
    "shortcut": "USDY"
@@ -937301,7 +937830,7 @@
    "chain": "mantle",
    "chain_id": 5000,
    "coingecko_id": "mantle",
-   "coingecko_rank": 58,
+   "coingecko_rank": 66,
    "decimals": 18,
    "name": "Mantle",
    "shortcut": "MNT"
@@ -937761,7 +938290,7 @@
    "chain": "mantle",
    "chain_id": 5000,
    "coingecko_id": "mantle",
-   "coingecko_rank": 58,
+   "coingecko_rank": 66,
    "decimals": 18,
    "name": "Mantle",
    "shortcut": "MNT"
@@ -938718,7 +939247,7 @@
    "chain": "arc-mainnet",
    "chain_id": 5042,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -939196,7 +939725,7 @@
    "chain": "arc-mainnet",
    "chain_id": 5042,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -939366,7 +939895,7 @@
    "chain": "arc-mainnet",
    "chain_id": 5042,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 18,
    "name": "USDC",
    "shortcut": "USDC"
@@ -939784,6 +940313,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "arfi",
+   "chain_id": 5452,
+   "decimals": 18,
+   "name": "Arfi",
+   "shortcut": "ARFI"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "sagaevm",
    "chain_id": 5464,
    "coingecko_id": "saga-2",
@@ -939839,7 +940376,7 @@
    "chain": "Duck-Chain-Mainnet",
    "chain_id": 5545,
    "coingecko_id": "the-open-network",
-   "coingecko_rank": 31,
+   "coingecko_rank": 34,
    "decimals": 18,
    "name": "Gram (prev. Toncoin)",
    "shortcut": "GRAM"
@@ -940451,6 +940988,7 @@
    "chain_id": 6900,
    "coingecko_id": "wrapped-nibiru",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped Nibiru",
    "shortcut": "WNIBI"
   },
@@ -940460,6 +940998,7 @@
    "chain_id": 6900,
    "coingecko_id": "liquid-staked-nibi",
    "decimals": 6,
+   "deleted": true,
    "name": "Liquid Staked NIBI",
    "shortcut": "STNIBI"
   },
@@ -940922,7 +941461,7 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
-   "chain": "rome-palatine",
+   "chain": "rome-rubicon",
    "chain_id": 7531,
    "decimals": 18,
    "name": "Rome Rubicon",
@@ -942371,7 +942910,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "internet-computer",
-   "coingecko_rank": 65,
+   "coingecko_rank": 68,
    "decimals": 8,
    "name": "Internet Computer",
    "shortcut": "ICP"
@@ -942861,6 +943400,15 @@
    "shortcut": "LEG"
   },
   {
+   "address": "0x068b598c2e4711b1b993415358038d71ea715f2d",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "uber-technologies-dinari-tokenized-stock",
+   "decimals": 18,
+   "name": "Uber Technologies (Dinari Tokenized Stock)",
+   "shortcut": "UBER"
+  },
+  {
    "address": "0x06a05043eb2c1691b19c2c13219db9212269ddc5",
    "chain": "base",
    "chain_id": 8453,
@@ -943305,6 +943853,7 @@
    "chain_id": 8453,
    "coingecko_id": "artsted",
    "decimals": 18,
+   "deleted": true,
    "name": "ARTSTED",
    "shortcut": "ARTS"
   },
@@ -943595,6 +944144,15 @@
    "decimals": 18,
    "name": "United States Oil Fund (Dinari Tokenized ETF)",
    "shortcut": "USO"
+  },
+  {
+   "address": "0x0d404bc1a63f7fb5c0500772dc3c3d5444cafa3a",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "invesco-qqq-trust-series-1-dinari-tokenized-etf",
+   "decimals": 18,
+   "name": "Invesco QQQ Trust, Series 1 (Dinari Tokenized ETF)",
+   "shortcut": "QQQ"
   },
   {
    "address": "0x0d794e3778fc6f5f0351c77a5c77bd21d26887f9",
@@ -944177,6 +944735,7 @@
    "chain_id": 8453,
    "coingecko_id": "basefrog",
    "decimals": 18,
+   "deleted": true,
    "name": "BaseFrog",
    "shortcut": "BFROG"
   },
@@ -945161,6 +945720,14 @@
    "shortcut": "AAIQ"
   },
   {
+   "address": "0x1d3b1cd0a0f242d598834b3f2d126dc6bd774657",
+   "chain": "base",
+   "chain_id": 8453,
+   "decimals": 18,
+   "name": "Clearstar USDC Reactor",
+   "shortcut": "CSUSDC"
+  },
+  {
    "address": "0x1d3be1cc80ca89ddbabe5b5c254af63200e708f7",
    "chain": "base",
    "chain_id": 8453,
@@ -945202,6 +945769,7 @@
    "chain_id": 8453,
    "coingecko_id": "decrypting",
    "decimals": 18,
+   "deleted": true,
    "name": "Decrypting",
    "shortcut": "DCRYPT"
   },
@@ -945758,6 +946326,7 @@
    "chain_id": 8453,
    "coingecko_id": "cloudai",
    "decimals": 18,
+   "deleted": true,
    "name": "CloudAI",
    "shortcut": "CLOUD"
   },
@@ -945938,6 +946507,7 @@
    "chain_id": 8453,
    "coingecko_id": "bangkit",
    "decimals": 18,
+   "deleted": true,
    "name": "Bangkit",
    "shortcut": "BKIT"
   },
@@ -946774,7 +947344,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -947280,6 +947850,7 @@
    "chain_id": 8453,
    "coingecko_id": "blueclaw",
    "decimals": 18,
+   "deleted": true,
    "name": "BlueClaw",
    "shortcut": "BCLAW"
   },
@@ -949203,6 +949774,7 @@
    "chain_id": 8453,
    "coingecko_id": "thetruth-fun",
    "decimals": 18,
+   "deleted": true,
    "name": "thetruth.fun",
    "shortcut": "THETRUTH"
   },
@@ -949311,6 +949883,7 @@
    "chain_id": 8453,
    "coingecko_id": "liquid-sonic-drop",
    "decimals": 18,
+   "deleted": true,
    "name": "Liquid Sonic Drop",
    "shortcut": "LSD"
   },
@@ -949329,6 +949902,7 @@
    "chain_id": 8453,
    "coingecko_id": "samsara-build",
    "decimals": 18,
+   "deleted": true,
    "name": "Samsara.Build",
    "shortcut": "SAMS"
   },
@@ -950450,7 +951024,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -950667,7 +951241,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "janus-henderson-anemoy-aaa-clo-fund",
-   "coingecko_rank": 88,
+   "coingecko_rank": 83,
    "decimals": 6,
    "name": "Janus Henderson Anemoy AAA CLO Fund",
    "shortcut": "JAAA"
@@ -950988,6 +951562,15 @@
    "shortcut": "FT"
   },
   {
+   "address": "0x5de98c65a9a3c414550e6663666bc725c23c2e7b",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "strategy-dinari-tokenized-stock",
+   "decimals": 18,
+   "name": "Strategy (Dinari Tokenized Stock)",
+   "shortcut": "MSTR"
+  },
+  {
    "address": "0x5e03f8965e2957291b3c6990c6cb9023c36d3d30",
    "chain": "base",
    "chain_id": 8453,
@@ -951134,7 +951717,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -951431,7 +952014,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -951935,6 +952518,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "layerzero",
+   "coingecko_rank": 98,
    "decimals": 18,
    "name": "LayerZero",
    "shortcut": "ZRO"
@@ -951999,6 +952583,7 @@
    "chain_id": 8453,
    "coingecko_id": "clawshi",
    "decimals": 18,
+   "deleted": true,
    "name": "Clawshi",
    "shortcut": "CLAWSHI"
   },
@@ -952114,7 +952699,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -952151,7 +952736,6 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "ether-fi",
-   "coingecko_rank": 100,
    "decimals": 18,
    "name": "Ether.fi",
    "shortcut": "ETHFI"
@@ -952979,7 +953563,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "usual-usd",
-   "coingecko_rank": 91,
+   "coingecko_rank": 89,
    "decimals": 18,
    "name": "Usual USD",
    "shortcut": "USD0"
@@ -953689,6 +954273,7 @@
    "chain_id": 8453,
    "coingecko_id": "cv3",
    "decimals": 18,
+   "deleted": true,
    "name": "CV3",
    "shortcut": "CV3AI"
   },
@@ -953994,7 +954579,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "usds",
-   "coingecko_rank": 16,
+   "coingecko_rank": 14,
    "decimals": 18,
    "name": "USDS",
    "shortcut": "USDS"
@@ -954103,7 +954688,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -954976,7 +955561,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "ripple-usd",
-   "coingecko_rank": 29,
+   "coingecko_rank": 26,
    "decimals": 18,
    "name": "Ripple USD",
    "shortcut": "RLUSD"
@@ -955669,6 +956254,7 @@
    "chain_id": 8453,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -956603,7 +957189,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "eutbl",
-   "coingecko_rank": 99,
+   "coingecko_rank": 95,
    "decimals": 5,
    "name": "Spiko EU T-Bills Money Market Fund",
    "shortcut": "EUTBL"
@@ -956643,6 +957229,14 @@
    "decimals": 18,
    "name": "Bonsai Coin",
    "shortcut": "BONSAICOIN"
+  },
+  {
+   "address": "0xa0e430870c4604ccfc7b38ca7845b1ff653d0ff1",
+   "chain": "base",
+   "chain_id": 8453,
+   "decimals": 18,
+   "name": "Moonwell Flagship ETH",
+   "shortcut": "mwETH"
   },
   {
    "address": "0xa0ec9eaf7c17e2e63cbf86f235527ffc89d8b0de",
@@ -957442,6 +958036,7 @@
    "chain_id": 8453,
    "coingecko_id": "peshi-2",
    "decimals": 18,
+   "deleted": true,
    "name": "PESHI",
    "shortcut": "PESHI"
   },
@@ -957657,7 +958252,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "venice-token",
-   "coingecko_rank": 60,
+   "coingecko_rank": 57,
    "decimals": 18,
    "name": "Venice Token",
    "shortcut": "VVV"
@@ -957892,6 +958487,7 @@
    "chain_id": 8453,
    "coingecko_id": "lightspeed",
    "decimals": 18,
+   "deleted": true,
    "name": "Lightspeed",
    "shortcut": "SPEED"
   },
@@ -958673,7 +959269,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "open-usd",
-   "coingecko_rank": 66,
+   "coingecko_rank": 49,
    "decimals": 6,
    "name": "Open USD",
    "shortcut": "OUSD"
@@ -959912,6 +960508,15 @@
    "shortcut": "ASTSC"
   },
   {
+   "address": "0xb200000000000000000000b1b9200405fb52a8cf",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "sunrun-inc-coinbase-tokenized-stock",
+   "decimals": 8,
+   "name": "Sunrun Inc. (Coinbase Tokenized Stock)",
+   "shortcut": "RUNC"
+  },
+  {
    "address": "0xb200000000000000000000b2e8dba585b1ffb158",
    "chain": "base",
    "chain_id": 8453,
@@ -960074,6 +960679,15 @@
    "shortcut": "UBERC"
   },
   {
+   "address": "0xb200000000000000000000cb6b2f4e33f0471556",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "planet-labs-pbc-coinbase-tokenized-stock",
+   "decimals": 8,
+   "name": "Planet Labs PBC (Coinbase Tokenized Stock)",
+   "shortcut": "PLC"
+  },
+  {
    "address": "0xb200000000000000000000cd7dfaef0423f1f103",
    "chain": "base",
    "chain_id": 8453,
@@ -960099,6 +960713,15 @@
    "decimals": 8,
    "name": "Applied Optoelectronics Inc (Coinbase Tokenized Stock)",
    "shortcut": "AAOIC"
+  },
+  {
+   "address": "0xb200000000000000000000cf62d7125cc77d2f96",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "aurora-innovation-inc-coinbase-tokenized-stock",
+   "decimals": 8,
+   "name": "Aurora Innovation, Inc. (Coinbase Tokenized Stock)",
+   "shortcut": "AURC"
   },
   {
    "address": "0xb200000000000000000000cfbdf64a8706a94a01",
@@ -960279,6 +960902,15 @@
    "decimals": 8,
    "name": "Lumentum Holdings Inc (Coinbase Tokenized Stock)",
    "shortcut": "LITEC"
+  },
+  {
+   "address": "0xb200000000000000000000ee6fd7de967ea1a0dc",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "national-beverage-corp-coinbase-tokenized-stock",
+   "decimals": 8,
+   "name": "National Beverage Corp. (Coinbase Tokenized Stock)",
+   "shortcut": "FIZZC"
   },
   {
    "address": "0xb200000000000000000000f0e13d9c1cdfd211c8",
@@ -960817,6 +961449,7 @@
    "chain_id": 8453,
    "coingecko_id": "christ-is-king",
    "decimals": 18,
+   "deleted": true,
    "name": "Christ Is King",
    "shortcut": "CIK"
   },
@@ -961327,7 +961960,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "morpho",
-   "coingecko_rank": 64,
+   "coingecko_rank": 69,
    "decimals": 18,
    "name": "Morpho",
    "shortcut": "MORPHO"
@@ -962384,7 +963017,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -964310,7 +964943,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "spiko-amundi-overnight-swap-fund-eur",
-   "coingecko_rank": 42,
+   "coingecko_rank": 37,
    "decimals": 5,
    "name": "Spiko Amundi Overnight Swap Fund (EUR)",
    "shortcut": "EURSAFO"
@@ -965667,7 +966300,7 @@
    "chain": "base",
    "chain_id": 8453,
    "coingecko_id": "pax-gold",
-   "coingecko_rank": 47,
+   "coingecko_rank": 43,
    "decimals": 18,
    "name": "PAX Gold",
    "shortcut": "PAXG"
@@ -966371,6 +967004,15 @@
    "decimals": 18,
    "name": "Flayer",
    "shortcut": "FLAY"
+  },
+  {
+   "address": "0xf1a8a3604898a4b0204a208df2955ed3428aabc5",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "proprietary-trading-network",
+   "decimals": 18,
+   "name": "Vanta Network",
+   "shortcut": "VANTA"
   },
   {
    "address": "0xf1e9baa65d418a9025e1851dd2d37f1ad208bba3",
@@ -967170,6 +967812,7 @@
    "chain_id": 8453,
    "coingecko_id": "monstro-usdc-vault",
    "decimals": 6,
+   "deleted": true,
    "name": "Monstro USDC Vault",
    "shortcut": "MUSDC"
   },
@@ -967660,6 +968303,15 @@
    "shortcut": "BSHIB"
   },
   {
+   "address": "0xfec440fdf48860ff6e2265bd1ef9cae8bb2cce8a",
+   "chain": "base",
+   "chain_id": 8453,
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "decimals": 18,
+   "name": "WisdomTree 500 Digital Fund",
+   "shortcut": "SPXUX"
+  },
+  {
    "address": "0xfee9bee35fa54bf037ea3b49a6c791b989172dd0",
    "chain": "base",
    "chain_id": 8453,
@@ -967904,6 +968556,14 @@
    "decimals": 18,
    "name": "TMY Chain",
    "shortcut": "TMY"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "aze",
+   "chain_id": 8800,
+   "decimals": 18,
+   "name": "Azore",
+   "shortcut": "AZE"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -968701,7 +969361,7 @@
    "chain": "plasma",
    "chain_id": 9745,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -968720,7 +969380,7 @@
    "chain": "plasma",
    "chain_id": 9745,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -968885,7 +969545,7 @@
    "chain": "plasma",
    "chain_id": 9745,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -971683,6 +972343,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "alpen",
+   "chain_id": 29032,
+   "decimals": 18,
+   "name": "Alpen",
+   "shortcut": "BTC"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "hychain-testnet",
    "chain_id": 29112,
    "decimals": 18,
@@ -971947,6 +972615,7 @@
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "numn",
    "chain_id": 32026,
+   "coingecko_id": "numen",
    "decimals": 18,
    "name": "Numen",
    "shortcut": "NUMN"
@@ -972261,6 +972930,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "qomx",
+   "chain_id": 33303,
+   "decimals": 18,
+   "name": "QOM",
+   "shortcut": "QOMX"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "avs",
    "chain_id": 33333,
    "decimals": 18,
@@ -972466,7 +973143,7 @@
    "chain": "mode",
    "chain_id": 34443,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -972781,6 +973458,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "unyr",
+   "chain_id": 37332,
+   "decimals": 18,
+   "name": "UnyKorn Record Chain",
+   "shortcut": "UNYR"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "cmrpg",
    "chain_id": 38400,
    "decimals": 18,
@@ -972906,7 +973591,7 @@
    "chain": "nrg",
    "chain_id": 39797,
    "coingecko_id": "nexo",
-   "coingecko_rank": 87,
+   "coingecko_rank": 90,
    "decimals": 18,
    "name": "NEXO",
    "shortcut": "NEXO"
@@ -973159,7 +973844,7 @@
    "chain": "nrg",
    "chain_id": 39797,
    "coingecko_id": "quant-network",
-   "coingecko_rank": 39,
+   "coingecko_rank": 42,
    "decimals": 18,
    "name": "Quant",
    "shortcut": "QNT"
@@ -973440,7 +974125,7 @@
    "chain": "nrg",
    "chain_id": 39797,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -973541,6 +974226,7 @@
    "chain_id": 39797,
    "coingecko_id": "wrapped-one",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped One",
    "shortcut": "WONE"
   },
@@ -973940,7 +974626,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "global-dollar",
-   "coingecko_rank": 32,
+   "coingecko_rank": 29,
    "decimals": 6,
    "name": "Global Dollar",
    "shortcut": "USDG"
@@ -976298,7 +976984,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "spiko-amundi-overnight-swap-fund-eur",
-   "coingecko_rank": 42,
+   "coingecko_rank": 37,
    "decimals": 5,
    "name": "Spiko Amundi Overnight Swap Fund (EUR)",
    "shortcut": "EURSAFO"
@@ -977262,7 +977948,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -978235,7 +978921,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "rain",
-   "coingecko_rank": 50,
+   "coingecko_rank": 53,
    "decimals": 18,
    "name": "Rain",
    "shortcut": "RAIN"
@@ -978353,7 +979039,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "pepe",
-   "coingecko_rank": 53,
+   "coingecko_rank": 47,
    "decimals": 18,
    "name": "Pepe",
    "shortcut": "PEPE"
@@ -980117,7 +980803,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "ondo-us-dollar-yield",
-   "coingecko_rank": 34,
+   "coingecko_rank": 32,
    "decimals": 18,
    "name": "Ondo US Dollar Yield",
    "shortcut": "USDY"
@@ -980136,7 +980822,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "usual-usd",
-   "coingecko_rank": 91,
+   "coingecko_rank": 89,
    "decimals": 18,
    "name": "Usual USD",
    "shortcut": "USD0"
@@ -981234,7 +981920,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "morpho",
-   "coingecko_rank": 64,
+   "coingecko_rank": 69,
    "decimals": 18,
    "name": "Morpho",
    "shortcut": "MORPHO"
@@ -981292,6 +981978,15 @@
    "decimals": 18,
    "name": "USDEX+",
    "shortcut": "USDEX+"
+  },
+  {
+   "address": "0x4122047076a1106618e984a8776a3f7bbcb1d429",
+   "chain": "arb1",
+   "chain_id": 42161,
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "decimals": 18,
+   "name": "WisdomTree 500 Digital Fund",
+   "shortcut": "SPXUX"
   },
   {
    "address": "0x412ab56d122343de6abeaccec646699bacd85601",
@@ -981883,7 +982578,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "paypal-usd",
-   "coingecko_rank": 35,
+   "coingecko_rank": 33,
    "decimals": 6,
    "name": "PayPal USD",
    "shortcut": "PYUSD"
@@ -983988,7 +984683,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -985248,7 +985943,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "usds",
-   "coingecko_rank": 16,
+   "coingecko_rank": 14,
    "decimals": 18,
    "name": "USDS",
    "shortcut": "USDS"
@@ -985744,6 +986439,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "layerzero",
+   "coingecko_rank": 98,
    "decimals": 18,
    "name": "LayerZero",
    "shortcut": "ZRO"
@@ -986491,7 +987187,6 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "ether-fi",
-   "coingecko_rank": 100,
    "decimals": 18,
    "name": "Ether.fi",
    "shortcut": "ETHFI"
@@ -987804,7 +988499,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -990099,7 +990794,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "arbitrum",
-   "coingecko_rank": 72,
+   "coingecko_rank": 79,
    "decimals": 18,
    "name": "Arbitrum",
    "shortcut": "ARB"
@@ -990524,6 +991219,7 @@
    "chain_id": 42161,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -991922,6 +992618,15 @@
    "shortcut": "RBIDU"
   },
   {
+   "address": "0xa0eefbba9c18925fb6bab26281806772398cca1f",
+   "chain": "arb1",
+   "chain_id": 42161,
+   "coingecko_id": "uber-technologies-dinari-tokenized-stock",
+   "decimals": 18,
+   "name": "Uber Technologies (Dinari Tokenized Stock)",
+   "shortcut": "UBER"
+  },
+  {
    "address": "0xa1019dbc777d8ae7eebb45215f4bcb901abee9f4",
    "chain": "arb1",
    "chain_id": 42161,
@@ -992448,7 +993153,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
-   "coingecko_rank": 49,
+   "coingecko_rank": 44,
    "decimals": 6,
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "shortcut": "BUIDL"
@@ -993273,6 +993978,15 @@
    "shortcut": "RDUK"
   },
   {
+   "address": "0xad84746c961bc3142b0aefeb0a51a2880bbe4795",
+   "chain": "arb1",
+   "chain_id": 42161,
+   "coingecko_id": "invesco-qqq-trust-series-1-dinari-tokenized-etf",
+   "decimals": 18,
+   "name": "Invesco QQQ Trust, Series 1 (Dinari Tokenized ETF)",
+   "shortcut": "QQQ"
+  },
+  {
    "address": "0xad8c63b7f0c7c935c7ae6daad723c4a372b4bc9d",
    "chain": "arb1",
    "chain_id": 42161,
@@ -993619,7 +994333,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -993693,6 +994407,7 @@
    "chain_id": 42161,
    "coingecko_id": "lightspeed",
    "decimals": 18,
+   "deleted": true,
    "name": "Lightspeed",
    "shortcut": "SPEED"
   },
@@ -994826,7 +995541,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -996732,7 +997447,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "eutbl",
-   "coingecko_rank": 99,
+   "coingecko_rank": 95,
    "decimals": 5,
    "name": "Spiko EU T-Bills Money Market Fund",
    "shortcut": "EUTBL"
@@ -998147,6 +998862,7 @@
    "chain_id": 42161,
    "coingecko_id": "crypto-index-pool",
    "decimals": 18,
+   "deleted": true,
    "name": "Crypto Index Pool",
    "shortcut": "CIP"
   },
@@ -999202,6 +999918,15 @@
    "decimals": 18,
    "name": "Medtronic (Stove Tokenized Stock)",
    "shortcut": "MDTS"
+  },
+  {
+   "address": "0xdf7a6ce3b9087251f5859f42ca79ce34f4a88460",
+   "chain": "arb1",
+   "chain_id": 42161,
+   "coingecko_id": "strategy-dinari-tokenized-stock",
+   "decimals": 18,
+   "name": "Strategy (Dinari Tokenized Stock)",
+   "shortcut": "MSTR"
   },
   {
    "address": "0xdf8f2f065ba0ba16a2173dc3cf0f2e61541e39be",
@@ -1002243,7 +1002968,7 @@
    "chain": "arb1",
    "chain_id": 42161,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -1003019,7 +1003744,7 @@
    "chain": "arb-nova",
    "chain_id": 42170,
    "coingecko_id": "arbitrum",
-   "coingecko_rank": 72,
+   "coingecko_rank": 79,
    "decimals": 18,
    "name": "Arbitrum",
    "shortcut": "ARB"
@@ -1003435,7 +1004160,7 @@
    "chain": "celo",
    "chain_id": 42220,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -1003500,7 +1004225,7 @@
    "chain": "celo",
    "chain_id": 42220,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -1003782,7 +1004507,7 @@
    "chain": "etlk",
    "chain_id": 42793,
    "coingecko_id": "spiko-amundi-overnight-swap-fund-eur",
-   "coingecko_rank": 42,
+   "coingecko_rank": 37,
    "decimals": 5,
    "name": "Spiko Amundi Overnight Swap Fund (EUR)",
    "shortcut": "EURSAFO"
@@ -1003874,7 +1004599,7 @@
    "chain": "etlk",
    "chain_id": 42793,
    "coingecko_id": "eutbl",
-   "coingecko_rank": 99,
+   "coingecko_rank": 95,
    "decimals": 5,
    "name": "Spiko EU T-Bills Money Market Fund",
    "shortcut": "EUTBL"
@@ -1004746,6 +1005471,15 @@
    "shortcut": "TLOS"
   },
   {
+   "address": "0x1a149e21bd3e74b7018db79c988b4ba3bbc1873d",
+   "chain": "avax",
+   "chain_id": 43114,
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "decimals": 18,
+   "name": "WisdomTree 500 Digital Fund",
+   "shortcut": "SPXUX"
+  },
+  {
    "address": "0x1a4f71b0ff3c22540887bcf83b50054a213c673d",
    "chain": "avax",
    "chain_id": 43114,
@@ -1004813,7 +1005547,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "true-usd",
-   "coingecko_rank": 96,
+   "coingecko_rank": 93,
    "decimals": 18,
    "name": "TrueUSD",
    "shortcut": "TUSD"
@@ -1006038,7 +1006772,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
-   "coingecko_rank": 49,
+   "coingecko_rank": 44,
    "decimals": 6,
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "shortcut": "BUIDL"
@@ -1006129,7 +1006863,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -1006139,7 +1006873,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "janus-henderson-anemoy-aaa-clo-fund",
-   "coingecko_rank": 88,
+   "coingecko_rank": 83,
    "decimals": 6,
    "name": "Janus Henderson Anemoy AAA CLO Fund",
    "shortcut": "JAAA"
@@ -1006439,7 +1007173,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -1006584,6 +1007318,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "layerzero",
+   "coingecko_rank": 98,
    "decimals": 18,
    "name": "LayerZero",
    "shortcut": "ZRO"
@@ -1007466,7 +1008201,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -1007567,6 +1008302,7 @@
    "chain_id": 43114,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -1007703,6 +1008439,7 @@
    "chain_id": 43114,
    "coingecko_id": "clecoin",
    "decimals": 18,
+   "deleted": true,
    "name": "CLECOIN",
    "shortcut": "CLE"
   },
@@ -1007981,7 +1008718,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "pepe",
-   "coingecko_rank": 53,
+   "coingecko_rank": 47,
    "decimals": 18,
    "name": "Pepe",
    "shortcut": "PEPE"
@@ -1008504,7 +1009241,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -1008865,7 +1009602,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "decimals": 6,
    "name": "EURC",
    "shortcut": "EURC"
@@ -1009991,7 +1010728,7 @@
    "chain": "avax",
    "chain_id": 43114,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -1010347,6 +1011084,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "dagr-testnet",
+   "chain_id": 47470,
+   "decimals": 18,
+   "name": "DAGREX Testnet",
+   "shortcut": "tDAGR"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "neox-mainnet",
    "chain_id": 47763,
    "decimals": 18,
@@ -1010434,7 +1011179,7 @@
    "chain": "zircuit-mainnet",
    "chain_id": 48900,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -1011205,6 +1011950,7 @@
    "chain_id": 57073,
    "coingecko_id": "vaneck-agribusiness-etf-xstock",
    "decimals": 18,
+   "deleted": true,
    "name": "VanEck Agribusiness ETF xStock",
    "shortcut": "MOOX"
   },
@@ -1011555,7 +1012301,7 @@
    "chain": "ink",
    "chain_id": 57073,
    "coingecko_id": "paypal-usd",
-   "coingecko_rank": 35,
+   "coingecko_rank": 33,
    "decimals": 6,
    "name": "PayPal USD",
    "shortcut": "PYUSD"
@@ -1012222,7 +1012968,7 @@
    "chain": "ink",
    "chain_id": 57073,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -1014029,6 +1014775,16 @@
    "shortcut": "APHX"
   },
   {
+   "address": "0x7956db5b0e49d12cf9f1216bbb8f60e2d719a63f",
+   "chain": "ink",
+   "chain_id": 57073,
+   "coingecko_id": "euro-coin",
+   "coingecko_rank": 92,
+   "decimals": 6,
+   "name": "EURC",
+   "shortcut": "EURC"
+  },
+  {
    "address": "0x79e58e2f38dbd6ac8f8f41763b077ce80421737c",
    "chain": "ink",
    "chain_id": 57073,
@@ -1014582,7 +1015338,7 @@
    "chain": "ink",
    "chain_id": 57073,
    "coingecko_id": "ripple-usd",
-   "coingecko_rank": 29,
+   "coingecko_rank": 26,
    "decimals": 18,
    "name": "Ripple USD",
    "shortcut": "RLUSD"
@@ -1017067,7 +1017823,7 @@
    "chain": "ink",
    "chain_id": 57073,
    "coingecko_id": "global-dollar",
-   "coingecko_rank": 32,
+   "coingecko_rank": 29,
    "decimals": 6,
    "name": "Global Dollar",
    "shortcut": "USDG"
@@ -1017888,7 +1018644,7 @@
    "chain": "ink",
    "chain_id": 57073,
    "coingecko_id": "gho",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "decimals": 18,
    "name": "GHO",
    "shortcut": "GHO"
@@ -1018019,7 +1018775,7 @@
    "chain": "linea",
    "chain_id": 59144,
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "decimals": 18,
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -1018066,6 +1018822,7 @@
    "chain_id": 59144,
    "coingecko_id": "rustyai",
    "decimals": 18,
+   "deleted": true,
    "name": "RustyAI",
    "shortcut": "RUSTY"
   },
@@ -1019487,6 +1020244,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "ecefa",
+   "chain_id": 77770,
+   "decimals": 18,
+   "name": "eCEFACHAIN",
+   "shortcut": "eCEFA"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "Toronet",
    "chain_id": 77777,
    "decimals": 18,
@@ -1019970,6 +1020735,7 @@
    "chain_id": 80094,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -1020439,7 +1021205,7 @@
    "chain": "blastmainnet",
    "chain_id": 81457,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -1020551,6 +1021317,7 @@
    "chain_id": 81457,
    "coingecko_id": "yel-finance",
    "decimals": 18,
+   "deleted": true,
    "name": "Yel.Finance",
    "shortcut": "YEL"
   },
@@ -1020844,6 +1021611,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "aze-floripa",
+   "chain_id": 88001,
+   "decimals": 18,
+   "name": "Azore Testnet Floripa",
+   "shortcut": "tAZE"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "NAUTTest",
    "chain_id": 88002,
    "decimals": 18,
@@ -1020881,6 +1021656,14 @@
    "decimals": 18,
    "name": "Atoshi Original",
    "shortcut": "ATOS"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "memento-sepolia",
+   "chain_id": 88288,
+   "decimals": 18,
+   "name": "Memento Testnet",
+   "shortcut": "tETH"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1022023,7 +1022806,7 @@
    "chain": "plume-mainnet",
    "chain_id": 98866,
    "coingecko_id": "usd1-wlfi",
-   "coingecko_rank": 33,
+   "coingecko_rank": 38,
    "decimals": 18,
    "name": "USD1",
    "shortcut": "USD1"
@@ -1022060,7 +1022843,7 @@
    "chain": "plume-mainnet",
    "chain_id": 98866,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -1022091,6 +1022874,15 @@
    "decimals": 6,
    "name": "Nest Goldfinch Prime Vault",
    "shortcut": "NGPRIME"
+  },
+  {
+   "address": "0x4182704f3f9673b2d99b9f5211ae93ab1e43e67d",
+   "chain": "plume-mainnet",
+   "chain_id": 98866,
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "decimals": 18,
+   "name": "WisdomTree 500 Digital Fund",
+   "shortcut": "SPXUX"
   },
   {
    "address": "0x437cc33344a0b27a429f795ff6b469c72698b291",
@@ -1022359,7 +1023151,7 @@
    "chain": "plume-mainnet",
    "chain_id": 98866,
    "coingecko_id": "ondo-us-dollar-yield",
-   "coingecko_rank": 34,
+   "coingecko_rank": 32,
    "decimals": 18,
    "name": "Ondo US Dollar Yield",
    "shortcut": "USDY"
@@ -1022432,7 +1023224,7 @@
    "chain": "plume-mainnet",
    "chain_id": 98866,
    "coingecko_id": "superstate-short-duration-us-government-securities-fund-ustb",
-   "coingecko_rank": 84,
+   "coingecko_rank": 72,
    "decimals": 6,
    "name": "Invesco Short Duration US Government Securities Fund",
    "shortcut": "USTB"
@@ -1022764,7 +1023556,7 @@
    "chain": "elysium",
    "chain_id": 99901,
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "decimals": 6,
    "name": "USDC",
    "shortcut": "USDC"
@@ -1022795,6 +1023587,15 @@
    "decimals": 18,
    "name": "Kinetiq Wrapped HYPE",
    "shortcut": "WHYPE"
+  },
+  {
+   "address": "0xbb5629257e6a28fe3dbd8f9eb032129fe238d7b6",
+   "chain": "elysium",
+   "chain_id": 99901,
+   "coingecko_id": "longcat-6",
+   "decimals": 18,
+   "name": "LONGCAT",
+   "shortcut": "LONGCAT"
   },
   {
    "address": "0xc6333959d096f151dee397ac56c9259a1127b870",
@@ -1023909,6 +1024710,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "aegis",
+   "chain_id": 200025,
+   "decimals": 18,
+   "name": "Aegis",
+   "shortcut": "AEG"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "milkTAda",
    "chain_id": 200101,
    "decimals": 18,
@@ -1024149,6 +1024958,14 @@
    "decimals": 18,
    "name": "Ronin Saigon Testnet",
    "shortcut": "tRON"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "bloclabs-testnet",
+   "chain_id": 202611,
+   "decimals": 18,
+   "name": "blocLabs Testnet",
+   "shortcut": "tbGAS"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1024971,6 +1025788,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "ict",
+   "chain_id": 428428,
+   "decimals": 18,
+   "name": "Incentium",
+   "shortcut": "ICT"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "markr-go",
    "chain_id": 431140,
    "decimals": 18,
@@ -1025185,7 +1026010,6 @@
    "chain": "scr",
    "chain_id": 534352,
    "coingecko_id": "ether-fi",
-   "coingecko_rank": 100,
    "decimals": 18,
    "name": "Ether.fi",
    "shortcut": "ETHFI"
@@ -1025313,7 +1026137,7 @@
    "chain": "scr",
    "chain_id": 534352,
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "decimals": 18,
    "name": "Ethena",
    "shortcut": "ENA"
@@ -1025591,6 +1026415,14 @@
    "decimals": 18,
    "name": "Supra Devnet",
    "shortcut": "tSUPRA"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "ecefa-testnet",
+   "chain_id": 535618,
+   "decimals": 18,
+   "name": "eCEFACHAIN Testnet",
+   "shortcut": "tECEFA"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1025881,6 +1026713,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "pyrax-forge",
+   "chain_id": 710823,
+   "decimals": 18,
+   "name": "PYRAX Forge",
+   "shortcut": "PYRX"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "sei-devnet",
    "chain_id": 713715,
    "decimals": 18,
@@ -1025894,6 +1026734,14 @@
    "decimals": 18,
    "name": "Zether",
    "shortcut": "ZTH"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "gcm",
+   "chain_id": 716777,
+   "decimals": 18,
+   "name": "GOAL Chain",
+   "shortcut": "GCM"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1025993,7 +1026841,7 @@
    "chain": "katana",
    "chain_id": 747474,
    "coingecko_id": "morpho",
-   "coingecko_rank": 64,
+   "coingecko_rank": 69,
    "decimals": 18,
    "name": "Morpho",
    "shortcut": "MORPHO"
@@ -1026403,7 +1027251,7 @@
    "chain": "ostia-devnet",
    "chain_id": 770101,
    "decimals": 18,
-   "name": "Ostia DevNet",
+   "name": "Ostia TestNet",
    "shortcut": "tROME"
   },
   {
@@ -1026746,6 +1027594,14 @@
    "decimals": 18,
    "name": "Astria EVM Dusknet",
    "shortcut": "RIA"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "fortyx",
+   "chain_id": 913702,
+   "decimals": 18,
+   "name": "FORTYX Network",
+   "shortcut": "FYX"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1027100,6 +1027956,14 @@
    "decimals": 18,
    "name": "Xphere Testnet",
    "shortcut": "tXPT"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "aegis-testnet",
+   "chain_id": 2000251,
+   "decimals": 18,
+   "name": "Aegis Testnet",
+   "shortcut": "tAEG"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1027593,7 +1028457,7 @@
    "chain": "zora",
    "chain_id": 7777777,
    "coingecko_id": "uniswap",
-   "coingecko_rank": 26,
+   "coingecko_rank": 31,
    "decimals": 18,
    "name": "Uniswap",
    "shortcut": "UNI"
@@ -1028125,6 +1028989,14 @@
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "ict-testnet",
+   "chain_id": 20261118,
+   "decimals": 18,
+   "name": "Incentium Testnet",
+   "shortcut": "tICT"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
    "chain": "hokum-testnet",
    "chain_id": 20482050,
    "decimals": 18,
@@ -1028506,6 +1029378,14 @@
    "decimals": 18,
    "name": "Frame Testnet",
    "shortcut": "tETH"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "lumera",
+   "chain_id": 76857769,
+   "decimals": 18,
+   "name": "Lumera",
+   "shortcut": "LUME"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1028980,6 +1029860,14 @@
    "decimals": 18,
    "name": "Tau Testnet",
    "shortcut": "TAU"
+  },
+  {
+   "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "chain": "memento",
+   "chain_id": 886229927,
+   "decimals": 18,
+   "name": "Memento",
+   "shortcut": "ETH"
   },
   {
    "address": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
@@ -1030006,7 +1030894,7 @@
    "chain": "hmy-s0",
    "chain_id": 1666600000,
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "decimals": 18,
    "name": "Aave",
    "shortcut": "AAVE"
@@ -1030017,6 +1030905,7 @@
    "chain_id": 1666600000,
    "coingecko_id": "wrapped-one",
    "decimals": 18,
+   "deleted": true,
    "name": "Wrapped One",
    "shortcut": "WONE"
   },
@@ -1030907,7 +1031796,7 @@
    "chain_id": 25,
    "coingecko_id": "crypto-com-chain",
    "coingecko_network_id": "cronos",
-   "coingecko_rank": 43,
+   "coingecko_rank": 40,
    "is_testnet": false,
    "name": "Cronos",
    "shortcut": "CRO",
@@ -1031116,7 +1032005,7 @@
    "chain_id": 50,
    "coingecko_id": "xdce-crowd-sale",
    "coingecko_network_id": "xdc-network",
-   "coingecko_rank": 92,
+   "coingecko_rank": 94,
    "is_testnet": false,
    "name": "XDC Network",
    "shortcut": "XDC",
@@ -1031169,7 +1032058,7 @@
    "chain_id": 56,
    "coingecko_id": "binancecoin",
    "coingecko_network_id": "binance-smart-chain",
-   "coingecko_rank": 4,
+   "coingecko_rank": 5,
    "is_testnet": false,
    "name": "BNB Smart Chain",
    "shortcut": "BNB",
@@ -1031216,7 +1032105,7 @@
    "chain_id": 61,
    "coingecko_id": "ethereum-classic",
    "coingecko_network_id": "ethereum-classic",
-   "coingecko_rank": 71,
+   "coingecko_rank": 77,
    "is_testnet": false,
    "name": "Ethereum Classic",
    "shortcut": "ETC",
@@ -1031853,7 +1032742,7 @@
    "chain_id": 137,
    "coingecko_id": "polygon-ecosystem-token",
    "coingecko_network_id": "polygon-pos",
-   "coingecko_rank": 75,
+   "coingecko_rank": 82,
    "is_testnet": false,
    "name": "POL (ex-MATIC)",
    "shortcut": "POL",
@@ -1032336,7 +1033225,7 @@
    "chain_id": 196,
    "coingecko_id": "okb",
    "coingecko_network_id": "x-layer",
-   "coingecko_rank": 44,
+   "coingecko_rank": 46,
    "is_testnet": false,
    "name": "OKB",
    "shortcut": "OKB",
@@ -1032405,7 +1033294,7 @@
    "chain_id": 204,
    "coingecko_id": "binancecoin",
    "coingecko_network_id": "opbnb",
-   "coingecko_rank": 4,
+   "coingecko_rank": 5,
    "is_testnet": false,
    "name": "BNB",
    "shortcut": "BNB",
@@ -1032618,7 +1033507,7 @@
    "chain_id": 232,
    "coingecko_id": "gho",
    "coingecko_network_id": "lens",
-   "coingecko_rank": 83,
+   "coingecko_rank": 74,
    "is_testnet": false,
    "name": "GHO",
    "shortcut": "GHO",
@@ -1032965,7 +1033854,7 @@
    "chain_id": 295,
    "coingecko_id": "hedera-hashgraph",
    "coingecko_network_id": "hedera-hashgraph",
-   "coingecko_rank": 37,
+   "coingecko_rank": 36,
    "is_testnet": false,
    "name": "Hedera",
    "shortcut": "HBAR",
@@ -1033124,7 +1034013,7 @@
    "chain_id": 321,
    "coingecko_id": "kucoin-shares",
    "coingecko_network_id": "kucoin-community-chain",
-   "coingecko_rank": 73,
+   "coingecko_rank": 81,
    "is_testnet": false,
    "name": "KuCoin",
    "shortcut": "KCS",
@@ -1036815,7 +1037704,7 @@
    "chain_id": 1776,
    "coingecko_id": "injective-protocol",
    "coingecko_network_id": "injective",
-   "coingecko_rank": 89,
+   "coingecko_rank": 91,
    "is_testnet": false,
    "name": "Injective",
    "shortcut": "INJ",
@@ -1036965,7 +1037854,7 @@
    "chain_id": 1875,
    "coingecko_id": "whitebit",
    "coingecko_network_id": "whitechain",
-   "coingecko_rank": 15,
+   "coingecko_rank": 16,
    "is_testnet": false,
    "name": "WhiteBIT Coin",
    "shortcut": "WBT",
@@ -1037822,7 +1038711,7 @@
    "chain": "memento-testnet",
    "chain_id": 2129,
    "is_testnet": true,
-   "name": "Memento Testnet",
+   "name": "Memento Testnet 2129 (deprecated)",
    "shortcut": "tETH",
    "slip44": 1
   },
@@ -1038396,7 +1039285,7 @@
    "chain_id": 2525,
    "coingecko_id": "injective-protocol",
    "coingecko_network_id": "inevm",
-   "coingecko_rank": 89,
+   "coingecko_rank": 91,
    "is_testnet": false,
    "name": "Injective",
    "shortcut": "INJ",
@@ -1039801,7 +1040690,7 @@
    "chain_id": 4352,
    "coingecko_id": "memecore",
    "coingecko_network_id": "memecore",
-   "coingecko_rank": 46,
+   "coingecko_rank": 48,
    "is_testnet": false,
    "name": "MemeCore",
    "shortcut": "M",
@@ -1039967,6 +1040856,14 @@
    "slip44": 1
   },
   {
+   "chain": "dagr",
+   "chain_id": 4747,
+   "is_testnet": false,
+   "name": "DAGREX",
+   "shortcut": "DAGR",
+   "slip44": 60
+  },
+  {
    "chain": "TESTMEV",
    "chain_id": 4759,
    "is_testnet": true,
@@ -1040051,7 +1040948,7 @@
    "chain_id": 5000,
    "coingecko_id": "mantle",
    "coingecko_network_id": "mantle",
-   "coingecko_rank": 58,
+   "coingecko_rank": 66,
    "is_testnet": false,
    "name": "Mantle",
    "shortcut": "MNT",
@@ -1040120,7 +1041017,7 @@
    "chain_id": 5042,
    "coingecko_id": "usd-coin",
    "coingecko_network_id": "arc",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "is_testnet": false,
    "name": "USDC",
    "shortcut": "USDC",
@@ -1040425,6 +1041322,14 @@
    "slip44": 60
   },
   {
+   "chain": "arfi",
+   "chain_id": 5452,
+   "is_testnet": false,
+   "name": "Arfi",
+   "shortcut": "ARFI",
+   "slip44": 60
+  },
+  {
    "chain": "sagaevm",
    "chain_id": 5464,
    "coingecko_id": "saga-2",
@@ -1040455,7 +1041360,7 @@
    "chain_id": 5545,
    "coingecko_id": "the-open-network",
    "coingecko_network_id": "duckchain",
-   "coingecko_rank": 31,
+   "coingecko_rank": 34,
    "is_testnet": false,
    "name": "Gram (prev. Toncoin)",
    "shortcut": "GRAM",
@@ -1042201,6 +1043106,14 @@
    "is_testnet": false,
    "name": "TMY Chain",
    "shortcut": "TMY",
+   "slip44": 60
+  },
+  {
+   "chain": "aze",
+   "chain_id": 8800,
+   "is_testnet": false,
+   "name": "Azore",
+   "shortcut": "AZE",
    "slip44": 60
   },
   {
@@ -1045230,6 +1046143,14 @@
    "slip44": 60
   },
   {
+   "chain": "alpen",
+   "chain_id": 29032,
+   "is_testnet": false,
+   "name": "Alpen",
+   "shortcut": "BTC",
+   "slip44": 60
+  },
+  {
    "chain": "hychain-testnet",
    "chain_id": 29112,
    "is_testnet": true,
@@ -1045434,6 +1046355,8 @@
   {
    "chain": "numn",
    "chain_id": 32026,
+   "coingecko_id": "numen",
+   "coingecko_network_id": "numen-network",
    "is_testnet": false,
    "name": "Numen",
    "shortcut": "NUMN",
@@ -1045606,6 +1046529,14 @@
    "slip44": 60
   },
   {
+   "chain": "qomx",
+   "chain_id": 33303,
+   "is_testnet": false,
+   "name": "QOM",
+   "shortcut": "QOMX",
+   "slip44": 60
+  },
+  {
    "chain": "avs",
    "chain_id": 33333,
    "is_testnet": false,
@@ -1045773,6 +1046704,14 @@
    "name": "Lens Testnet",
    "shortcut": "tGRASS",
    "slip44": 1
+  },
+  {
+   "chain": "unyr",
+   "chain_id": 37332,
+   "is_testnet": false,
+   "name": "UnyKorn Record Chain",
+   "shortcut": "UNYR",
+   "slip44": 60
   },
   {
    "chain": "cmrpg",
@@ -1046393,6 +1047332,14 @@
    "is_testnet": true,
    "name": "Fusion Testnet",
    "shortcut": "T-FSN",
+   "slip44": 1
+  },
+  {
+   "chain": "dagr-testnet",
+   "chain_id": 47470,
+   "is_testnet": true,
+   "name": "DAGREX Testnet",
+   "shortcut": "tDAGR",
    "slip44": 1
   },
   {
@@ -1047781,6 +1048728,14 @@
    "slip44": 60
   },
   {
+   "chain": "ecefa",
+   "chain_id": 77770,
+   "is_testnet": false,
+   "name": "eCEFACHAIN",
+   "shortcut": "eCEFA",
+   "slip44": 60
+  },
+  {
    "chain": "Toronet",
    "chain_id": 77777,
    "is_testnet": false,
@@ -1048236,6 +1049191,14 @@
    "slip44": 1
   },
   {
+   "chain": "aze-floripa",
+   "chain_id": 88001,
+   "is_testnet": true,
+   "name": "Azore Testnet Floripa",
+   "shortcut": "tAZE",
+   "slip44": 1
+  },
+  {
    "chain": "NAUTTest",
    "chain_id": 88002,
    "is_testnet": true,
@@ -1048274,6 +1049237,14 @@
    "name": "Atoshi Original",
    "shortcut": "ATOS",
    "slip44": 60
+  },
+  {
+   "chain": "memento-sepolia",
+   "chain_id": 88288,
+   "is_testnet": true,
+   "name": "Memento Testnet",
+   "shortcut": "tETH",
+   "slip44": 1
   },
   {
    "chain": "INO",
@@ -1049843,6 +1050814,14 @@
    "slip44": 1
   },
   {
+   "chain": "aegis",
+   "chain_id": 200025,
+   "is_testnet": false,
+   "name": "Aegis",
+   "shortcut": "AEG",
+   "slip44": 60
+  },
+  {
    "chain": "milkTAda",
    "chain_id": 200101,
    "is_testnet": true,
@@ -1050011,6 +1050990,14 @@
    "is_testnet": true,
    "name": "Ronin Saigon Testnet",
    "shortcut": "tRON",
+   "slip44": 1
+  },
+  {
+   "chain": "bloclabs-testnet",
+   "chain_id": 202611,
+   "is_testnet": true,
+   "name": "blocLabs Testnet",
+   "shortcut": "tbGAS",
    "slip44": 1
   },
   {
@@ -1050837,6 +1051824,14 @@
    "slip44": 1
   },
   {
+   "chain": "ict",
+   "chain_id": 428428,
+   "is_testnet": false,
+   "name": "Incentium",
+   "shortcut": "ICT",
+   "slip44": 60
+  },
+  {
    "chain": "markr-go",
    "chain_id": 431140,
    "is_testnet": false,
@@ -1051096,6 +1052091,14 @@
    "is_testnet": true,
    "name": "Supra Devnet",
    "shortcut": "tSUPRA",
+   "slip44": 1
+  },
+  {
+   "chain": "ecefa-testnet",
+   "chain_id": 535618,
+   "is_testnet": true,
+   "name": "eCEFACHAIN Testnet",
+   "shortcut": "tECEFA",
    "slip44": 1
   },
   {
@@ -1051372,6 +1052375,14 @@
    "slip44": 60
   },
   {
+   "chain": "pyrax-forge",
+   "chain_id": 710823,
+   "is_testnet": false,
+   "name": "PYRAX Forge",
+   "shortcut": "PYRX",
+   "slip44": 1
+  },
+  {
    "chain": "sei-devnet",
    "chain_id": 713715,
    "is_testnet": true,
@@ -1051385,6 +1052396,14 @@
    "is_testnet": false,
    "name": "Zether",
    "shortcut": "ZTH",
+   "slip44": 60
+  },
+  {
+   "chain": "gcm",
+   "chain_id": 716777,
+   "is_testnet": false,
+   "name": "GOAL Chain",
+   "shortcut": "GCM",
    "slip44": 60
   },
   {
@@ -1051538,7 +1052557,7 @@
    "chain": "ostia-devnet",
    "chain_id": 770101,
    "is_testnet": true,
-   "name": "Ostia DevNet",
+   "name": "Ostia TestNet",
    "shortcut": "tROME",
    "slip44": 1
   },
@@ -1051866,6 +1052885,14 @@
    "is_testnet": false,
    "name": "Astria EVM Dusknet",
    "shortcut": "RIA",
+   "slip44": 60
+  },
+  {
+   "chain": "fortyx",
+   "chain_id": 913702,
+   "is_testnet": false,
+   "name": "FORTYX Network",
+   "shortcut": "FYX",
    "slip44": 60
   },
   {
@@ -1052221,6 +1053248,14 @@
    "is_testnet": true,
    "name": "Xphere Testnet",
    "shortcut": "tXPT",
+   "slip44": 1
+  },
+  {
+   "chain": "aegis-testnet",
+   "chain_id": 2000251,
+   "is_testnet": true,
+   "name": "Aegis Testnet",
+   "shortcut": "tAEG",
    "slip44": 1
   },
   {
@@ -1053206,6 +1054241,14 @@
    "slip44": 1
   },
   {
+   "chain": "ict-testnet",
+   "chain_id": 20261118,
+   "is_testnet": true,
+   "name": "Incentium Testnet",
+   "shortcut": "tICT",
+   "slip44": 1
+  },
+  {
    "chain": "hokum-testnet",
    "chain_id": 20482050,
    "is_testnet": true,
@@ -1053534,6 +1054577,14 @@
    "name": "Frame Testnet",
    "shortcut": "tETH",
    "slip44": 1
+  },
+  {
+   "chain": "lumera",
+   "chain_id": 76857769,
+   "is_testnet": false,
+   "name": "Lumera",
+   "shortcut": "LUME",
+   "slip44": 60
   },
   {
    "chain": "cryptos-testnet-beta",
@@ -1053948,6 +1054999,14 @@
    "name": "Tau Testnet",
    "shortcut": "TAU",
    "slip44": 1
+  },
+  {
+   "chain": "memento",
+   "chain_id": 886229927,
+   "is_testnet": false,
+   "name": "Memento",
+   "shortcut": "ETH",
+   "slip44": 60
   },
   {
    "chain": "ancient8",
@@ -1055043,7 +1056102,7 @@
   },
   {
    "coingecko_id": "injective-protocol",
-   "coingecko_rank": 89,
+   "coingecko_rank": 91,
    "mint": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
    "name": "Injective",
    "shortcut": "INJ"
@@ -1055860,6 +1056919,7 @@
   },
   {
    "coingecko_id": "matt-furry",
+   "deleted": true,
    "mint": "2PXZ2Q55YNttMiZ2e4owrAjoevFAwkKSqYy6D6cGpump",
    "name": "Matt Furry",
    "shortcut": "MATT"
@@ -1056015,6 +1057075,12 @@
    "shortcut": "CHONK"
   },
   {
+   "coingecko_id": "blip",
+   "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+   "name": "Blip",
+   "shortcut": "BLIP"
+  },
+  {
    "coingecko_id": "oops",
    "mint": "2VRC6F23CjLv3nBHnNw41ua21jACWKcFmbWH4KohNKWU",
    "name": "OOPS",
@@ -1056148,7 +1057214,7 @@
   },
   {
    "coingecko_id": "paypal-usd",
-   "coingecko_rank": 35,
+   "coingecko_rank": 33,
    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
    "name": "PayPal USD",
    "shortcut": "PYUSD"
@@ -1056182,6 +1057248,12 @@
    "mint": "2bpT3ksMdwdZ6DuHyq3FDUr7HDwvZ5DRZoT1fUPALJaH",
    "name": "RIV Coin",
    "shortcut": "RIV"
+  },
+  {
+   "coingecko_id": "wisdomtree-500-digital-fund",
+   "mint": "2bwSd81Cmt58aSE5fBgPP69Epe9gnt8kEyGStRErCucw",
+   "name": "WisdomTree 500 Digital Fund",
+   "shortcut": "SPXUX"
   },
   {
    "coingecko_id": "jesus-on-sol",
@@ -1056377,6 +1057449,7 @@
   },
   {
    "coingecko_id": "toby-2",
+   "deleted": true,
    "mint": "2k2Smcn2CNygC4gocaipRUMzeqnqPtGg3S6e72j13jBM",
    "name": "TOBY",
    "shortcut": "TBY"
@@ -1056653,7 +1057726,7 @@
   },
   {
    "coingecko_id": "global-dollar",
-   "coingecko_rank": 32,
+   "coingecko_rank": 29,
    "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
    "name": "Global Dollar",
    "shortcut": "USDG"
@@ -1056720,6 +1057793,7 @@
   },
   {
    "coingecko_id": "x-trade-ai",
+   "deleted": true,
    "mint": "2vfBxPmHSW2YijUcFCRoMMkAWP9fp8FGWnKxVvJnpump",
    "name": "X Trade AI",
    "shortcut": "XTRADE"
@@ -1056741,6 +1057815,12 @@
    "mint": "2wUGjvMqXusgfzYP3Vj149bSM9MwTPLS4maxkdGfpump",
    "name": "SOLENG",
    "shortcut": "SOLENG"
+  },
+  {
+   "coingecko_id": "bopzop",
+   "mint": "2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX",
+   "name": "bopzop",
+   "shortcut": "BOPZOP"
   },
   {
    "coingecko_id": "pepeai-2",
@@ -1056804,6 +1057884,7 @@
   },
   {
    "coingecko_id": "rugproof-v2",
+   "deleted": true,
    "mint": "2yHXtrPGH6G8H51nCeN5LbohemtAdgu4uWLjyGYKpump",
    "name": "RugProof v2",
    "shortcut": "RUGPROOFV2"
@@ -1056858,6 +1057939,7 @@
   },
   {
    "coingecko_id": "department-of-gains-coin",
+   "deleted": true,
    "mint": "313t1ZZcLBEmw4uWRjSei1xCDEK4B73KqawJ5xfCpump",
    "name": "Department Of Gains Coin",
    "shortcut": "D.O.G.C"
@@ -1057566,6 +1058648,7 @@
   },
   {
    "coingecko_id": "reterd",
+   "deleted": true,
    "mint": "3Rt9t4vM1KShncfMgya69ahrktmKewnHz11FUhdapump",
    "name": "reterd",
    "shortcut": "RETERD"
@@ -1057602,6 +1058685,7 @@
   },
   {
    "coingecko_id": "chippy",
+   "deleted": true,
    "mint": "3T9mBXQzfAn8Rf1LKDutvGMTd1EruJbFh3cM7MSMq3Py",
    "name": "Chippy",
    "shortcut": "CHIPPY"
@@ -1058081,6 +1059165,12 @@
    "shortcut": "GREEN"
   },
   {
+   "coingecko_id": "netflix-securitize-tokenized-stock",
+   "mint": "3i57nfnGeTccVgPfNG2PGAkdH7Mfs81mG2CwijtBTbcX",
+   "name": "Netflix (Securitize Tokenized Stock)",
+   "shortcut": "NFLX"
+  },
+  {
    "coingecko_id": "rainmaker",
    "mint": "3iC63FgnB7EhcPaiSaC51UkVweeBDkqu17SaRyy2pump",
    "name": "Rainmaker",
@@ -1058160,6 +1059250,7 @@
   },
   {
    "coingecko_id": "floof",
+   "deleted": true,
    "mint": "3jzdrXXKxwkBk82u2eCWASZLCKoZs1LQTg87HBEAmBJw",
    "name": "FLOOF",
    "shortcut": "FLOOF"
@@ -1059708,6 +1060799,7 @@
   },
   {
    "coingecko_id": "curly",
+   "deleted": true,
    "mint": "4gWDfyqELKDoVv1xv3NczHEpMgWDg5kDXZMHmvsypump",
    "name": "Curly",
    "shortcut": "CURLY"
@@ -1059783,6 +1060875,12 @@
    "mint": "4je81UzH57Z1CoshknjeeidXv9qfL4tiUs4kn7d5pump",
    "name": "Unstable FOMO",
    "shortcut": "USDUF"
+  },
+  {
+   "coingecko_id": "xmas-inu",
+   "mint": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
+   "name": "xmas inu",
+   "shortcut": "XMAS"
   },
   {
    "coingecko_id": "sob",
@@ -1059924,7 +1061022,7 @@
   },
   {
    "coingecko_id": "pancakeswap-token",
-   "coingecko_rank": 98,
+   "coingecko_rank": 100,
    "mint": "4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL",
    "name": "PancakeSwap",
    "shortcut": "CAKE"
@@ -1060213,6 +1061311,7 @@
   },
   {
    "coingecko_id": "stork",
+   "deleted": true,
    "mint": "51Yc9NkkNKMbo31XePni6ZFKMFz4d6H273M8CRhCpump",
    "name": "Stork",
    "shortcut": "SMS"
@@ -1060536,6 +1061635,12 @@
    "shortcut": "NOHAT"
   },
   {
+   "coingecko_id": "weirdcore",
+   "mint": "5Bca3oUBDCawrf5WCShW25d2jLJ6hVLXXTn9kpLspump",
+   "name": "WEIRDCORE",
+   "shortcut": "WEIRDCORE"
+  },
+  {
    "coingecko_id": "stoke",
    "mint": "5BeD1Uc3Rz2Eha5FqGEnVUpGRNRk8khkXLXQNxynPyTx",
    "name": "Stoke",
@@ -1060590,6 +1061695,12 @@
    "shortcut": "42069COIN"
   },
   {
+   "coingecko_id": "hokori",
+   "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+   "name": "HOKORI",
+   "shortcut": "HKR"
+  },
+  {
    "coingecko_id": "lou",
    "mint": "5DQSDg6SGkbsbykq4mQstpcL4d5raEHc6rY7LgBwpump",
    "name": "lou",
@@ -1060639,12 +1061750,14 @@
   },
   {
    "coingecko_id": "pisscoin-2",
+   "deleted": true,
    "mint": "5EqRDhtdM5We4a5oyLeebJz7LfsRyXMNC52DMNEhpump",
    "name": "Pisscoin",
    "shortcut": "PISSCOIN"
   },
   {
    "coingecko_id": "but-why",
+   "deleted": true,
    "mint": "5EvPAtkL5r8PhGedwafiTvDDLi5JoqZMyiSQFfUvpump",
    "name": "but why?",
    "shortcut": "BUTWHY"
@@ -1060687,7 +1061800,7 @@
   },
   {
    "coingecko_id": "pax-gold",
-   "coingecko_rank": 47,
+   "coingecko_rank": 43,
    "mint": "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
    "name": "PAX Gold",
    "shortcut": "PAXG"
@@ -1060814,6 +1061927,7 @@
   },
   {
    "coingecko_id": "sedux-ai",
+   "deleted": true,
    "mint": "5Kh2xc7X2qfRig2DZyGkuEXw7jeXUXoei7U6GBjfpump",
    "name": "SEDUX AI",
    "shortcut": "SEDUX"
@@ -1060874,6 +1061988,7 @@
   },
   {
    "coingecko_id": "simon-for-nyc-dog-mayor",
+   "deleted": true,
    "mint": "5NmDofUfjrAydmLGRyXrbiYRDZ2LhvdEG3jLWHUTpump",
    "name": "Simon for NYC  dog Mayor",
    "shortcut": "SIMON"
@@ -1060988,6 +1062103,7 @@
   },
   {
    "coingecko_id": "speedrun",
+   "deleted": true,
    "mint": "5TRsf8t14xpoBYnzfUQyjk5SExCYqYzapEc8f6fEnU9k",
    "name": "Speedrun",
    "shortcut": "RUN"
@@ -1061084,6 +1062200,7 @@
   },
   {
    "coingecko_id": "noorung",
+   "deleted": true,
    "mint": "5Vt84ukEKHuxYA7wjH3PDwCzTGumPS7MDNGX4cFLpump",
    "name": "마라도의 파수꾼",
    "shortcut": "NOORUNG"
@@ -1061438,6 +1062555,7 @@
   },
   {
    "coingecko_id": "peng-id",
+   "deleted": true,
    "mint": "5gdmkH7fRf2cHeX8AtrmRS75s87gbnDd4SpXHiVcpump",
    "name": "PENG ID",
    "shortcut": "PENGID"
@@ -1061558,6 +1062676,7 @@
   },
   {
    "coingecko_id": "trollge",
+   "deleted": true,
    "mint": "5mMrEEDRyFutXr7GB4NdJLkhRDQzrK5VC9Qc3Tr8bonk",
    "name": "TROLLGE",
    "shortcut": "TROLLGE"
@@ -1061810,6 +1062929,7 @@
   },
   {
    "coingecko_id": "sebasdev",
+   "deleted": true,
    "mint": "5tiRQ5jPyZPNqmmpCStdLPX9i9HMgWCoUPcFynTwpump",
    "name": "SebasDev",
    "shortcut": "SDEV"
@@ -1062740,6 +1063860,7 @@
   },
   {
    "coingecko_id": "just-delulucoin",
+   "deleted": true,
    "mint": "6RxB1KdzVMXrrYn7nQWvaGgh5e2EpbA1FcEFtq74pump",
    "name": "just delulucoin",
    "shortcut": "DELULU"
@@ -1062926,6 +1064047,7 @@
   },
   {
    "coingecko_id": "aletheia",
+   "deleted": true,
    "mint": "6Xx8p2WmY1Uk2GD35uxhEyuniNrVEeSu3CUThb8Upump",
    "name": "Aletheia",
    "shortcut": "ALETHEIA"
@@ -1063040,6 +1064162,7 @@
   },
   {
    "coingecko_id": "openworld-app",
+   "deleted": true,
    "mint": "6cEeWxTBe6TcE5SsFRAXPUYsid8EbaRDQ1PkoopSkdkT",
    "name": "Openworld App",
    "shortcut": "OWA"
@@ -1063585,6 +1064708,12 @@
    "shortcut": "PP+"
   },
   {
+   "coingecko_id": "nvdia-securitize-tokenized-stock",
+   "mint": "6yqHep7MGiy3tTkQv54BkjiATGdVszWZCp36j1VPCsF3",
+   "name": "NVIDIA (Securitize Tokenized Stock)",
+   "shortcut": "NVDA"
+  },
+  {
    "coingecko_id": "pairpunk",
    "mint": "6z9XSmYTZffoPUrpuManU7rxjfn7naEbWnDacdAXbonk",
    "name": "PairPunk",
@@ -1063676,7 +1064805,7 @@
   },
   {
    "coingecko_id": "ethena",
-   "coingecko_rank": 54,
+   "coingecko_rank": 56,
    "mint": "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1",
    "name": "Ethena",
    "shortcut": "ENA"
@@ -1063701,7 +1064830,7 @@
   },
   {
    "coingecko_id": "usdgo",
-   "coingecko_rank": 69,
+   "coingecko_rank": 65,
    "mint": "72puLt71H93Z9CzHuBRTwFpL4TG3WZUhnoCC7p8gxigu",
    "name": "USDGO",
    "shortcut": "USDGO"
@@ -1063774,6 +1064903,7 @@
   },
   {
    "coingecko_id": "financial-freedom-2",
+   "deleted": true,
    "mint": "758yZPp2QEmrMgMACiUS2K2sTLsfSw9NprWoGxdxbonk",
    "name": "Financial Freedom",
    "shortcut": "FF"
@@ -1063849,6 +1064979,12 @@
    "mint": "76rTxzztXjJe7AUaBi7jQ5J61MFgpQgB4Cc934sWbonk",
    "name": "67COIN",
    "shortcut": "67"
+  },
+  {
+   "coingecko_id": "oshi-2",
+   "mint": "76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi",
+   "name": "OSHI",
+   "shortcut": "OSHI"
   },
   {
    "coingecko_id": "opendelta-gmci30",
@@ -1064242,7 +1065378,7 @@
   },
   {
    "coingecko_id": "hashnote-usyc",
-   "coingecko_rank": 38,
+   "coingecko_rank": 35,
    "mint": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
    "name": "Circle USYC",
    "shortcut": "USYC"
@@ -1064315,6 +1065451,7 @@
   },
   {
    "coingecko_id": "village-boy",
+   "deleted": true,
    "mint": "7N6LiPfbb9PPhvQ5wRVMGPyQucbY52ExKcKsVs6Cpump",
    "name": "VILLAGE BOY",
    "shortcut": "VILLAGEBOY"
@@ -1065431,6 +1066568,7 @@
   },
   {
    "coingecko_id": "generative-intelligence",
+   "deleted": true,
    "mint": "7uerT1tMCury3t6HHhAMbBmq7t75dP9H4T9ug8AKpump",
    "name": "Generative Intelligence",
    "shortcut": "GEN"
@@ -1065839,6 +1066977,7 @@
   },
   {
    "coingecko_id": "john-mcaifee",
+   "deleted": true,
    "mint": "86QASyebqezuPdbbkWyYMK5jmTAL1td1SuqobeKEpump",
    "name": "John McAIfee",
    "shortcut": "MCAIFEE"
@@ -1066901,6 +1068040,7 @@
   },
   {
    "coingecko_id": "yadom-hongthai",
+   "deleted": true,
    "mint": "8fLJCxZiMDd4e5wsXAGWEDdX7q2UgdW7EKeQU7jypump",
    "name": "Yadom Hongthai",
    "shortcut": "YADOM"
@@ -1067093,6 +1068233,7 @@
   },
   {
    "coingecko_id": "buy-the-forehead",
+   "deleted": true,
    "mint": "8mejbHqzKhPZvZ6j3vikLrbi4GsggZ3UJrBcYdGvpump",
    "name": "BUY THE FOREHEAD",
    "shortcut": "FOREHEAD"
@@ -1067453,6 +1068594,7 @@
   },
   {
    "coingecko_id": "medusa-3",
+   "deleted": true,
    "mint": "8xbMY4atJXBNKR8Kk3u9y5XztXMd56uS8TXY9Gx5RwMJ",
    "name": "Medusa",
    "shortcut": "MEDUSA"
@@ -1067759,6 +1068901,7 @@
   },
   {
    "coingecko_id": "ducky-3",
+   "deleted": true,
    "mint": "97TgtAnya3WC6fDRhzeeV7B5ngLnemP6YFjxnxYxY8ng",
    "name": "DUCKY",
    "shortcut": "DUCKY"
@@ -1067831,6 +1068974,7 @@
   },
   {
    "coingecko_id": "moon-moon",
+   "deleted": true,
    "mint": "99YFbXS6iA7s1qkRDTMBXEywtLNmrRtHtGKvNxpKWcdT",
    "name": "Moon Moon",
    "shortcut": "MOON"
@@ -1068173,6 +1069317,7 @@
   },
   {
    "coingecko_id": "average-guy",
+   "deleted": true,
    "mint": "9LQ3ruKXhXoMJk5334bunknq1kUErXJjdFkAJXrapump",
    "name": "Average Guy",
    "shortcut": "AVERAGEGUY"
@@ -1068479,6 +1069624,7 @@
   },
   {
    "coingecko_id": "voltaic-finance-systems-token",
+   "deleted": true,
    "mint": "9VfYm416nEB6iuP8h4Cb9xks7tcdvbwknuMCGEBXpump",
    "name": "Voltaic Finance Systems Token",
    "shortcut": "VFS"
@@ -1069199,6 +1070345,7 @@
   },
   {
    "coingecko_id": "the-order-of-the-golden-bull",
+   "deleted": true,
    "mint": "9qY5Bu9qLnrddN8cx7jtQim2Sx8ywUszatUp3E4VJn6a",
    "name": "The Order of the Golden Bull",
    "shortcut": "$GOLDEN"
@@ -1069487,7 +1070634,7 @@
   },
   {
    "coingecko_id": "ondo-us-dollar-yield",
-   "coingecko_rank": 34,
+   "coingecko_rank": 32,
    "mint": "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
    "name": "Ondo US Dollar Yield",
    "shortcut": "USDY"
@@ -1069728,6 +1070875,7 @@
   },
   {
    "coingecko_id": "starpay-cards",
+   "deleted": true,
    "mint": "A9v1uzDFSon5X7TgGYqd2HFpcioJntkFfpozzLCdpump",
    "name": "Starpay Cards",
    "shortcut": "STARPAY"
@@ -1069746,7 +1070894,7 @@
   },
   {
    "coingecko_id": "janus-henderson-anemoy-aaa-clo-fund",
-   "coingecko_rank": 88,
+   "coingecko_rank": 83,
    "mint": "AAAJXeGjpKu7W3X4QTSU4pm1Wbj4G2LPcdg7A6xJLLyG",
    "name": "Janus Henderson Anemoy AAA CLO Fund",
    "shortcut": "JAAA"
@@ -1069980,6 +1071128,12 @@
    "shortcut": "AGRI"
   },
   {
+   "coingecko_id": "lendr-2",
+   "mint": "AGazYig7A8Co6ZapAPterBRLitdiP6AAaWiPH8jWLend",
+   "name": "Lendr",
+   "shortcut": "LENDR"
+  },
+  {
    "coingecko_id": "leveraged-cat",
    "mint": "AGi2s9zPRPHs3zEDPhPTroumTEXK5ufymYSfEFndCSSW",
    "name": "Leveraged Cat",
@@ -1070185,6 +1071339,7 @@
   },
   {
    "coingecko_id": "younes",
+   "deleted": true,
    "mint": "ANAuiz2JjRvNtyW8cd7UsQ4LRWB1PTGhyrgMWPxtpump",
    "name": "YOUNES",
    "shortcut": "YOUNES"
@@ -1070278,6 +1071433,12 @@
    "mint": "ARENA551cbiMFSFzXv1V1RDxufZEw9Q2Kbd5uD7FrFeR",
    "name": "Arena",
    "shortcut": "ARENA"
+  },
+  {
+   "coingecko_id": "army-5",
+   "mint": "ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh",
+   "name": "ARMY",
+   "shortcut": "ARMY"
   },
   {
    "coingecko_id": "arcium",
@@ -1070434,6 +1071595,12 @@
    "mint": "AUgdt7wjBifF9vZpde7BjU6HLroCYh4SUHYc7yhheECW",
    "name": "Kitsune",
    "shortcut": "KIT"
+  },
+  {
+   "coingecko_id": "grokami",
+   "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
+   "name": "GROKAMI",
+   "shortcut": "GROKAMI"
   },
   {
    "coingecko_id": "qustream",
@@ -1070677,7 +1071844,7 @@
   },
   {
    "coingecko_id": "aave",
-   "coingecko_rank": 51,
+   "coingecko_rank": 55,
    "mint": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1",
    "name": "Aave",
    "shortcut": "AAVE"
@@ -1070960,6 +1072127,7 @@
   },
   {
    "coingecko_id": "the-vibecodoor",
+   "deleted": true,
    "mint": "Aj1mSpD4vJDN5r3xptnHsjHQgGWDLge8bRQi2W6pump",
    "name": "The Vibecodoor",
    "shortcut": "VIBECODOOR"
@@ -1071155,6 +1072323,12 @@
    "mint": "ArsdpgcBPYRsgjsC9NZn7ikQVWHAwkEMdat3AUhE3io",
    "name": "Trio ICM",
    "shortcut": "TRIO"
+  },
+  {
+   "coingecko_id": "jellykit",
+   "mint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+   "name": "Jellykit",
+   "shortcut": "JELLYKIT"
   },
   {
    "coingecko_id": "tytl-fractional-home-equity",
@@ -1072154,6 +1073328,7 @@
   },
   {
    "coingecko_id": "bane",
+   "deleted": true,
    "mint": "BMocPvavt5CLXvJpQohTRbg17WhPMfkFxibHEQpSpump",
    "name": "bane",
    "shortcut": "$BANE"
@@ -1072346,6 +1073521,7 @@
   },
   {
    "coingecko_id": "house-gold",
+   "deleted": true,
    "mint": "BR4sacH5vBdoJsdV7aC3X4JZTAAtBPFsDEQsGLy3pump",
    "name": "House + Gold",
    "shortcut": "HOLD"
@@ -1072442,6 +1073618,7 @@
   },
   {
    "coingecko_id": "don-t-buy-this-coin",
+   "deleted": true,
    "mint": "BUAv6q4v5E2Pt5ms15uzxhFF1L6rXsG5i4NmSim9pump",
    "name": "Don't buy this coin",
    "shortcut": "DBTC"
@@ -1072748,6 +1073925,7 @@
   },
   {
    "coingecko_id": "bro-3",
+   "deleted": true,
    "mint": "BdDUwvG4ozPFi7mR8RACmdgKztTJ9ZGFHvofD7ubpump",
    "name": "Bro",
    "shortcut": "BRO"
@@ -1072802,6 +1073980,7 @@
   },
   {
    "coingecko_id": "xrp1000",
+   "deleted": true,
    "mint": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
    "name": "XRP1000",
    "shortcut": "XRP1000"
@@ -1073162,6 +1074341,7 @@
   },
   {
    "coingecko_id": "bobby-the-cat-2",
+   "deleted": true,
    "mint": "BoBBYtpE2kpAJwh5TPPky72KND2cWmtdYa63bqo2yiKs",
    "name": "Bobby The Cat",
    "shortcut": "BTC"
@@ -1074038,7 +1075218,7 @@
   },
   {
    "coingecko_id": "superstate-short-duration-us-government-securities-fund-ustb",
-   "coingecko_rank": 84,
+   "coingecko_rank": 72,
    "mint": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2",
    "name": "Invesco Short Duration US Government Securities Fund",
    "shortcut": "USTB"
@@ -1074066,6 +1075246,12 @@
    "mint": "CDDybYjY6y7RBKXXaCKHRhUhb31y3rjGB7idTdeFpump",
    "name": "Farting Unicorn",
    "shortcut": "FU"
+  },
+  {
+   "coingecko_id": "singularity-foundation",
+   "mint": "CDhpXQLLoAxmTEPpVgPivX25TgGQaKDZ3Jf7n3YfwSCc",
+   "name": "Singularity Foundation",
+   "shortcut": "SFSI"
   },
   {
    "coingecko_id": "carnomaly",
@@ -1074554,6 +1075740,12 @@
    "shortcut": "SAME"
   },
   {
+   "coingecko_id": "huss-2",
+   "mint": "CUg7AzWL5p8imZVqqdjEPgRhUsXAkBMW5JxkSJ9fpump",
+   "name": "Huss",
+   "shortcut": "HUSS"
+  },
+  {
    "coingecko_id": "solamander",
    "mint": "CUwif1FiX5b3bwwb2n5Bm35AixvnR8LJjGUVmEwNZNgR",
    "name": "Solamander",
@@ -1074831,6 +1076023,7 @@
   },
   {
    "coingecko_id": "ghostwifhat",
+   "deleted": true,
    "mint": "Cc3voFEFTrGmnhnP8x77ncZ6pivG8Kk9ir1t8AhBBaby",
    "name": "Ghostwifhat",
    "shortcut": "GIF"
@@ -1075104,6 +1076297,12 @@
    "mint": "CkWmEM2J79k6AjAwyQVHXteFucAL1zQrKLxLqJHondo",
    "name": "Galaxy Digital (Ondo Tokenized)",
    "shortcut": "GLXYON"
+  },
+  {
+   "coingecko_id": "space-exploration-technologies-securitize-tokenized-stock",
+   "mint": "CkZoZ5vu2uuayHzJgavBjARyEeGrTMWMmbbt867jAFrj",
+   "name": "Space Exploration Technologies (Securitize Tokenized Stock)",
+   "shortcut": "SPCX"
   },
   {
    "coingecko_id": "xona-agent",
@@ -1075785,6 +1076984,7 @@
   },
   {
    "coingecko_id": "war-dogs",
+   "deleted": true,
    "mint": "D26ztC28zZf1QBhrY47NtvK7aeLfDvj41H5wgkUqpump",
    "name": "War Dogs",
    "shortcut": "WARDOGS"
@@ -1075797,6 +1076997,7 @@
   },
   {
    "coingecko_id": "trend-bot",
+   "deleted": true,
    "mint": "D2WtV5Jpb1yVcDfJLAhUaS5DLN1J3Rb3LDFYrRBrpump",
    "name": "Trend Bot",
    "shortcut": "TREND"
@@ -1075869,6 +1077070,7 @@
   },
   {
    "coingecko_id": "maga-dog",
+   "deleted": true,
    "mint": "D4n99BqHGvdL3ExyvdETV6Y4rWXkf2WwRxhaV1Epump",
    "name": "MAGA DOG",
    "shortcut": "ATLAS"
@@ -1076829,6 +1078031,12 @@
    "shortcut": "BIRTHDAY"
   },
   {
+   "coingecko_id": "mint-desk",
+   "mint": "DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy",
+   "name": "Mint Desk",
+   "shortcut": "MINT"
+  },
+  {
    "coingecko_id": "tim-cheese",
    "mint": "DYUjm68jHoQFHMHzuRqomrhRcog9mc4TNrCWHpufpump",
    "name": "Tim Cheese",
@@ -1077268,6 +1078476,7 @@
   },
   {
    "coingecko_id": "get-bagged",
+   "deleted": true,
    "mint": "DpFkEmSqYBd2vq1yPHa2awRGwYT55ksAczpF9YepBAGS",
    "name": "Get Bagged",
    "shortcut": "BAGGED"
@@ -1077946,6 +1079155,7 @@
   },
   {
    "coingecko_id": "suckypanther",
+   "deleted": true,
    "mint": "EA6zg6e9RcqWDgUpkhRu2YZn7LamGTNntivL7h5qpump",
    "name": "Suckypanther",
    "shortcut": "SUCKYP"
@@ -1077988,6 +1079198,7 @@
   },
   {
    "coingecko_id": "pepewifhat-3",
+   "deleted": true,
    "mint": "EAvKa9kGRMcQ44Eg3MPbXUP8ZEpfxgd5dToHBRF8m8ui",
    "name": "Pepewifhat",
    "shortcut": "PEPEWIFHAT"
@@ -1078204,6 +1079415,7 @@
   },
   {
    "coingecko_id": "artificial-girlfriend-intelligence",
+   "deleted": true,
    "mint": "EJRs2ephB8kZX1w196DBt7q3uvLAVqs6LEVgXEwhpump",
    "name": "ArtificialGirlfriendIntelligence",
    "shortcut": "AGI"
@@ -1078372,7 +1079584,7 @@
   },
   {
    "coingecko_id": "usd-coin",
-   "coingecko_rank": 5,
+   "coingecko_rank": 4,
    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
    "name": "USDC",
    "shortcut": "USDC"
@@ -1078721,6 +1079933,7 @@
   },
   {
    "coingecko_id": "claw-mode",
+   "deleted": true,
    "mint": "EahUihCyvsJVg8wWafXc5ytxaReFXms514wKvmBQcLAw",
    "name": "Claw Mode",
    "shortcut": "CLAW"
@@ -1079358,6 +1080571,7 @@
   },
   {
    "coingecko_id": "reelrush-fun",
+   "deleted": true,
    "mint": "EvKFvTQcSESeUPRpcBf8WKAYC4a1Er3jAQRYmTCi46x3",
    "name": "ReelRush.fun",
    "shortcut": "REELRUSH"
@@ -1079874,6 +1081088,7 @@
   },
   {
    "coingecko_id": "ram900",
+   "deleted": true,
    "mint": "FCbkxpEMKRJLw8kikXN6VwTZbKzvuWRdqcLaBpz6pump",
    "name": "RAM900",
    "shortcut": "RAM900"
@@ -1080216,6 +1081431,7 @@
   },
   {
    "coingecko_id": "bowie-2",
+   "deleted": true,
    "mint": "FPZhuPKkhgNpTGvZmx7SoBLuGDCffiZT6qvqGDmkpump",
    "name": "Bowie",
    "shortcut": "BOWIE"
@@ -1080726,6 +1081942,7 @@
   },
   {
    "coingecko_id": "leek",
+   "deleted": true,
    "mint": "Fdp3GvvkJZkaKLF7DBwLs5Ar1xeNgg4sPR3LCoSgXn58",
    "name": "LEEK",
    "shortcut": "LEEK"
@@ -1080846,6 +1082063,7 @@
   },
   {
    "coingecko_id": "el-dorito",
+   "deleted": true,
    "mint": "FgWto1nfArQTpg3o74sYkti753caPfHNXHG8CkedDpMg",
    "name": "El Dorito",
    "shortcut": "DORITO"
@@ -1080894,6 +1082112,7 @@
   },
   {
    "coingecko_id": "tommy",
+   "deleted": true,
    "mint": "FiBSKnRpjNHChN1BANpr3dsVFQuuHhETMen4xUDgpump",
    "name": "TOMMY",
    "shortcut": "TOMMY"
@@ -1081068,6 +1082287,7 @@
   },
   {
    "coingecko_id": "space-troll",
+   "deleted": true,
    "mint": "FoePfchN3A6LeJ2jvN8uVe4No9pK7zHYhhgD3Qidpump",
    "name": "SPACE TROLL",
    "shortcut": "SPCTROLL"
@@ -1081140,6 +1082360,7 @@
   },
   {
    "coingecko_id": "bakso",
+   "deleted": true,
    "mint": "FqnqT1GKi8S4Gyk5wnSKvJjXW48HqGtKJt9WS4o2pump",
    "name": "BAKSO",
    "shortcut": "BAKSO"
@@ -1081758,6 +1082979,7 @@
   },
   {
    "coingecko_id": "simulize-ai",
+   "deleted": true,
    "mint": "G9FwFW4KzzNGzA18BgWXxmiXfhFTEjdKHCt6bGWKpump",
    "name": "Simulize AI",
    "shortcut": "SMZAI"
@@ -1082046,6 +1083268,7 @@
   },
   {
    "coingecko_id": "roo-the-kangaroo",
+   "deleted": true,
    "mint": "GJ6kzPJWiK7ZJuYCeBz2vVsjGFXnGV7ymhVLm3Swpump",
    "name": "Roo the Kangaroo",
    "shortcut": "ROO"
@@ -1082489,6 +1083712,12 @@
    "shortcut": "CATGF"
   },
   {
+   "coingecko_id": "funny-money-2",
+   "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+   "name": "Funny Money",
+   "shortcut": "FUNNY"
+  },
+  {
    "coingecko_id": "doeg-wif-rerart",
    "mint": "GW7MWKG1ucAr6KDAUG7aeEujTGi9MEtdfqEZuGhmTaks",
    "name": "Doeg Wif Rerart",
@@ -1082543,6 +1083772,12 @@
    "shortcut": "NSDQ"
   },
   {
+   "coingecko_id": "moonboy",
+   "mint": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
+   "name": "MoonBoy",
+   "shortcut": "MOONBOY"
+  },
+  {
    "coingecko_id": "elon-coin-2",
    "mint": "GY9mZfyPpxXxBXBxS2hB2XjhP3kfUsywTvgveozxpump",
    "name": "Elon Coin",
@@ -1082556,6 +1083791,7 @@
   },
   {
    "coingecko_id": "pixelated-farting-unicorn",
+   "deleted": true,
    "mint": "GYJiHto1hfxa5eKmZF8gLbXeCmekGYwG4qUmqN13pump",
    "name": "Pixelated Farting Unicorn",
    "shortcut": "PFU"
@@ -1082796,6 +1084032,7 @@
   },
   {
    "coingecko_id": "doublezero-staked-sol",
+   "deleted": true,
    "mint": "Gekfj7SL2fVpTDxJZmeC46cTYxinjB6gkAnb6EGT6mnn",
    "name": "DoubleZero Staked SOL",
    "shortcut": "DZSOL"
@@ -1083384,7 +1084621,7 @@
   },
   {
    "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
-   "coingecko_rank": 49,
+   "coingecko_rank": 44,
    "mint": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "shortcut": "BUIDL"
@@ -1083589,6 +1084826,7 @@
   },
   {
    "coingecko_id": "talking-objects",
+   "deleted": true,
    "mint": "H4EkHReWbjJpqNUiUeYNNZbNKLqLfH8Jt9MkceXGpump",
    "name": "Talking Objects",
    "shortcut": "OBJECTS"
@@ -1083613,6 +1084851,7 @@
   },
   {
    "coingecko_id": "nekokichi",
+   "deleted": true,
    "mint": "H4fafmgoZFjEPtrxiTFFwKa8xTXqRbGaeA5oWQCHpump",
    "name": "NEKOKICHI",
    "shortcut": "NEKO"
@@ -1084009,6 +1085248,7 @@
   },
   {
    "coingecko_id": "just-a-chart-guy",
+   "deleted": true,
    "mint": "HFyN8wr8B9AY5VeWgWTaWxSowVjpkXnDjPJ7DJUrpump",
    "name": "Just a Chart Guy",
    "shortcut": "CHARTGUY"
@@ -1084146,6 +1085386,12 @@
    "shortcut": "RETIREMENT"
   },
   {
+   "coingecko_id": "suzy",
+   "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+   "name": "หมูชาซู",
+   "shortcut": "SUZY"
+  },
+  {
    "coingecko_id": "tren",
    "mint": "HLnTNCG5RD7jYVduFc1pMCHiuApoWGn9LveqEFanQFZb",
    "name": "TREN",
@@ -1084174,6 +1085420,12 @@
    "mint": "HMaJxXp3Ja81jSwigF6zGaMt79hNZuczrw6i7LjTbonk",
    "name": "Bag on Bonk",
    "shortcut": "BAG"
+  },
+  {
+   "coingecko_id": "tesla-securitize-tokenized-stock",
+   "mint": "HMgreFGFGZswE8L2zF2hNeWaSunwFAV93gWiTB9tjFUv",
+   "name": "Tesla (Securitize Tokenized Stock)",
+   "shortcut": "TSLA"
   },
   {
    "coingecko_id": "more-passion",
@@ -1084309,6 +1085561,7 @@
   },
   {
    "coingecko_id": "fartgoat-2",
+   "deleted": true,
    "mint": "HS9MCtW3Q2R3GV2fjPTkSL66tGfNQaSMvjuSz4Hx5wCP",
    "name": "FARTGOAT",
    "shortcut": "FARTGOAT"
@@ -1085173,6 +1086426,7 @@
   },
   {
    "coingecko_id": "starknet",
+   "coingecko_rank": 99,
    "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
    "name": "Starknet",
    "shortcut": "STRK"
@@ -1085185,12 +1086439,14 @@
   },
   {
    "coingecko_id": "styro-steve",
+   "deleted": true,
    "mint": "HswqmpB6is4ih9pPLNwYCFnG7YbAdwKvdZXW18aKpump",
    "name": "Styro Steve",
    "shortcut": "SS"
   },
   {
    "coingecko_id": "larpcoin",
+   "deleted": true,
    "mint": "HtHknhf3sFPMnEyz8EszVvjGs4pU8fFZXuqTN5C5pump",
    "name": "Larpcoin",
    "shortcut": "LARP"
@@ -1085401,7 +1086657,7 @@
   },
   {
    "coingecko_id": "euro-coin",
-   "coingecko_rank": 93,
+   "coingecko_rank": 92,
    "mint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
    "name": "EURC",
    "shortcut": "EURC"
@@ -1085588,6 +1086844,7 @@
   },
   {
    "coingecko_id": "fapcoin-2",
+   "deleted": true,
    "mint": "J5CpjMaYHYdZu2WBUPT79mALDJM14FKCiVVPwUDcpump",
    "name": "FAPCOIN",
    "shortcut": "FAPCOIN"
@@ -1085864,7 +1087121,7 @@
   },
   {
    "coingecko_id": "jupiter-exchange-solana",
-   "coingecko_rank": 74,
+   "coingecko_rank": 80,
    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
    "name": "Jupiter",
    "shortcut": "JUP"
@@ -1087594,7 +1088851,7 @@
   },
   {
    "coingecko_id": "usd1-wlfi",
-   "coingecko_rank": 33,
+   "coingecko_rank": 38,
    "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
    "name": "USD1",
    "shortcut": "USD1"
@@ -1087607,7 +1088864,7 @@
   },
   {
    "coingecko_id": "usds",
-   "coingecko_rank": 16,
+   "coingecko_rank": 14,
    "mint": "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
    "name": "USDS",
    "shortcut": "USDS"
@@ -1087782,6 +1089039,7 @@
   },
   {
    "coingecko_id": "water-5",
+   "deleted": true,
    "mint": "WATERR4RJzjvDGZjuMhiy155f6uA9qbbjNFfRPvAKfP",
    "name": "Water",
    "shortcut": "WATER"
@@ -1087884,6 +1089142,7 @@
   },
   {
    "coingecko_id": "monkey-cat",
+   "deleted": true,
    "mint": "WTF69x41ZbgyxCCXi6qpyLyDZdPpv5yRSLpga8JQ5cR",
    "name": "Monkey Cat",
    "shortcut": "WTF"
@@ -1088520,6 +1089779,7 @@
   },
   {
    "coingecko_id": "vaneck-agribusiness-etf-xstock",
+   "deleted": true,
    "mint": "Xs72K1Ta1D5ccNy3RzSyQWGgZywWvphX78pL8WBk1Bo",
    "name": "VanEck Agribusiness ETF xStock",
    "shortcut": "MOOX"
@@ -1093224,6 +1094484,7 @@
   },
   {
    "coingecko_id": "dolphin",
+   "deleted": true,
    "mint": "ZFwVfRtyQw4ark6ci6SNdvgMvTk4iDmb8RZU1SqBAGS",
    "name": "Dolphin",
    "shortcut": "DOLPHIN"
@@ -1093374,6 +1094635,7 @@
   },
   {
    "coingecko_id": "timmythetoaster",
+   "deleted": true,
    "mint": "a788oktKgqmoZUQvLyxPN95sDWE7Wpu7hyPNmGDxfun",
    "name": "timmythetoaster",
    "shortcut": "TIMMY"
@@ -1093728,6 +1094990,7 @@
   },
   {
    "coingecko_id": "booty",
+   "deleted": true,
    "mint": "bootyAfCh1eSQeKhFaDjN9Pu6zwPmAoQPoJWVuPasjJ",
    "name": "BOOTY",
    "shortcut": "BOOTY"
@@ -1093989,6 +1095252,12 @@
    "mint": "dYF78b65HS62V3pku2uYFyektYzAhx9YACv4hWfondo",
    "name": "Vishay Precision Group (Ondo Tokenized)",
    "shortcut": "VPGON"
+  },
+  {
+   "coingecko_id": "usd-infra",
+   "mint": "dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL",
+   "name": "USD.infra",
+   "shortcut": "USD.INFRA"
   },
   {
    "coingecko_id": "degod",
@@ -1094646,6 +1095915,7 @@
   },
   {
    "coingecko_id": "heavenland-hto",
+   "deleted": true,
    "mint": "htoHLBJV1err8xP5oxyQdV2PLQhtVjxLXpKB7FsgJQD",
    "name": "Heavenland HTO",
    "shortcut": "HTO"
@@ -1094718,6 +1095988,7 @@
   },
   {
    "coingecko_id": "hypurliqwid",
+   "deleted": true,
    "mint": "iJMcUZNW9KXVXwkTMJMXZWgGrs8EPwVUK7xxHvxpump",
    "name": "hypurliqwid",
    "shortcut": "HYPU"
@@ -1095408,6 +1096679,7 @@
   },
   {
    "coingecko_id": "mysticdao",
+   "deleted": true,
    "mint": "mysticrSzUfD2pz4RayXF5oEHGfNNAFsSY3z5hTQZSN",
    "name": "MysticDAO",
    "shortcut": "MYSTIC"
@@ -1095768,7 +1097040,7 @@
   },
   {
    "coingecko_id": "open-usd",
-   "coingecko_rank": 66,
+   "coingecko_rank": 49,
    "mint": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
    "name": "Open USD",
    "shortcut": "OUSD"
@@ -1095781,6 +1097053,7 @@
   },
   {
    "coingecko_id": "sinex",
+   "deleted": true,
    "mint": "p1ZwX2bBUgojd4CQQRC2RL4wof9xxWaXqguTQFsSiNX",
    "name": "sinex",
    "shortcut": "SINX"
@@ -1095877,7 +1097150,7 @@
   },
   {
    "coingecko_id": "pump-fun",
-   "coingecko_rank": 68,
+   "coingecko_rank": 71,
    "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
    "name": "Pump.fun",
    "shortcut": "PUMP"
@@ -1096058,7 +1097331,7 @@
   },
   {
    "coingecko_id": "render-token",
-   "coingecko_rank": 80,
+   "coingecko_rank": 84,
    "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
    "name": "Render",
    "shortcut": "RENDER"
@@ -1096101,6 +1097374,7 @@
   },
   {
    "coingecko_id": "ai-caricature",
+   "deleted": true,
    "mint": "sDLRYc96bWkJCVgRaR8FTvokw2iSg8bSQrHR7vHpump",
    "name": "Ai Caricature",
    "shortcut": "CARICATURE"
@@ -1096263,6 +1097537,7 @@
   },
   {
    "coingecko_id": "baby-rage",
+   "deleted": true,
    "mint": "t7rBF8JNqENeDAy7U2PRYYhbbT24qJ8mzFZmpDMpump",
    "name": "Baby Rage",
    "shortcut": "BABYRAGE"
