@@ -11,9 +11,18 @@ on:
         description: "Release branch created when the definitions were signed (for example release/26.10)"
         required: true
         type: string
+      versions:
+        description: Which definitions versions to build and deploy
+        required: true
+        type: choice
+        default: all
+        options:
+          - all
+          - "1"
+          - "2"
 
 concurrency:
-  group: ${{ github.workflow }}
+  group: ${{ github.workflow }}-${{ inputs.versions }}
   cancel-in-progress: true
 
 jobs:
@@ -35,6 +44,7 @@ jobs:
           layout: production
           key-prefix: firmware
           cache-control: public, max-age=3600
+          versions: ${{ inputs.versions }}
 
       - name: Invalidate data.trezor.io
         run: |
