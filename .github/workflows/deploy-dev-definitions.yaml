@@ -6,9 +6,19 @@ permissions:
 
 on:
   workflow_dispatch:
+    inputs:
+      versions:
+        description: Which definitions versions to build and deploy
+        required: true
+        type: choice
+        default: all
+        options:
+          - all
+          - "1"
+          - "2"
 
 concurrency:
-  group: ${{ github.workflow }}
+  group: ${{ github.workflow }}-${{ inputs.versions }}
   cancel-in-progress: true
 
 jobs:
@@ -27,3 +37,4 @@ jobs:
           s3-bucket: s3://dev.firmware.sldev.cz
           layout: versioned
           key-prefix: unsigned
+          versions: ${{ inputs.versions }}

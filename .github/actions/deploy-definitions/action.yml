@@ -1,11 +1,12 @@
 name: Deploy definitions
 description: >
   Generate definitions from the caller checkout and upload the unpacked archives
-  to S3. Pass ref to build a different commit. versioned layout publishes every
-  format version at <prefix>/vN/definitions (eth, solana, ...). production
-  layout publishes the v1 definitions tree at <prefix>/definitions, the v1
-  legacy eth-definitions tree at <prefix>/eth-definitions, and later versions
-  at <prefix>/definitions/vN.
+  to S3. Pass ref to build a different commit. versions selects all active
+  format versions or a single one. versioned layout publishes each selected
+  version at <prefix>/vN/definitions (eth, solana, ...). production layout
+  publishes the v1 definitions tree at <prefix>/definitions, the v1 legacy
+  eth-definitions tree at <prefix>/eth-definitions, and later versions at
+  <prefix>/definitions/vN.
 
 inputs:
   ref:
@@ -39,6 +40,12 @@ inputs:
     description: Cache-Control applied to uploaded objects. Leave empty to omit the header.
     required: false
     default: ""
+  versions:
+    description: >
+      Which definitions versions to build and deploy. "all" uses every active
+      version. A single number deploys only that version, and it must be active.
+    required: false
+    default: all
 
 runs:
   using: composite
@@ -64,6 +71,7 @@ runs:
       shell: bash
       env:
         DEV_SIGN: ${{ inputs.dev-sign }}
+        VERSIONS_INPUT: ${{ inputs.versions }}
       run: |
         set -euo pipefail
         if [ "$DEV_SIGN" = "true" ]; then
@@ -73,7 +81,19 @@ runs:
         fi
         nix develop --command bash -euo pipefail -s <<'EOF'
         uv sync
-        VERSIONS=$(uv run python -c "from definitions.common import ACTIVE_VERSIONS; print(' '.join(map(str, ACTIVE_VERSIONS)))")
+        ALL_VERSIONS=$(uv run python -c "from definitions.common import ACTIVE_VERSIONS; print(' '.join(map(str, ACTIVE_VERSIONS)))")
+        if [ "$VERSIONS_INPUT" = "all" ]; then
+          VERSIONS="$ALL_VERSIONS"
+        else
+          case " $ALL_VERSIONS " in
+            *" $VERSIONS_INPUT "*) VERSIONS="$VERSIONS_INPUT" ;;
+            *)
+              echo "Version '$VERSIONS_INPUT' is not active. Active versions: $ALL_VERSIONS. Pass one active version or 'all'."
+              exit 1
+              ;;
+          esac
+        fi
+        echo "Deploying definitions versions: $VERSIONS"
         echo "ACTIVE_VERSIONS=$VERSIONS" >> "$GITHUB_ENV"
         if [ "$DEV_SIGN" = "true" ]; then
           GEN_ARGS=(--dev-sign)
